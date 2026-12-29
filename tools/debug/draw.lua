@@ -34,8 +34,8 @@ if STRESS then
   end)
   hook(2, 0x800d0260, function(r)
     setword(r.s0, 1)
-    setword(r.s0+8, 0x80011c00)  -- unused end of the string pool (the card commentaries on the original disc)
-    write(0x11c02, assert(MAIL))
+    setword(r.s0+8, 0x80011b80)  -- unused end of the string pool (the card commentaries on the original disc)
+    write(0x11b82, assert(MAIL))
   end)
   hook(3, 0x800d8544, function(r)
     if L.frame > 1200 then setword(0xc1dcc, 0) end

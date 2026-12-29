@@ -8,7 +8,8 @@ import re
 import marker
 
 BR = "{br}"
-NAME = 24  # bytes a player-entered name can take (12 fullwidth characters on an old save)
+NAME = 12  # letters in the longest name, drawn as ASCII; lines are wrapped for it
+WIDE_NAME = 24  # the same in Japanese letters: such a line may break inside a word, but must stay in the box
 DIALOGUE_BYTES = 198
 KEEP = {"card_flavor"}  # dormant development text, see docs/decisions.md D10
 
@@ -36,9 +37,9 @@ def budget(entry):
     return g, width, rows, room
 
 
-def size(text):
+def size(text, name=NAME):
     """Letters on screen, a player's name at its longest."""
-    return len(re.sub(r"\{(hero|navi)\}", "x" * NAME, text))
+    return len(re.sub(r"\{(hero|navi)\}", "x" * name, text))
 
 
 def wrap(text, width):
@@ -88,7 +89,11 @@ def problems(entry, en):
     out = [f"line {t!r} is {size(t)} letters, limit {width}" for t in lines if size(t) > width]
     if len(lines) > rows:
         out.append(f"{len(lines)} lines of {width}, limit {rows}")
-    used = sum(size(t) + size(t) % 2 for t in lines) + 2 * (len(lines) - 1)
+    wide = [size(t, WIDE_NAME) for t in lines]
+    drawn = sum(max(1, -(-n // width)) for n in wide)  # a line past the width goes on in the next row
+    if len(lines) <= rows < drawn:
+        out.append(f"{drawn} rows with a {WIDE_NAME // 2}-letter Japanese name, limit {rows}")
+    used = sum(n + n % 2 for n in wide) + 2 * (len(lines) - 1)
     if room is not None and used > room:
         out.append(f"{used} bytes, slot holds {room}")
     return out

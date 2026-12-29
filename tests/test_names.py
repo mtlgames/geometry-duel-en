@@ -17,6 +17,7 @@ EXE_BASE, OVERLAY = 0x8000F800, 0x800C6690
 ROUTINE, SPEAKER = 0x80021E00, 0x80011E00
 DRAW, RETURN = 0x8001C0F0, 0x80001000
 HERO, NAVI, RECORD, STRIDE = 0x800BF24C, 0x800BF266, 0x800E2668, 0x13A
+DECK_OVERLAY = []  # the patched MEMEDIT.BIN, filled by code()
 
 
 @pytest.fixture(scope="module", autouse=True)
@@ -39,7 +40,11 @@ def code():
         tree = stage / "tree"
         subprocess.run([build.ROOT / "tools/armips/armips.exe", build.ROOT / "tools/names.asm", "-erroronwarning",
                         "-sym", stage / "sym"], cwd=tree, check=True)
-        labels = dict(line.split()[::-1] for line in (stage / "sym").read_text().splitlines() if line.strip()[:2] == "80")
+        subprocess.run([build.ROOT / "tools/armips/armips.exe", build.ROOT / "tools/deck.asm", "-erroronwarning",
+                        "-sym", stage / "sym2"], cwd=tree, check=True)
+        labels = dict(line.split()[::-1] for sym in ("sym", "sym2") for line in (stage / sym).read_text().splitlines()
+                      if line.strip()[:2] == "80")
+        DECK_OVERLAY.append((tree / "BIN/MEMEDIT.BIN").read_bytes())
         return (tree / "BIN/ADV.BIN").read_bytes(), (tree / "SLPS_015.75").read_bytes(), \
             {k.lower(): int(v, 16) for k, v in labels.items()}
 
@@ -143,13 +148,41 @@ def test_two_byte_letter_after_an_odd_name(code):
     assert shown(out).replace(" ○", "○") == "Ａ○ Aa○"
 
 
+def deck(code, call, name):
+    """The 20 bytes one of the rename screen's two patched calls leaves, and the byte after them."""
+    uc = machine(code, "", "")
+    uc.mem_write(OVERLAY & 0x1FFFFF, DECK_OVERLAY[-1])
+    source, target = 0x801E0000, 0x801E0100
+    uc.mem_write(source & 0x1FFFFF, name.ljust(22, b"\0"))
+    uc.mem_write(target & 0x1FFFFF, b"\0" * 20 + b"\x55" if call == 0x800CAA14 else b"\0" * 21)
+    run(uc, call, call + 8, a0=source, a1=target)
+    return bytes(uc.mem_read(target & 0x1FFFFF, 21))
+
+
+@pytest.mark.parametrize("stored, edited", [
+    (b"Deck 5", "Ｄｅｃｋ　５"), (b"AZaz09", "ＡＺａｚ０９"), (b"Fire ", "Ｆｉｒｅ"), (b"", ""),
+    ("デッキ１".encode("cp932"), "デッキ１"), ("Ｗ".encode("cp932") * 10, "Ｗ" * 10), (b"ABCDEFGHIJ", "ＡＢＣＤＥＦＧＨＩＪ")])
+def test_deck_name_is_edited_in_two_byte_letters(code, stored, edited):
+    assert deck(code, 0x800CA9E0, stored).split(b"\0")[0] == edited.encode("cp932")
+
+
+@pytest.mark.parametrize("edited, stored", [
+    ("Ｄｅｃｋ　５", b"Deck 5"), ("Ｆｉｒｅ１", b"Fire1 "), ("ＡＺａｚ０９", b"AZaz09"), ("", b""),
+    ("デッキ１", "デッキ１".encode("cp932")), ("Ａ！", "Ａ！".encode("cp932")), ("Ｗ" * 10, b"W" * 10),
+    ("Ｗ" * 9 + "あ", ("Ｗ" * 9 + "あ").encode("cp932"))])
+def test_deck_name_is_stored_as_ascii_when_it_can_be(code, edited, stored):
+    out = deck(code, 0x800CAA14, edited.encode("cp932"))
+    assert out == stored.ljust(20, b"\0") + b"\x55"  # all 20 bytes written, none after them
+
+
 def test_no_load_is_used_in_its_delay_slot(code):
     """The emulator above has no load delay; the console does."""
     _, exe, labels = code
     cs = Cs(CS_ARCH_MIPS, CS_MODE_MIPS32 | CS_MODE_LITTLE_ENDIAN)
     cs.detail = True
     ins = []
-    for start, stop in ((ROUTINE, labels["aligned"] + 8), (SPEAKER, labels["tag"])):
+    for start, stop in ((ROUTINE, labels["aligned"] + 8), (SPEAKER, labels["tag"]),
+                        (labels["widen"], labels["n_clear"] + 24)):
         part = list(cs.disasm(exe[start - EXE_BASE:stop - EXE_BASE], start))
         assert len(part) == (stop - start) // 4
         ins += part

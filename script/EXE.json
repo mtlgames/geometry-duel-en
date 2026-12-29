@@ -5827,7 +5827,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "レーザーエネルギーを１放出",
-  "en": "Gives 1 Laser energy.",
+  "en": "Gives 1{br}Laser energy.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6368,7 +6368,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "ウイルスエネルギーを１放出",
-  "en": "Gives 1 Virus energy.",
+  "en": "Gives 1{br}Virus energy.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6484,7 +6484,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "マルチエネルギーを１放出",
-  "en": "Gives 1 Multi energy.",
+  "en": "Gives 1{br}Multi energy.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6825,7 +6825,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "セラミックエネルギーを１放出",
-  "en": "Gives 1 Ceramic energy.",
+  "en": "Gives 1{br}Ceramic energy.",
   "status": "done",
   "notes": "",
   "ptr": [

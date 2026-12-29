@@ -38,11 +38,15 @@ Standing non-bugs, `ok`:
 - runs named `*_messages`, `shop_lines`, `map`, `labels`, `center_names`, `pre_duel_menu`, `fight_controls`,
   `fight_help` put strings in a box in arbitrary order to check their size: two lines that make no sense together, a
   shop line over the pack picture, or a label in a card's name field are fine; judge fit, letters and Japanese only;
+  in `labels`, "#" for the original's "■" is a leftover the game never shows;
 - `fight_help` shows a scrolling line in a small window: only part of it is visible at a time;
 - the letters A D S R F in ability icons; the English the original already has (TURN, DECK, BUFFER, CONNECT, V-TALK);
 - the logo GEOMETRY DUEL and shop or poster art in story backgrounds;
 - `gallery_art`: scanned concept sheets, designers' notes redrawn in small type; a few signatures stay as drawn;
-- movies: subtitles sit at the bottom, captions replace the Japanese ones at the same place.
+- movies: subtitles sit at the bottom, captions replace the Japanese ones at the same place. The tutorial movie says
+  Attack/Defense/Motion Phase like the battle banners; only the written tutorial says Main/Intercept Phase;
+- letters blurred or dimmed by the original's own fade, or a background menu dimmed behind an open box: judge its text
+  in the tile where it is lit.
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:

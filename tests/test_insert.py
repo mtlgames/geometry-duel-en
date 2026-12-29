@@ -38,7 +38,15 @@ def test_save_slot_labels_keep_the_length_that_sizes_their_bar():
 
 def test_two_byte_letters_start_on_a_pair():
     assert insert.line_bytes("a○", "t") == b"a " + "○".encode("cp932")
-    assert insert.line_bytes("ab{hero}", "t") == b"ab" + "※".encode("cp932")
+    assert insert.line_bytes("a {hero}", "t") == b"a " + "※".encode("cp932")
+    assert insert.line_bytes("ab {hero}", "t") == b"ab " + "※".encode("cp932")
+
+
+def test_a_japanese_name_of_full_length_stays_in_the_box():
+    entry = {"id": "DPK_X_000", "box": "dialogue", "jp": "a", "max": 199, "status": "done"}
+    line = "x" * 25 + " {hero} "
+    assert not wrap.problems(entry, "{br}".join([line] * 2))
+    assert wrap.problems(entry, "{br}".join([line] * 3))
 
 
 def test_cover_rectangles_cover_the_mask_exactly():

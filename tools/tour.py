@@ -79,7 +79,8 @@ RUNS = {
     "fight_controls": ("fight_story", "select select select select select select", {"swap": "EXE.controls"}),
     "fight_status": ("fight_story", "circle down down circle", {"var": {"STRESS": 1}, "sav": RICH}),
     "fight_help": ("fight_story", "-60 " * 32, {"swap": "FIGHT.battle_help", "var": {"HELP": 180},
-                                                "parts": first(30, 10), "sheet": ["--crop", "0,150,320,90"]}),
+                                                "parts": first(30, 10), "sheet": ["--crop", "0,150,320,90", "--zoom", "2",
+                                                                                  "--cols", "1", "--max", "8"]}),
     "deck_edit": ("memedit_main", "circle circle triangle square start", {}),
     "deck_copy": ("memedit_main", "down circle circle down circle circle", {}),
     "deck_reset": ("memedit_main", "down down circle circle right circle", {}),
@@ -298,7 +299,7 @@ def tour(name, jp, text):
         if text:
             shown |= text.drawn(log)
     sheets(files, QA / f"tour{'_jp' * jp}" / f"{name}.png",
-           *opt.get("sheet", ["--div", "1", "--cols", "3", "--max", "9"]))
+           *opt.get("sheet", ["--zoom", "2", "--cols", "1", "--max", "3"]))  # legible beside its Japanese twin
     return shown
 
 

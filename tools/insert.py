@@ -18,7 +18,8 @@ import writes
 ROOT = marker.ROOT
 EXE_BASE = 0x8000F800
 OVERLAY = 0x800C6690
-FREE = (0x8001034C, 0x80011E00)  # the string pool
+FREE = (0x8001034C, 0x80011C00)  # the string pool
+DECK = (0x80011C00, 0x80011E00)  # deck.asm
 SPEAKER = (0x80011E00, 0x80012000)  # names.asm's speaker routine
 FREE_END = 0x800178C0  # end of the commentary block
 ROW = {"dialogue": 42, "skill_effect": 20}  # a line this long fills its rows: the renderer breaks it by itself
@@ -47,13 +48,14 @@ def fullwidth(text):
 
 
 def line_bytes(text, where):
-    """One screen line in CP932. The renderer reads pairs, so a two-byte letter must start on an even byte."""
+    """One screen line in CP932. The renderer reads pairs, so a two-byte letter must start on an even byte. A player's
+    name needs no padding: names.asm aligns the line once the name is in."""
     for name, code in NAMES.items():
         text = text.replace(name, code)
     data = bytearray()
     for ch in text:
         code = ch.encode("cp932")
-        if len(code) == 2 and len(data) % 2:
+        if len(code) == 2 and len(data) % 2 and ch not in NAMES.values():
             data += b" "
         data += code
     if any(b < 0x20 for b in data):
@@ -193,14 +195,15 @@ def engine(tree, log):
     patched(log, tree, extract.EXE, original,
             [(a - EXE_BASE, b - EXE_BASE) for a, b in ((0x8001C288, 0x8001C290), (0x80021714, 0x80021E00))],
             "halfwidth.asm")
-    before = {p: (tree / p).read_bytes() for p in (extract.EXE, "BIN/ADV.BIN")}
-    subprocess.run([marker.TOOLS / "armips/armips.exe", marker.TOOLS / "names.asm", "-erroronwarning"],
-                   cwd=tree, check=True)
-    allowed = {extract.EXE: [(a - EXE_BASE, b - EXE_BASE) for a, b in (SPEAKER, (0x80021E00, 0x80022114))],
-               "BIN/ADV.BIN": [(a - OVERLAY, a - OVERLAY + n)
-                               for a, n in ((0x800C94F4, 8), (0x800C9148, 4), (0x800CC298, 4))]}
-    for path, ranges in allowed.items():
-        patched(log, tree, path, before[path], ranges, "names.asm")
+    for source, exe, overlay, hooks in (
+            ("names.asm", (SPEAKER, (0x80021E00, 0x80022114)), "BIN/ADV.BIN",
+             ((0x800C94F4, 8), (0x800C9148, 4), (0x800CC298, 4))),
+            ("deck.asm", (DECK,), "BIN/MEMEDIT.BIN", ((0x800CA9E0, 4), (0x800CAA14, 4)))):
+        before = {p: (tree / p).read_bytes() for p in (extract.EXE, overlay)}
+        subprocess.run([marker.TOOLS / "armips/armips.exe", marker.TOOLS / source, "-erroronwarning"],
+                       cwd=tree, check=True)
+        patched(log, tree, extract.EXE, before[extract.EXE], [(a - EXE_BASE, b - EXE_BASE) for a, b in exe], source)
+        patched(log, tree, overlay, before[overlay], [(a - OVERLAY, a - OVERLAY + n) for a, n in hooks], source)
 
 
 def movies(tree, log):
