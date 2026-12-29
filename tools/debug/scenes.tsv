@@ -1,0 +1,62 @@
+# Geometry Duel (SLPS-01575) debug-tool scene list for scene_states.py regen.
+# Format: scene<TAB>RAM_ADDR=HEX_VAL[<TAB>frames]
+# PS1 BIOS boot takes ~804 frames before main() overlay dispatch (0x8001B640).
+
+# 0: TITLE.BIN
+title_press_start	0x800D0D60=00	1400
+title_menu	0x800D0D60=01	1500
+title_scenario_sub	0x800D0D60=02	1500
+
+# 1: ENTRY.BIN
+entry_hero	0x8006BFC0=01	1400
+entry_navi	0x8006BFC0=01	1600
+
+# 2: ADV.BIN
+adv_ch01_opening	0x800BAF47=30	1400
+adv_ch01_dialog	0x800BAF47=30	1600
+adv_map	0x8006BFC0=02	1500
+adv_home	0x8006BFC0=02	1500
+adv_shop	0x8006BFC0=02	1500
+adv_center	0x8006BFC0=02	1500
+adv_pre_duel	0x800BAF50=1E	1500
+adv_gamble	0x800BAF50=2C	1500
+adv_choice3	0x800BAF47=54	1700
+adv_tutorial_menu	0x8006BFD0=01	1500
+adv_tuto_b54	0x800BAF47=54	1600
+adv_tuto_b55	0x800BAF47=54	1600
+adv_tuto_b72	0x800BAF47=54	1600
+adv_ch16_mid	0x800BAF47=31	1400
+adv_ch29_late	0x800BAF47=32	1400
+adv_ending_win	0x800BAF47=33	1400
+adv_ending_lose	0x800BAF47=33	1400
+adv_char_profiles	0x800EA10C=01	1500
+
+# 3: FIGHT.BIN
+fight_story	0x800BAF50=1E	1800
+fight_card_detail	0x800BAF50=1E	1800
+fight_pause_help	0x800BAF50=1E	1800
+fight_final_boss	0x800BAF50=E6	1800
+
+# 4: MEMEDIT.BIN
+memedit_main	0x8006BFC0=04	1500
+memedit_card_info	0x8006BFC0=04	1700
+memedit_rename	0x8006BFC0=04	1800
+
+# 5: SAVELOAD.BIN
+saveload_save	0x8006BFE2=00	1600
+saveload_load	0x8006BFE2=01	1600
+
+# 6: TRADE.BIN
+trade_main	0x8006BFC0=06	1500
+
+# 7: GALLERY.BIN
+gallery_grid	0x8006BFC0=07	1500
+gallery_status	0x800C92A4=08	1600
+gallery_art	0x8006BFC0=07	1700
+
+# 8: VERSUS.BIN
+versus_setup	0x8006BFC0=08	1500
+
+# 9: STFROL.BIN
+stfrol_credits	0x8006BFC0=09	1600
+stfrol_tutorial_fmv	0x8006BFC0=09	1600
