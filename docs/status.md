@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (phase 2 passed 2026-12-29). No build yet.
+- **Phase:** 4. Extract, not started (phase 3 passed 2026-12-29).
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -16,7 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/warp.lua` + `tools/debug/scenes.tsv`: hooks `main()` overlay dispatch (`0x8001B640`), `ADV.BIN` auto-trigger/mode switch (`0x800C8260`/`0x800C82DC`), and `DPK` record jump (`0x800C9994`) to reach all 10 overlays, every ADV mode (map, home, shop, battle center, pre-duel, gamble, 3-choice, tutorial menu + `B_54`/`B_55`/`B_72` slides, chapters, endings, character profiles), battle HUD/card detail/pause/final boss, deck editor/card info/rename, save/load, trade, gallery grid/status/art, versus, and both FMVs (`STAFF.STR`, `TUTO.STR`), plus dynamic `DPK`/`DPK_REC`/`CHAPTER`/`FIGHT`/`GOD`/`FAST` vars.
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save_editor.py`: full 3-slot `.mcd` save editor (`BISLPS-01575GMD-DATA`, 16 RAM chunks, big-endian total-GM header, `sum_u8`/`xor_u8` checksums). Game-written base save in `work/saves/base.mcd`; edited saves `work/saves/test_ch1_rich.mcd` and `work/saves/test_late_full.mcd` boot-verified through Title → Scenario → Continue → Slot 0 → `ADV.BIN` (`0x8006BFC0=02`).
     - `tools/debug/strview.lua` + `tools/debug/strview.py`: cold-boot in-game string viewer rendering any DPK records or resident RAM strings through `ADV.BIN@0x800CC1C8` (`0x8001C0F0`) in one run with `TEXT <id>` logs and per-string screenshots (verified 9/9 crisp shots in `work/qa/strview_verify/`).
-- **Next:** Phase 3 (Identity build): write `tools/build.py` (unpack + `mkpsxiso` repack with no edits) and an identity test proving the rebuilt `.bin` is byte-identical to `rom/Geometry Duel (Japan).bin`.
+  - Phase 3 (2026-12-29): `python -X utf8 tools/build.py` rebuilt the unchanged Japanese disc in `build/geometry_duel_en.cue` + `.bin`. All 512,891,232 bytes match the original (SHA-1 `994dde209bc2c2d533bb768ed94dbcf858b25ae7`). Cold boot reached the title menu (`work/qa/smoke/final.png`). `tests/test_identity.py` checks a fresh build and the guard on the `CHIM/LOGO.STR` directory repair (see `docs/re/containers.md`). A disposable `CHIM/CARD.DAT` marker appeared at LBA 24, confirming the packer reads the staged tree.
+- **Next:** Phase 4 (Extract). Use `docs/re/text.md` and the skill's `tbl.py` to extract the DPK, resident EXE and overlay text. Test byte-exact encode/decode and complete text range coverage. Keep `build_identity()` free of insertion steps.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,

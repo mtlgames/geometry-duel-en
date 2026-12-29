@@ -6,7 +6,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check, boots the original disc)
 - Check:    `python -X utf8 tools/check.py`  (dump hash, tests; the pre-commit hook runs this)
-- Build:    `python -X utf8 tools/build.py`  -> build/geometry_duel_en.cue + .bin  (written in phase 3)
+- Build:    `python -X utf8 tools/build.py`  -> build/geometry_duel_en.cue + .bin  (unchanged Japanese disc until insertion)
+- Identity: `python -X utf8 -m pytest -q tests/test_identity.py`  (fresh unpack, repack and byte comparison)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/geometry_duel_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Geometry Duel (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 3 --debugger --resume --sav-cases "work/saves/test_*.mcd" --sav-route "1400 -;8 start;350 -;8 start;350 -;8 start;90 -;8 circle;90 -;8 down;40 -;8 circle;450 -;8 circle;120 -;8 circle;450 -;8 circle;450 -" --sav-flag 0x8006BFC0=02`
 - Strview:  `python -X utf8 tools/debug/strview.py --out work/qa/strview --dpk 01001S:0-4` (save editor: `tools/debug/save.py`)

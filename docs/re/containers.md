@@ -49,11 +49,19 @@ No archive header — standard PS1 `.TIM` (`magic = 0x00000010`) files stored st
 - `DATA/TIMA/F_TIMAL2.TIM` (62,128 B): 2 TIMs (exact; two copies of `MENUWAKU.TIM`).
 - `DATA/TIMA/F_TIMAL3.TIM` (178,880 B): 6 TIMs (exact; packs `ICON`, `P_ALL`, `LIFE`, `ICON_DA`, `Z_ALL`, `ICON_DA1`).
 
+## Disc rebuild
+
+`tools/build.py` verifies the dump and unpacks it in a fresh temporary folder under `work/`. Run insertion on that folder's `tree/` before `repack()`. The separate `work/disc/tree` is for analysis.
+
+The CHIM directory at LBA 23 lists `LOGO.STR;1` at LBA 0. Its extracted bytes match the first 844 sectors' user data exactly, including the ISO volume descriptor. Allocating a new file for it would move other files. dumpsxiso 2.30 puts this entry outside `<directory_tree>`, so mkpsxiso drops it. This accounts for the only sector difference on an unedited rebuild.
+
+`restore_logo_entry()` checks that the header and directory match the original with precisely that 58-byte record removed and the tail zero-padded. Only then does it restore the original raw sector including EDC/ECC. Keep CHIM file lengths and LBAs fixed. A future directory change needs a new record insertion and EDC/ECC calculation.
+
 ## `.STR` FMVs & `.XA` Audio (**verified** via sector analysis & `ffprobe`)
 
 | File | Size | Sector Size | Approx. Duration | Video | Audio | Contents |
 |---|---:|---:|---:|---|---|---|
-| `CHIM/LOGO.STR` | 1.7 MB | 2048 B (`data`) | ~5.6 s (65 fr) | MDEC | none | Boot logo animation |
+| `CHIM/LOGO.STR` | 1.7 MB | 2048 B (`data`) | — | — | — | Alias of LBAs 0–843 |
 | `CHIM/OP.STR` | 21.1 MB | 2336 B (`mixed`) | ~60.3 s (904 fr) | 320×240 MDEC | 37.8 kHz mono XA | Anime opening movie |
 | `CHIM/STAFF.STR` | 45.2 MB | 2336 B (`mixed`) | ~129.1 s (1936 fr) | 320×240 MDEC | 37.8 kHz mono XA | White-on-black scrolling Japanese/English credits |
 | `CHIM/TUTO.STR` | 82.4 MB | 2336 B (`mixed`) | ~235.2 s (3526 fr) | 320×240 MDEC | 37.8 kHz mono XA | Voiced gameplay tutorial with burned-in Japanese callout graphics |

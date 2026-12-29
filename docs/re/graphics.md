@@ -41,7 +41,7 @@ Standing owner rulings (`docs/decisions.md`):
 
 | File | Duration / Size | Japanese Content | Translation Strategy (Phase 5/6) |
 |---|---|---|---|
-| `CHIM/LOGO.STR` | 5.6 s / 1.7 MB | Animated boot logo (no audio) | Clean — keep untouched |
+| `CHIM/LOGO.STR` | 1.7 MB | Alias of LBAs 0–843 (see `containers.md`) | Preserve the directory entry. There is no separate movie to redraw. |
 | `CHIM/OP.STR` | 60.3 s / 21.1 MB | Anime opening movie (`320×240` + XA music); no burned-in JP credits | Verify audio track in Phase 6 (music only vs spoken narration; subtitle at runtime only if spoken) |
 | `CHIM/STAFF.STR` | 129.1 s / 45.2 MB | **Full scrolling credits** (white text on pure black background, JP/EN staff & voice cast) + XA music | **In scope (D3: English credits).** Because video is white text on pure black, either render freshly encoded English credits video frames (preserving original XA audio sectors so xdelta carries 0 original video) OR render live English credits in `STFROL.BIN` over the XA audio! |
 | `CHIM/TUTO.STR` | 235.2 s / 82.4 MB | **Voiced gameplay tutorial** (`320×240` + XA voice) with burned-in Japanese callout text (`２・エネルギープラントを出す`, `攻撃指定フェイズ`, `方向キー`, `△ボタン`, `５・デュエルの流れ`, `デッキ編集画面`, etc.) | **In scope (voiced FMV subtitles).** Do **not** re-encode 82 MB of video (would trip `patchaudit.py`'s 16 MB `MAX_CARRY_MB` gate). Instead, hook **`BIN/STFROL.BIN`** (488 KB, dedicated FMV player for `TUTO.STR` & `STAFF.STR`) to draw timed **runtime English subtitles** (plus translated section/callout captions) via GPU `SPRT` synced to the STR frame counter! Zero video re-encoding, crisp native-res subtitles, tiny patch. |
