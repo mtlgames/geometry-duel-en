@@ -325,14 +325,14 @@ def fat(tree, table):
     return out
 
 
-def apply(tree):
+def apply(tree, log=None):
     """Every redraw, into an unpacked disc."""
-    redraw(tree)
-    genga.apply(tree)
+    redraw(tree, log=log)
+    genga.apply(tree, log)
 
 
-def redraw(tree, report=None):
-    """GFX-01..12. report(row, before, after, rects) sees each image."""
+def redraw(tree, report=None, log=None):
+    """GFX-01..12. report(row, before, after, rects, file, tim) sees each image."""
     tree = Path(tree)
     files = {}
 
@@ -341,12 +341,18 @@ def redraw(tree, report=None):
             files[path] = bytearray((tree / path).read_bytes())
         return tim.read_all(files[path])
 
+    def saved(row, t, before, rects):
+        path = next(p for p, d in files.items() if d is t.data)
+        was = bytes(t.data[t.pos:t.end])
+        t.save()
+        if log is not None:
+            log.changes(path, was, bytes(t.data[t.pos:t.end]), row, t.pos)
+        if report:
+            report(row, before, t.image(), rects, path, t)
+
     def one(row, t, draw, *args):
         before = t.image()
-        rects = draw(t, *args)
-        t.save()
-        if report:
-            report(row, before, t.image(), rects)
+        saved(row, t, before, draw(t, *args))
 
     battle = tims("DATA/TIMA/F_TIMAL3.TIM")[0]
     letters = letter_masks(battle)
@@ -354,10 +360,7 @@ def redraw(tree, report=None):
 
     logo = tims("CHIM/TITLE.DAT")
     before = logo[4].image()
-    rects = title(logo[4], logo[5])
-    logo[4].save()
-    if report:
-        report("GFX-01_title", before, logo[4].image(), rects)
+    saved("GFX-01_title", logo[4], before, title(logo[4], logo[5]))
     wallpaper = tims("ADV/BGMAIN.TIM")[0]
     plain = canvas(wallpaper)
     for _, y in LEGEND:
@@ -391,7 +394,7 @@ def export(tree):
     for d in ("work/gfx/out", "work/gfx/jp"):
         (ROOT / d).mkdir(parents=True, exist_ok=True)
 
-    def report(row, before, after, rects):
+    def report(row, before, after, rects, *_):
         before.save(ROOT / f"work/gfx/jp/{row}.png")
         after.save(ROOT / f"work/gfx/out/{row}.png")
         a, b = np.asarray(before), np.asarray(after)

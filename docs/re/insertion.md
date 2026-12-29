@@ -3,12 +3,20 @@
 `tools/build.py` unpacks the original, runs `insert.apply(tree)` then `gfx.apply(tree)`, and repacks.
 `tools/phase7.py` proves the result: every string on the built disc, no write outside the listed ranges.
 
+## Disc check (`tools/phase7.py`)
+
+- The build records every write and the bytes it replaces (`writes.py`); `romdiff.py` checks that log against each
+  file: original bytes, no overlap, nothing overwritten later, no changed byte without a write.
+- Code and text: a string that stays may change only its slot, a moved one only its pointer words.
+- Graphics: each file must equal the redraws of a fresh original, and those may change only the bits of the TIM
+  rectangles and concept-art masks, in every row of `phase7.REDRAWS`. A new graphics row goes in that table.
+
 ## Text (`tools/insert.py`)
 
 - Lines are padded to even length (the renderer reads pairs). A two-byte letter starts on an even byte.
 - A line that fills the renderer's rows (dialogue 42, skill effects 20) has no CRLF: it breaks by itself.
 - A line whose Japanese starts with fullwidth spaces keeps that visual centre.
-- A string too long for its slot moves to 0x8001034C..0x80012000 and its pointer words are rewritten. All 164 were
+- A string too long for its slot moves to 0x8001034C..0x80011E00 and its pointer words are rewritten. All 164 were
   reached by pointer words only: no `lui`/`addiu` pair loads any of them.
 - Card commentaries (D10) are gone from the disc: that whole block is ours.
 
@@ -17,8 +25,9 @@
 | Where | What |
 |---|---|
 | EXE 0x8001C288 -> 0x80021714 | paired 6 px Latin renderer (`halfwidth.asm`, phase 5) |
-| ADV 0x800C94F4 -> EXE 0x80021E00 | name substitution (`names.asm`): names are drawn as ASCII, lines re-padded |
-| ADV 0x800CC298 | speaker tag draws a converted copy of the navigator's name |
+| ADV 0x800C94F4 -> EXE 0x80021E00 | name substitution (`names.asm`): one pass expands both names as ASCII, lines re-padded; before a two-byte glyph on an odd column the last name letter stays fullwidth |
+| ADV 0x800C9148 | nop: the game's second call (navigator) |
+| ADV 0x800CC298 -> EXE 0x80011E00 | speaker tag draws a converted copy of the navigator's name |
 | ENTRY 0x800C8630, MEMEDIT 0x800D04E8 | keyboards open on page 3 (ABC, with lower case) |
 | ENTRY 0x800CE3E4, 0x800CD810 | cursor after the default names (ＲＩＤＥ 4, ＮＡＶＩ 4 letters) |
 

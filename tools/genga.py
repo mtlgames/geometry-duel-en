@@ -216,9 +216,16 @@ def redraw(raw, sheet_rows):
     new = np.where((new & 0x7FFF == 0) & (raw != 0), new | 1, new)  # raw 0 is transparent
     out = raw.copy()
     for r in todo:
-        for x, y, w, h in rects(r["cover"]) + ([] if r["en"] == "-" else [tuple(map(int, r["text"].split(",")))[:4]]):
+        for x, y, w, h in areas(r):
             out[y:y+h, x:x+w] = new[y:y+h, x:x+w]
     return out, bad
+
+
+def areas(r):
+    """The rectangles one row may change."""
+    if r["cover"] == "-":
+        return []
+    return rects(r["cover"]) + ([] if r["en"] == "-" else [tuple(map(int, r["text"].split(",")))[:4]])
 
 
 def one(job):
@@ -240,17 +247,25 @@ def every(archive, names):
         return list(pool.map(one, jobs, chunksize=4))
 
 
-def apply(tree):
+def apply(tree, log=None):
     """Redraw GENGA.VDF, and 001.TIM, the loose copy of sheet 1. Returns the number of sheets changed."""
     archive = Path(tree) / "GALLERY/GENGA.VDF"
     done = [(sheet, new) for sheet, new, _ in every(archive, sorted(rows())) if new]
     with open(archive, "r+b") as f:
         for sheet, new in done:
-            f.seek(sheet * SLOT + HEADER)
+            at = sheet * SLOT + HEADER
+            f.seek(at)
+            if log is not None:
+                log.changes("GALLERY/GENGA.VDF", f.read(len(new)), new, f"GFX-13 sheet {sheet:03}", at)
+                f.seek(at)
             f.write(new)
             if sheet == 1:
                 f.seek(sheet * SLOT)
-                (Path(tree) / "GALLERY/001.TIM").write_bytes(f.read(HEADER) + new)
+                copy = Path(tree) / "GALLERY/001.TIM"
+                data = f.read(HEADER) + new
+                if log is not None:
+                    log.changes("GALLERY/001.TIM", copy.read_bytes(), data, "GFX-13 loose sheet 001")
+                copy.write_bytes(data)
     return len(done)
 
 

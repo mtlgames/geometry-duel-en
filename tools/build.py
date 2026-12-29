@@ -67,8 +67,8 @@ def build_identity(output):
         return repack(stage, output)
 
 
-def build_english(output):
-    """The patch's disc: engine, text and graphics on a fresh unpack."""
+def build_english(output, log=None):
+    """The patch's disc: engine, text and graphics on a fresh unpack. `log` (writes.Log) receives every write."""
     import gfx
     import insert
 
@@ -78,8 +78,8 @@ def build_english(output):
     with TemporaryDirectory(dir=work) as tmp:
         stage = Path(tmp)
         unpack(stage)
-        insert.apply(stage / "tree")
-        gfx.apply(stage / "tree")
+        insert.apply(stage / "tree", log)
+        gfx.apply(stage / "tree", log)
         return repack(stage, output)
 
 

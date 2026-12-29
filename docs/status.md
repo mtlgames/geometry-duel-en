@@ -42,7 +42,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Look at: the deck delete prompts keep the original's wide gap after a short deck name; deleting a letter from
     a default deck name on the rename screen removes two ASCII letters at once.
   - `tools/debug/measure.py --rom build/geometry_duel_en.cue --out work/qa/...` runs the phase 5 scenes on the build.
-- **Open bugs:** none.
+- **Phase 7 review (2026-12-30):** the 4 Important findings are fixed: mixed names keep two-byte glyphs on a pair,
+  a marker inside a name stays text, and the disc check covers graphics, pointers and a log of every write
+  (`docs/re/insertion.md`). Name cases are in `tests/test_names.py`; hero `Ａあ` seen in the game.
+- **Open bugs** (the review's 2 Minor findings, not fixed):
+  - a default deck name ("Deck 5") is six ASCII bytes, and one deletion on the rename screen removes two letters;
+  - `tools/check.py` does not run the English box export, a Japanese scan of the built files, a branch-target check
+    or a MIPS `lui`/`addiu` scan for moved strings.
 - **Waiting on the user:** (not blocking) a few staff names have no published English spelling and use the most common reading (D14).
   Also not blocking: keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,

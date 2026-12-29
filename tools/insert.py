@@ -2,7 +2,8 @@
 
 Text goes back into its own slot when it fits. A longer string with a pointer moves to the card-commentary block
 (0x8001034C..0x800178C0, never shown: docs/decisions.md D10), which stays resident under every overlay. The top of
-that block, from 0x80012000, holds the movie painter (movie.asm) and its data (movie.py).
+that block, from 0x80012000, holds the movie painter (movie.asm) and its data (movie.py); the speaker-tag routine
+(names.asm) sits just under it. Every write goes into a writes.Log.
 """
 import json
 import struct
@@ -12,11 +13,13 @@ import extract
 import marker
 import movie
 import wrap
+import writes
 
 ROOT = marker.ROOT
 EXE_BASE = 0x8000F800
 OVERLAY = 0x800C6690
-FREE = (0x8001034C, 0x80012000)
+FREE = (0x8001034C, 0x80011E00)  # the string pool
+SPEAKER = (0x80011E00, 0x80012000)  # names.asm's speaker routine
 FREE_END = 0x800178C0  # end of the commentary block
 ROW = {"dialogue": 42, "skill_effect": 20}  # a line this long fills its rows: the renderer breaks it by itself
 NAMES = {"{hero}": "※", "{navi}": "＃"}
@@ -114,7 +117,7 @@ class Pool:
         return self.seen[raw]
 
 
-def text(tree):
+def text(tree, log):
     files, pool, moved = {}, Pool(), {}
 
     def load(path):
@@ -130,7 +133,7 @@ def text(tree):
         if data[start:start+size] != orig.ljust(size, b"\0"):
             raise ValueError(f"{r['id']}: the disc does not hold the extracted Japanese")
         if len(raw) < size:
-            data[start:start+size] = raw.ljust(size, b"\0")
+            log.put(marker.path_for(r), data, start, raw.ljust(size, b"\0"), r["id"])
         elif r.get("ptr"):
             moved[r["id"]] = r, raw
         else:
@@ -146,7 +149,7 @@ def text(tree):
         for at in r["ptr"]:
             if struct.unpack_from("<I", data, at)[0] != old:
                 raise ValueError(f"{key}: no pointer at {at:#x}")
-            struct.pack_into("<I", data, at, new)
+            log.put(marker.path_for(r), data, at, struct.pack("<I", new), f"{key} pointer")
     # An overlay may not point at an executable string: extract.py lists same-file pointers only.
     exe_strings = {old for name, old in targets if name == "EXE"}
     for name in extract.POOLS:
@@ -156,13 +159,13 @@ def text(tree):
         for (word,) in struct.iter_unpack("<I", blob[:len(blob) & ~3]):
             if word in exe_strings:
                 raise ValueError(f"{name}.BIN points at moved string {word:#x}")
-    exe[FREE[0]-EXE_BASE:FREE[1]-EXE_BASE] = pool.data
+    log.put(extract.EXE, exe, FREE[0] - EXE_BASE, pool.data, "string pool")
 
     for name, addr, was, now in WORDS:
         data, at = load(f"BIN/{name}.BIN"), addr - OVERLAY
         if struct.unpack_from("<I", data, at)[0] != was:
             raise ValueError(f"Unexpected word at {name} {addr:#x}")
-        struct.pack_into("<I", data, at, now)
+        log.put(f"BIN/{name}.BIN", data, at, struct.pack("<I", now), f"{name} word {addr:#x}")
 
     for path, data in files.items():
         (tree / path).write_bytes(data)
@@ -170,23 +173,34 @@ def text(tree):
           f"{pool.at - FREE[0]:,} of {FREE[1] - FREE[0]:,} bytes of the free block used", flush=True)
 
 
-def engine(tree):
+def patched(log, tree, path, before, ranges, by):
+    """Log what an assembler run changed in its ranges (file offsets); anything else it changed is an error."""
+    after = (tree / path).read_bytes()
+    rest = bytearray(after)
+    for a, b in ranges:
+        rest[a:b] = before[a:b]
+        log.changes(path, before[a:b], after[a:b], by, a)
+    if rest != before:
+        raise ValueError(f"{by} wrote outside its ranges in {path}")
+
+
+def engine(tree, log):
+    original = (tree / extract.EXE).read_bytes()
     marker.engine(tree)  # paired 6 px letters, bounds checked
+    patched(log, tree, extract.EXE, original,
+            [(a - EXE_BASE, b - EXE_BASE) for a, b in ((0x8001C288, 0x8001C290), (0x80021714, 0x80021E00))],
+            "halfwidth.asm")
     before = {p: (tree / p).read_bytes() for p in (extract.EXE, "BIN/ADV.BIN")}
     subprocess.run([marker.TOOLS / "armips/armips.exe", marker.TOOLS / "names.asm", "-erroronwarning"],
                    cwd=tree, check=True)
-    allowed = {extract.EXE: [(0x80021E00 - EXE_BASE, 0x80022114 - EXE_BASE)],
-               "BIN/ADV.BIN": [(0x800C94F4 - OVERLAY, 0x800C94FC - OVERLAY),
-                               (0x800CC298 - OVERLAY, 0x800CC29C - OVERLAY)]}
+    allowed = {extract.EXE: [(a - EXE_BASE, b - EXE_BASE) for a, b in (SPEAKER, (0x80021E00, 0x80022114))],
+               "BIN/ADV.BIN": [(a - OVERLAY, a - OVERLAY + n)
+                               for a, n in ((0x800C94F4, 8), (0x800C9148, 4), (0x800CC298, 4))]}
     for path, ranges in allowed.items():
-        after = bytearray((tree / path).read_bytes())
-        for a, b in ranges:
-            after[a:b] = before[path][a:b]
-        if after != before[path]:
-            raise ValueError(f"names.asm wrote outside its ranges in {path}")
+        patched(log, tree, path, before[path], ranges, "names.asm")
 
 
-def movies(tree):
+def movies(tree, log):
     """English on the tutorial and credits movies (movie.asm)."""
     exe = tree / extract.EXE
     stfrol = tree / "BIN/STFROL.BIN"
@@ -200,18 +214,16 @@ def movies(tree):
     subprocess.run([marker.TOOLS / "armips/armips.exe", marker.TOOLS / "movie.asm", "-erroronwarning"],
                    cwd=tree, check=True)
     data.unlink()
-    for path, old, ranges in ((exe, before[0], [(0x80012000 - EXE_BASE, FREE_END - EXE_BASE)]),
-                              (stfrol, before[1], [(a - OVERLAY, a - OVERLAY + 8) for a in (0x800C6E30,)] +
-                                                  [(a - OVERLAY, a - OVERLAY + 4) for a in (0x800C6910, 0x800C6D40)])):
-        after = bytearray(path.read_bytes())
-        for a, b in ranges:
-            after[a:b] = old[a:b]
-        if after != old:
-            raise ValueError(f"movie.asm wrote outside its ranges in {path.name}")
+    for path, old, ranges in ((extract.EXE, before[0], [(0x80012000 - EXE_BASE, FREE_END - EXE_BASE)]),
+                              ("BIN/STFROL.BIN", before[1],
+                               [(a - OVERLAY, a - OVERLAY + n)
+                                for a, n in ((0x800C6E30, 8), (0x800C6910, 4), (0x800C6D40, 4))])):
+        patched(log, tree, path, old, ranges, "movie.asm")
     print(f"movies: {size:,} bytes of data, {movie.LIMIT - 0x80012600 - size:,} free", flush=True)
 
 
-def apply(tree):
-    engine(tree)
-    text(tree)
-    movies(tree)
+def apply(tree, log=None):
+    log = writes.Log() if log is None else log
+    engine(tree, log)
+    text(tree, log)
+    movies(tree, log)
