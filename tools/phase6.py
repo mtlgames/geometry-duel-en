@@ -4,6 +4,7 @@
 
 - batches.py lint: every Japanese line has English that passes the text checks
 - the movie sheets in script/fmv/ (tests/test_fmv.py), and the tutorial's labels on its decoded frames (fmv.py check)
+- the movie text's independent review read the current text and has no Critical or Important finding (review.py movie-ok)
 - gfx.py: every graphics-text row redraws inside its own rectangles
 - genga.py: every concept-art sheet has its notes in English, or is listed as having none
 - the story pass: chapters regenerated from script/, each with a current ok/fixed verdict
@@ -22,6 +23,7 @@ STORY = "work/qa/story"
 PARTS = {
     "text": [["tools/batches.py", "lint"]],
     "movies": [["tools/fmv.py", "check"], ["-m", "pytest", "-q", "tests/test_fmv.py"]],
+    "movie review": [["tools/review.py", "movie-ok"]],
     "graphics": [["tools/gfx.py"]],
     "concept art": [["tools/genga.py", "check"]],
     "story pass": [["tools/batches.py", "chapters"],

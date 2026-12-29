@@ -1,44 +1,44 @@
 name	kind	on	off	first	last	cover	fill	hole	font	ink	at	key	ref	jp	en
 title	caption	1	59	5	55	84,84,152,52	000000	-	title	E8E8E8	c160,89	white	40	デュエルモード{br}チュートリアル	Duel Mode{br}Tutorial
-ch1	caption	137	193	141	189	88,98,146,32	000000	-	title	FFFFFF	c160,106	white	165	1・勝利条件	1. How to Win
-ch2	caption	557	613	561	609	20,100,284,34	000000	-	title	FFFFFF	c160,108	white	585	2・エネルギープラントを出す	2. Playing Energy Plants
-plant_type	caption	616	729	620	725	10,117,137,25	000000	64,159,18,18,7	label	20F020	c76,122	green	650	プラントタイプ	Plant type
+ch1	caption	136	194	141	189	88,98,146,32	000000	-	title	FFFFFF	c160,106	white	165	1・勝利条件	1. How to Win
+ch2	caption	556	614	561	609	20,100,284,34	000000	-	title	FFFFFF	c160,108	white	585	2・エネルギープラントを出す	2. Playing Energy Plants
+plant_type	caption	616	735	620	725	10,117,137,25	000000	64,159,18,18,7	label	20F020	c76,122	green	650	プラントタイプ	Plant type
 stock	caption	616	734	620	730	125,185,77,24	000000	-	label	4060FF	c163,190	blue	650	ストック	Buffer
-transfer	caption	725	775	729	771	108,115,66,24	000000	81,128,27,14,7	label	FF1010	c141,120	red	750	転送	Transfer
+transfer	caption	724	775	729	771	108,115,66,24	000000	81,128,27,14,7	label	FF1010	c141,120	red	750	転送	Transfer
 energy	caption	811	869	815	865	86,69,97,24	000000	-	label	FF1010	c134,74	red	840	エネルギー	Energy
-ch3	caption	947	1003	951	999	20,98,284,32	000000	-	title	FFFFFF	c160,106	white	975	3・転送できるＧＭを出す	3. Playing GMs You Can Transfer
-ch4	caption	1352	1408	1356	1404	78,98,164,33	000000	-	title	FFFFFF	c160,106	white	1385	4・機能を使う	4. Using Abilities
-attack_phase	caption	1414	1589	1418	1585	14,75,155,30	000000	72,58,22,22,6	label	FF1010	c91,82	red	1500	攻撃指定フェイズ	Attack Phase
-x_button	caption	1577	1648	1581	1643	102,147,60,24	000000	-	label	FF1010	c132,152	red	1610	ボタン	Button
-dpad1	caption	1640	1719	1644	1713	65,139,79,26	000000	-	label	FF1010	c104,145	red	1680	方向キー	D-pad
-o_button1	caption	1711	1829	1716	1825	145,132,62,24	000000	-	label	FF1010	c176,137	red	1770	ボタン	Button
-o_button2	caption	1817	1916	1821	1908	63,109,65,26	000000	43,82,65,27	label	FF1010	c95,115	red	1860	ボタン	Button
-dpad2	caption	1893	1979	1909	1975	152,124,80,24	000000	150,105,45,19	label	FF1010	c192,129	red	1940	方向キー	D-pad
-triangle_button	caption	2087	2234	2091	2230	145,56,60,24	000000	-	label	FF1010	c175,61	red	2160	ボタン	Button
-ch5	caption	2312	2368	2316	2364	66,100,188,32	000000	-	title	FFFFFF	c160,106	white	2345	5・デュエルの流れ	5. The Flow of a Duel
+ch3	caption	946	1004	951	999	20,98,284,32	000000	-	title	FFFFFF	c160,106	white	975	3・転送できるＧＭを出す	3. Playing GMs You Can Afford
+ch4	caption	1351	1409	1356	1404	78,98,164,33	000000	-	title	FFFFFF	c160,106	white	1385	4・機能を使う	4. Using Abilities
+attack_phase	caption	1410	1589	1418	1585	14,75,155,30	000000	72,58,22,22,6	label	FF1010	c91,82	red	1500	攻撃指定フェイズ	Attack Phase
+x_button	caption	1576	1649	1581	1639	102,147,60,24	000000	-	label	FF1010	c132,152	red	1610	ボタン	Button
+dpad1	caption	1640	1723	1642	1719	65,139,79,26	000000	-	label	FF1010	c104,145	red	1680	方向キー	D-pad
+o_button1	caption	1711	1829	1724	1825	145,132,62,24	000000	-	label	FF1010	c176,137	red	1770	ボタン	Button
+o_button2	caption	1816	1919	1821	1908	63,109,65,26	000000	43,82,65,27	label	FF1010	c95,115	red	1860	ボタン	Button
+dpad2	caption	1891	1979	1909	1975	152,124,80,24	000000	150,105,45,19	label	FF1010	c192,129	red	1940	方向キー	D-pad
+triangle_button	caption	2086	2234	2091	2230	145,56,60,24	000000	-	label	FF1010	c175,61	red	2160	ボタン	Button
+ch5	caption	2311	2369	2316	2364	66,100,188,32	000000	-	title	FFFFFF	c160,106	white	2345	5・デュエルの流れ	5. The Flow of a Duel
 flow_attack	caption	2371	2534	2375	2524	80,58,156,25	000000	-	label	FF1010+FFFFFF	c158,61	white	2450	攻撃指定フェイズ	Attack Phase
 flow_defense	caption	2416	2534	2420	2524	80,109,156,25	000000	-	label	4080FF+FFFFFF	c158,113	white	2450	防御指定フェイズ	Defense Phase
-flow_motion	caption	2461	2533	2465	2524	98,156,120,27	000000	-	label	FF40FF+FFFFFF	c158,161	white	2500	実行フェイズ	Motion Phase
-flow_switch	caption	2461	2533	2465	2524	238,146,69,22	000000	-	narrow	FFFFFF	c273,150	white	2500	AB交代	A and B switch
-attack	caption	2524	2623	2529	2619	151,99,51,24	000000	130,60,21,80	label	FF1010	c176,103	red	2570	攻撃	Attack
-defend	caption	2612	2714	2616	2710	74,89,54,25	000000	-	label	4060FF	c100,94	blue	2660	防御	Defend
-ch6	caption	2897	2953	2901	2949	98,100,126,33	000000	-	title	FFFFFF	c160,106	white	2925	6・デッキ	6. Your Deck
-deck	caption	2958	3056	2962	3052	125,143,60,25	000000	-	label	FF1010	c155,148	red	3010	デッキ	Deck
-editor	caption	3182	3342	3186	3338	94,19,139,24	000000	-	label	FF1010	c163,23	red	3260	デッキ編集画面	Deck Editor
-owned	caption	3182	3342	3186	3330	36,180,122,24	000000	51,160,7,20;149,160,7,20	label	FF1010	c97,185	red	3260	持っているＧＭ	Your GMs
-editor_deck	caption	3182	3342	3186	3330	176,181,58,23	000000	160,170,16,40;234,170,14,40	label	FF1010	c205,186	red	3260	デッキ	Deck
-energy_plants	caption	3324	3400	3332	3391	45,149,172,23;148,172,69,4	000000	51,130,105,19	label	20F020	c131,154	green	3360	エネルギープラント	Energy Plants
-actives	caption	3389	3511	3395	3507	49,167,111,27	000000	51,150,105,17	label	E08020	c104,173	orange	3450	アクティブ	Active GMs
+flow_motion	caption	2461	2534	2465	2524	98,156,120,27	000000	-	label	FF40FF+FFFFFF	c158,161	white	2500	実行フェイズ	Motion Phase
+flow_switch	caption	2461	2534	2465	2524	238,146,69,22	000000	-	narrow	FFFFFF	c273,150	white	2500	AB交代	A and B switch
+attack	caption	2522	2624	2529	2619	151,99,51,24	000000	130,60,21,80	label	FF1010	c176,103	red	2570	攻撃	Attack
+defend	caption	2611	2714	2616	2710	74,89,54,25	000000	-	label	4060FF	c100,94	blue	2660	防御	Defend
+ch6	caption	2896	2954	2901	2949	98,100,126,33	000000	-	title	FFFFFF	c160,106	white	2925	6・デッキ	6. Your Deck
+deck	caption	2956	3056	2962	3052	125,143,60,25	000000	-	label	FF1010	c155,148	red	3010	デッキ	Deck
+editor	caption	3181	3344	3186	3338	94,19,139,24	000000	-	label	FF1010	c163,23	red	3260	デッキ編集画面	Deck Editor
+owned	caption	3182	3344	3186	3330	36,180,122,24	000000	51,160,7,20;149,160,7,20	label	FF1010	c97,185	red	3260	持っているＧＭ	Your GMs
+editor_deck	caption	3181	3344	3186	3330	176,181,58,23	000000	160,170,16,40;234,170,14,40	label	FF1010	c205,186	red	3260	デッキ	Deck
+energy_plants	caption	3319	3403	3332	3391	45,149,172,23;148,172,69,4	000000	51,130,105,19	label	20F020	c131,154	green	3360	エネルギープラント	Energy Plants
+actives	caption	3376	3511	3395	3507	49,167,111,27	000000	51,150,105,17	label	E08020	c104,173	orange	3450	アクティブ	Active GMs
 menu_send	ui	724	777	728	773	65,123,33,12	0C0C38	81,128,27,14,7	small	E8E8E8	c81,125	white	750	転送	Transfer
 menu_rest	ui	724	777	729	773	64,139,36,21	30344C	81,128,27,14,7	ui	A0A8B0	64,141	-	750	除去{br}終了	Remove{br}End
 plant2	ui	767	868	772	864	113,114,70,13	181828	-	ui	E8E8E8	115,117	white	830	レーザープラント	Laser Plant
 beetle	ui	1637	1915	1641	1911	112,94,80,13	181828	-	ui	E8E8E8	113,97	white	1670	ガンナービートル	Gunner Beetle
-ability	ui	1711	1919	1715	1915	112,167,95,31	0C1414	-	ui	E8E8E8	112,169	white	1860	攻撃{br}アクティブ１体かマスターを攻撃する	Attack{br}Attacks 1 Active{br}or the Master.
+ability	ui	1711	1919	1715	1915	112,167,95,31	0C1414	-	ui	E8E8E8	112,169	white	1860	攻撃{br}アクティブ１体かマスターを攻撃する	Attack{br}Attacks 1 Active{br}GM or the Master
 cmd_attack	ui	1713	1911	1717	1907	53,89,42,11	101068	-	ui	E8E8E8	55,91	white	1770	攻撃	Attack
 st_skill	ui	2087	2234	2091	2230	115,118,40,12	080808	-	ui	E8E8E8	116,120	white	2160	攻撃	Attack
 st_name	ui	2088	2233	2092	2229	125,80,82,13	9898C0	-	ui	101018	127,83	dark	2160	ガンナービートル	Gunner Beetle
-st_text	ui	2088	2234	2092	2230	113,132,95,20	080808	-	ui	E8E8E8	113,134	white	2160	アクティブ１体かマスターを攻撃する	Attacks 1 Active{br}or the Master.
-st_power	ui	2088	2234	2092	2230	152,152,32,12	080808	-	ui	E8E8E8	160,154	white	2160	攻撃力	ATT
+st_text	ui	2088	2234	2092	2230	113,132,95,20	080808	-	ui	E8E8E8	113,134	white	2160	アクティブ１体かマスターを攻撃する	Attacks 1 Active{br}GM or the Master
+st_power	ui	2088	2234	2092	2230	114,152,75,12	080808	-	ui	E8E8E8	116,154	white	2160	攻撃力	Attack Power
 ticker_chart	wipe	2377	2524	2377	2524	213,155,50,12	040606	-	-	-	-	-	2440	使う、または調べるＧＭを選択中	-
 badge_chart	wipe	2377	2524	2377	2524	67,58,13,7	080A0A	-	-	-	-	-	2440	攻	-
 fight_name	ui	2707	2849	2712	2842	60,52,98,14	101050	-	ui	E8E8E8	61,55	white	2760	ツインヘッドパルサー	Twin-Head Pulsar
@@ -135,7 +135,7 @@ ticker:20	ui	1644	1713	1644	1713	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1644
 ticker:21	ui	1714	1829	1714	1829	213,155,50,12	080C0C	204,163,16,8	ui	A8B0A8	215,157	-	1714	この機能を使う	Use it
 ticker:22	ui	1830	1912	1830	1912	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1714	この機能を使う	Use it
 ticker:23	ui	1913	2090	1913	2090	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1913	使う、または調べるＧＭを選択中	Pick GM
-ticker:24	ui	2091	2232	2091	2232	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2091	○ボタンでこのＧＭを使う、△で詳細表示	O: Use
+ticker:24	ui	2091	2232	2091	2232	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2091	○ボタンでこのＧＭを使う、△で詳細表示	/\ Info
 ticker:25	ui	2233	2263	2233	2263	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2233	使う、または調べるＧＭを選択中	Pick GM
 ticker:26	ui	2282	2314	2282	2314	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2282	使う、または調べるＧＭを選択中	Pick GM
 ticker:27	ui	2315	2366	2315	2366	213,155,50,12	040606	-	ui	303430	215,157	-	2315	使う、または調べるＧＭを選択中	Pick GM

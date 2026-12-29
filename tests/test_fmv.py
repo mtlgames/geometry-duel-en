@@ -64,6 +64,12 @@ def test_a_collision_is_caught():
     assert any("x_button and dpad1" in f for f in fmv.static_faults(edited("x_button", off=1694, last=1690)))
 
 
+@pytest.mark.parametrize("name, changes", [("x_button", {"last": 1643}), ("o_button1", {"first": 1716})])
+def test_a_label_without_its_button_is_caught(name, changes):
+    """The D-pad's cover hid the X, then the O, while "Button" still stood beside it."""
+    assert any(f"{name}: dpad1 covers its button" in f for f in fmv.static_faults(edited(name, **changes)))
+
+
 @pytest.fixture(scope="module")
 def movie():
     if not fmv.RAW.exists() and not fmv.STR.exists():
@@ -94,6 +100,15 @@ def test_paint_leaves_the_rest_alone(movie):
         cover = np.any([fmv.covered(r) | fmv.text_area(r) for r in table if r["on"] <= n <= r["off"]], 0)
         same = (fmv.paint(movie[n], n, table) == movie[n]).all(-1)
         assert same[~cover].mean() > .995, n
+
+
+def test_the_movie_review_gate():
+    from review import movie_faults
+    clean = "### Issues\n\n#### Critical\n\nNone.\n\n#### Important\n\nNone.\n\n#### Minor\n\nch3 - x\n\n### Assessment\n\nok"
+    assert movie_faults("a", "a", clean) == []
+    assert movie_faults("b", "a", clean)  # edited after the review
+    assert movie_faults("a", "a", clean.replace("#### Important\n\nNone.", "#### Important\n\nst_power - ATT"))
+    assert movie_faults("a", "a", "Approved")
 
 
 def test_credits():

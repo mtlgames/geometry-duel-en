@@ -94,7 +94,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アクティブは大雑把に防御指向のものと攻{br}撃指向のものの２種類に分類できます。{br}",
-  "en": "Actives can be roughly divided into 2 kinds: defensive and offensive.",
+  "en": "Active GMs can be roughly divided into 2 kinds: defensive and offensive.",
   "status": "done",
   "notes": ""
  },
@@ -105,7 +105,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『ファイター』　　　　　　　　　　　　{br}ファイト中のプレイヤーの分身です。最初{br}にフィールドの両端に転送されます。通常{br}、アクティブとして扱われます。 {br}",
-  "en": "'Fighter'{br}This GM represents you in the fight. Fighters start at opposite ends of the Field. They normally count as Actives.",
+  "en": "'Fighter'{br}This GM represents you in the fight. Fighters start at opposite ends of the Field. They normally count as Active GMs.",
   "status": "done",
   "notes": ""
  },
@@ -116,7 +116,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "攻撃は出来ません。他のアクティブを守る{br}ため身代わりにダメージを受ける能力があ{br}りますが、ＨＰが無くなったらファイトに{br}敗北します。気を付けてください。{br}",
-  "en": "It cannot attack. It can take damage in place of your other Actives, but if its HP runs out, you lose the fight. Please be careful.",
+  "en": "It cannot attack. It can take damage in place of your other Active GMs, but if its HP runs out, you lose the fight. Please be careful.",
   "status": "done",
   "notes": ""
  },
@@ -182,7 +182,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『エンバイロメント』　　　　　　　　　{br}転送済のアクティブに装備させるＧＭです{br}。装備させるとアクティブの持つ機能が拡{br}張されます。{br}",
-  "en": "'Environment'{br}These GMs are attached to an Active already on the Field. They expand the abilities of that Active.",
+  "en": "'Environment'{br}These GMs are attached to an Active GM already on the Field. They expand the abilities of that Active GM.",
   "status": "done",
   "notes": ""
  },
@@ -193,7 +193,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "１つのアクティブに最大３つまで付ける事{br}が出来ます。エンバイロメントが破壊され{br}ると拡張した機能は無くなります。{br}",
-  "en": "You can attach up to 3 to a single Active. If an Environment is destroyed, the abilities it added are lost.",
+  "en": "You can attach up to 3 to a single Active GM. If an Environment is destroyed, the abilities it added are lost.",
   "status": "done",
   "notes": ""
  },
@@ -204,7 +204,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アクティブ以外のＧＭ（プラント、ウェポ{br}ン、エンバイロメント）にはＨＰのパラメ{br}ータがありません。直接『破壊』の効果を{br}受けた時に破壊されます。{br}",
-  "en": "GMs other than Actives (Plants, Weapons, and Environments) have no HP. They are destroyed when hit directly by a 'Destroy' effect.",
+  "en": "GMs other than Active GMs (Plants, Weapons, and Environments) have no HP. They are destroyed when hit directly by a 'Destroy' effect.",
   "status": "done",
   "notes": ""
  },
@@ -226,7 +226,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "エンバイロメントは、装備の対象のアクテ{br}ィブと同じ高度になります。{br}",
-  "en": "An Environment has the same height as the Active it is attached to.",
+  "en": "An Environment has the same height as the Active GM it is attached to.",
   "status": "done",
   "notes": ""
  },
@@ -281,7 +281,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "レーザーは攻撃的で、攻撃力の高いもの、{br}攻撃力を上げるＧＭがある反面、構造が脆{br}弱でＨＰが低いという欠点があります。{br}",
-  "en": "Laser GMs favor offense. Some have high attack power (ATT), while others boost it. The downside is that they're fragile and have low HP.",
+  "en": "Laser GMs favor offense. Some have high attack power, while others boost it. The downside is that they're fragile and have low HP.",
   "status": "done",
   "notes": ""
  },
@@ -380,7 +380,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "攻撃　　　　　　　　　　　　　　　　　{br}敵のアクティブＧＭ１体を攻撃してＡＴＴ{br}分のダメージを与える機能です。メインフ{br}ェイズに使用します。{br}",
-  "en": "Attack{br}Attacks 1 enemy Active GM and deals damage equal to ATT. Used in the Main Phase.",
+  "en": "Attack{br}Attacks 1 enemy Active GM and deals damage equal to ATT (attack power). Used in the Main Phase.",
   "status": "done",
   "notes": ""
  },

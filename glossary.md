@@ -87,7 +87,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | フィールド | Field | | HUD | |
 | ファイター | Fighter | | slide | |
 | プラント | Plant | | slide; energy source | |
-| アクティブ | Active | | slide; "Active GM" | |
+| アクティブ | Active GM / Active GMs / Active | | "Active" alone only as the type name (lists of types, the slide, art notes); D18 | Actives |
+| 攻撃力 | Attack Power / attack power | | ATT only for ＡＴＴ; D18 | ATT |
 | ウェポン / ウエポン | Weapon | | | Wepon |
 | エンバイロメント | Environment | | slide | |
 | レーザー | Laser | | element | |

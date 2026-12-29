@@ -5603,7 +5603,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブとプラントを破壊",
-  "en": "Destroys all Actives and Plants.",
+  "en": "Destroys all Active GMs and Plants.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5631,7 +5631,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全ての地上のアクティブに２０ダメージ",
-  "en": "20 damage to all Actives on the Ground.",
+  "en": "20 damage to all Active GMs on the Ground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5645,7 +5645,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのレーザー属性アクティブのＨＰ＋４０",
-  "en": "All Laser Actives recover 40 HP.",
+  "en": "All Laser Active GMs recover 40 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5659,7 +5659,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに　　　　２０ダメージ",
-  "en": "20 damage to 1 target and all adjacent Actives.",
+  "en": "20 damage to 1 target and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5673,7 +5673,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全ての地上のアクティブに４０ダメージ",
-  "en": "40 damage to all Actives on the Ground.",
+  "en": "40 damage to all Active GMs on the Ground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5687,7 +5687,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "十字四方のアクティブに４０ダメージ",
-  "en": "40 damage to Actives on all four sides.",
+  "en": "40 damage to Active GMs on all four sides.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5701,7 +5701,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのレーザー属性アクティブのＨＰ＋２０",
-  "en": "All Laser Actives recover 20 HP.",
+  "en": "All Laser Active GMs recover 20 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5715,7 +5715,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　毎ターン＋１０　　　ウイルス属性のみ付着可能",
-  "en": "Target GM gets ATT +10 every turn.{br}Attaches only to Virus GMs.",
+  "en": "Target GM gets Attack Power +10 every turn.{br}Attaches only to Virus GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5729,7 +5729,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに　　　　８０ダメージ",
-  "en": "80 damage to 1 target and all adjacent Actives.",
+  "en": "80 damage to 1 target and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5771,7 +5771,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "３ターン後に付着対象の攻撃力＋６０",
-  "en": "After 3 turns, the target GM gets ATT +60.",
+  "en": "After 3 turns, the target GM gets Attack Power +60.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5785,7 +5785,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブの攻撃力　＋１０",
-  "en": "ATT +10 for the target GM and all adjacent Actives.",
+  "en": "Attack Power +10 for the target GM and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5813,7 +5813,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の　攻撃力＋２０",
-  "en": "Target GM gets ATT +20.",
+  "en": "Target GM gets Attack Power +20.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5841,7 +5841,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の　攻撃力＋３０",
-  "en": "Target GM gets ATT +30.",
+  "en": "Target GM gets Attack Power +30.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5855,7 +5855,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブのＨＰ　　＋４０",
-  "en": "1 target and all adjacent Actives recover 40 HP.",
+  "en": "1 target and all adjacent Active GMs recover 40 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5869,7 +5869,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　４０ダメージ",
-  "en": "40 damage to all Actives.",
+  "en": "40 damage to all Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5884,7 +5884,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのドラッグ属性以外のアクティブに　　２０ダメージ",
-  "en": "20 damage to all Actives except Drug.",
+  "en": "20 damage to all Active GMs except Drug.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5898,7 +5898,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体を破壊",
-  "en": "Destroys 1 Active.",
+  "en": "Destroys 1 Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5913,7 +5913,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全ての地上のアクティブのＨＰ＋２０",
-  "en": "All Actives on the Ground recover 20 HP.",
+  "en": "All Active GMs on the Ground recover 20 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5927,7 +5927,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブを１体破壊",
-  "en": "Destroys 1 Active on the Ground.",
+  "en": "Destroys 1 Active GM on the Ground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5941,7 +5941,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブの　ＨＰ＋４０",
-  "en": "All Actives recover 40 HP.",
+  "en": "All Active GMs recover 40 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5955,7 +5955,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体の　　ＨＰ＋４０",
-  "en": "1 Active recovers 40 HP.",
+  "en": "1 Active GM recovers 40 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5969,7 +5969,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブのＨＰ　　＋８０",
-  "en": "1 target and all adjacent Actives recover 80 HP.",
+  "en": "1 target and all adjacent Active GMs recover 80 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -5983,7 +5983,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "相手側の全てのアクティブに３０ダメージ",
-  "en": "30 damage to all enemy Actives.",
+  "en": "30 damage to all enemy Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6039,7 +6039,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　毎ターン＋２０　　　セラミック属性のみ付着可能",
-  "en": "Target GM gets ATT +20 every turn.{br}Attaches only to Ceramic GMs.",
+  "en": "Target GM gets Attack Power +20 every turn.{br}Attaches only to Ceramic GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6081,7 +6081,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　毎ターン＋１０",
-  "en": "Target GM gets ATT +10 every turn.",
+  "en": "Target GM gets Attack Power +10 every turn.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6151,7 +6151,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのドラッグ属性アクティブに２０ダメージ",
-  "en": "20 damage to all Drug Actives.",
+  "en": "20 damage to all Drug Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6165,7 +6165,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "セラミック属性アクティブ１体を破壊",
-  "en": "Destroys 1 Ceramic Active.",
+  "en": "Destroys 1 Ceramic Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6179,7 +6179,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体のＨＰ　　＋２０",
-  "en": "1 Active recovers 20 HP.",
+  "en": "1 Active GM recovers 20 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6193,7 +6193,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　２０ダメージ",
-  "en": "20 damage to 1 Active.",
+  "en": "20 damage to 1 Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6209,7 +6209,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　１０ダメージ",
-  "en": "10 damage to 1 Active.",
+  "en": "10 damage to 1 Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6223,7 +6223,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　８０ダメージ",
-  "en": "80 damage to 1 Active.",
+  "en": "80 damage to 1 Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6237,7 +6237,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　２０ダメージ",
-  "en": "20 damage to all Actives.",
+  "en": "20 damage to all Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6266,7 +6266,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　４０ダメージ",
-  "en": "40 damage to 1 Active.",
+  "en": "40 damage to 1 Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6282,7 +6282,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　１００ダメージ",
-  "en": "100 damage to all Actives.",
+  "en": "100 damage to all Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6296,7 +6296,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "ドラッグ属性アクティブ１体を破壊",
-  "en": "Destroys 1 Drug Active.",
+  "en": "Destroys 1 Drug Active GM.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6310,7 +6310,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "空中のアクティブ１体を破壊",
-  "en": "Destroys 1 Active in the Sky.",
+  "en": "Destroys 1 Active GM in the Sky.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6325,7 +6325,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　＋２０",
-  "en": "Target GM gets ATT +20.",
+  "en": "Target GM gets Attack Power +20.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6354,7 +6354,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　５０ダメージ",
-  "en": "50 damage to all Actives.",
+  "en": "50 damage to all Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6410,7 +6410,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブ１体に４０ダメージ",
-  "en": "40 damage to 1 Active on the Ground.",
+  "en": "40 damage to 1 Active GM on the Ground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6424,7 +6424,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　＋１０",
-  "en": "Target GM gets ATT +10.",
+  "en": "Target GM gets Attack Power +10.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6439,7 +6439,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブのＭＡＸ　ＨＰ－１０",
-  "en": "Max HP -10 for the target GM and all adjacent Actives.",
+  "en": "Max HP -10 for the target GM and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6498,7 +6498,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－２０",
-  "en": "Target GM gets ATT -20.",
+  "en": "Target GM gets Attack Power -20.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6543,7 +6543,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブ全てに２０ダメージ",
-  "en": "20 damage to all Actives on the Ground.",
+  "en": "20 damage to all Active GMs on the Ground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6557,7 +6557,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体の　　ＨＰ＋３０",
-  "en": "1 Active recovers 30 HP.",
+  "en": "1 Active GM recovers 30 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6571,7 +6571,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブの　　ＨＰ＋１０",
-  "en": "All Actives recover 10 HP.",
+  "en": "All Active GMs recover 10 HP.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6609,7 +6609,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブの　攻撃力＋１０",
-  "en": "All Actives get ATT +10.",
+  "en": "All Active GMs get Attack Power +10.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6623,7 +6623,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接する空中のアクティブに　８０ダメージ",
-  "en": "80 damage to 1 target and all adjacent Actives in the Sky.",
+  "en": "80 damage to 1 target and all adjacent Active GMs in the Sky.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6637,7 +6637,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに２０ダメージ",
-  "en": "20 damage to 1 target and all adjacent Actives.",
+  "en": "20 damage to 1 target and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6651,7 +6651,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブ１体を破壊",
-  "en": "Destroys 1 Active on the Ground.",
+  "en": "Destroys 1 Active GM on the Ground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6667,7 +6667,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに４０ダメージ",
-  "en": "40 damage to 1 target and all adjacent Actives.",
+  "en": "40 damage to 1 target and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6682,7 +6682,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "相手側のアクティブ全てに２０ダメージ",
-  "en": "20 damage to all enemy Actives.",
+  "en": "20 damage to all enemy Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6696,7 +6696,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地下のアクティブを全て破壊",
-  "en": "Destroys all Actives Underground.",
+  "en": "Destroys all Active GMs Underground.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6710,7 +6710,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "空中のアクティブを１体破壊",
-  "en": "Destroys 1 Active in the Sky.",
+  "en": "Destroys 1 Active GM in the Sky.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6739,7 +6739,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに８０ダメージ",
-  "en": "80 damage to 1 target and all adjacent Actives.",
+  "en": "80 damage to 1 target and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6753,7 +6753,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－２０　　　　　　　レーザー属性のみ付着可能",
-  "en": "Target GM gets ATT -20.{br}Attaches only to Laser GMs.",
+  "en": "Target GM gets Attack Power -20.{br}Attaches only to Laser GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6767,7 +6767,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　＋１０　　　　　　　セラミック属性のみ付着可能",
-  "en": "Target GM gets ATT +10.{br}Attaches only to Ceramic GMs.",
+  "en": "Target GM gets Attack Power +10.{br}Attaches only to Ceramic GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6781,7 +6781,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "味方の全てのアクティブのＭＡＸＨＰ＋３０",
-  "en": "All your Actives get Max HP +30.",
+  "en": "All your Active GMs get Max HP +30.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6809,7 +6809,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－１０",
-  "en": "Target GM gets ATT -10.",
+  "en": "Target GM gets Attack Power -10.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6857,7 +6857,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブのＭＡＸ　ＨＰ＋１０",
-  "en": "Max HP +10 for the target GM and all adjacent Actives.",
+  "en": "Max HP +10 for the target GM and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6934,7 +6934,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－２０　　　　　　　ウイルス属性のみ付着可能",
-  "en": "Target GM gets ATT -20.{br}Attaches only to Virus GMs.",
+  "en": "Target GM gets Attack Power -20.{br}Attaches only to Virus GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6948,7 +6948,7 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "攻撃力低下",
-  "en": "ATT Down",
+  "en": "Attack Power Down",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -6995,7 +6995,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "十字四方のアクティブに２０ダメージ",
-  "en": "20 damage to Actives on all four sides.",
+  "en": "20 damage to Active GMs on all four sides.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -7067,7 +7067,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　＋３０セラミック属性のみ付着可能。",
-  "en": "Target GM gets ATT +30.{br}Attaches only to Ceramic GMs.",
+  "en": "Target GM gets Attack Power +30.{br}Attaches only to Ceramic GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -7081,7 +7081,7 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "攻撃力強化",
-  "en": "ATT Up",
+  "en": "Attack Power Up",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -7108,7 +7108,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブの　　　　ＭＡＸＨＰ＋３０",
-  "en": "Max HP +30 for the target GM and all adjacent Actives.",
+  "en": "Max HP +30 for the target GM and all adjacent Active GMs.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -7298,7 +7298,7 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体かマスターを攻撃する　　　　　　　攻撃力　　",
-  "en": "Attacks 1 Active or the Master.{br}ATT",
+  "en": "Attacks 1 Active GM{br}or the Master.{br}Attack Power",
   "status": "done",
   "notes": "",
   "ptr": [

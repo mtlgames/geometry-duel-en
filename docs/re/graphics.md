@@ -39,7 +39,8 @@ A D S S R F (D13). `記憶` is `DECK`, as on the battle screen.
 
 ### GFX-13: `GALLERY/GENGA.VDF` (204 concept-art sheets) and `GALLERY/001.TIM`
 - 640x480, 16 bits a pixel, 20 bytes of header, one sheet every 616,448 bytes. `001.TIM` is a loose copy of sheet 1.
-- 175 sheets carry the designers' notes, mostly handwritten. All are in English (D15): `script/gfx/genga/*.tsv` holds each note's cover,
+- 174 sheets carry the designers' notes, mostly handwritten. All are in English (D15). Sheet 021 has only faint, unreadable
+  scraps, which are wiped with no English added. `script/gfx/genga/*.tsv` holds each note's cover,
   text box, Japanese and English; `tools/genga.py` wipes and draws them, and `gfx.apply(tree)` includes them.
   The other 29 have no Japanese and are listed with "-".
 - `{?}` and `{cut}` in the Japanese mark what can't be read or what the scan cuts off.

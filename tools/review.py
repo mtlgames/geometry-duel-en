@@ -4,9 +4,12 @@
     python -X utf8 tools/review.py story [chapter ...]      work/qa/story/chapters/*.txt -> work/qa/story/reports/*.md
                                                             (no name: every chapter without a verdict)
     python -X utf8 tools/review.py movie                    script/fmv/ -> work/review/fmv.md
+    python -X utf8 tools/review.py movie-ok                 exit 1 unless that review read the current script/fmv/ and
+                                                            has no Critical or Important finding (phase6.py runs it)
 
 Each reviewer gets its brief, the glossary, the style reference and the synopsis in the prompt: it can't run anything.
 """
+import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -37,8 +40,29 @@ def review(kind, name):
     return run.returncode
 
 
+def movie_faults(text, seen, report):
+    """Why a movie review doesn't count: text is the movie text now, seen what the reviewer read."""
+    if text != seen:
+        return ["the movie text changed since its review: run review.py movie"]
+    bad = []
+    for level in ("Critical", "Important"):
+        part = re.search(rf"^#+ {level}\s*\n(.*?)(?=^#|\Z)", report, re.S | re.M)
+        if not part:
+            bad.append(f"the movie review has no {level} section")
+        elif not re.fullmatch(r"\W*none\W*", part[1], re.I):
+            bad.append(f"open {level} findings in the movie review:\n{part[1].strip()}")
+    return bad
+
+
 def main(args):
     kind, names = args[0], args[1:]
+    if kind == "movie-ok":
+        import fmv
+        seen, report = ROOT / "work/review/fmv.txt", ROOT / "work/review/fmv.md"
+        bad = (movie_faults(fmv.pairs(), seen.read_text("utf8"), report.read_text("utf8"))
+               if seen.exists() and report.exists() else ["no movie review: run review.py movie"])
+        print("\n".join(bad) or "movie review ok")
+        return int(bool(bad))
     if kind == "batch":
         for name in names:
             subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools/batches.py"), "pairs", name, "--out",

@@ -37,6 +37,9 @@ FONTS = {"title": ("LiberationSans-Bold.ttf", 17), "label": ("LiberationSans-Bol
          "badge": ("RussoOne-Regular.ttf", 14), "narrow": ("LiberationSansNarrow-Bold.ttf", 11),
          "small": ("LiberationSansNarrow-Bold.ttf", 9)}
 KEYS = ("white", "red", "green", "blue", "orange", "cyan", "dark", "-")
+# The button drawn beside each "Button" label: x, y, w, h
+ICONS = {"x_button": (80, 146, 24, 24), "o_button1": (121, 131, 24, 24), "o_button2": (37, 112, 24, 24),
+         "triangle_button": (121, 56, 24, 24)}
 
 
 def rows():
@@ -215,6 +218,13 @@ def static_faults(table):
                         (text_area(a) & covered(b)).any() or (text_area(b) & covered(a)).any()):
                     bad.append(f"{a['name']} and {b['name']}: both on screen in the same place, frames "
                                f"{max(a['first'], b['first'])}..{min(a['last'], b['last'])}")
+    for a in table:
+        if a["name"] in ICONS:
+            x, y, w, h = ICONS[a["name"]]
+            for b in table:
+                if a["first"] <= b["off"] and b["on"] <= a["last"] and covered(b)[y:y+h, x:x+w].mean() > .1:
+                    bad.append(f"{a['name']}: {b['name']} covers its button, frames "
+                               f"{max(a['first'], b['on'])}..{min(a['last'], b['off'])}")
     return bad
 
 

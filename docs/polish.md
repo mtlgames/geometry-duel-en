@@ -24,7 +24,9 @@ Minor review findings: each is fixed, or waived with a reason. Batch-review Mino
 - [x] ADV_800DE270 - Same deck capacity upgrade - Repeat of the same voice drift. - One extra deck slot per unit, pal.{br}99's the limit. - fixed after the phase 6 review.
 - [x] DPK_06013T_000 - The hero wants someone who knows about the Spirit King - sounds as though he forgot Mei's warning - Doesn't anybody know more than rumors about the 'Spirit King'...? - waived: the Japanese asks just as plainly.
 - [x] DPK_12006H_018 - He recognizes the photograph of Marie's father - the keepsake is not identified - (A locket with a photo of Marie's dad, huh...) - waived: the Japanese says only "photo" here.
-- [x] Movie labels st_power, ability, st_text - "ATT" and "Active" shorten terms - Attack Power, Active GM - waived: the film shows the game's own ability window, which reads "Attacks 1 Active or the Master." and "ATT" (EXE.json).
+- [x] Movie labels st_power, ability, st_text - "ATT" and "Active" shorten terms - Attack Power, Active GM - fixed after the second phase 6 review, in the game's own window and card effects too (D18). The first waiver was wrong: only the owner can allow a short form.
+- [x] ch3 - "GMs You Can Transfer" is circular - 3. Playing GMs You Can Afford - fixed.
 - [x] Movie subtitles 168.80 and 174.80 - name the commands Attack and Defend - you mainly use Attack / Defend. - waived: 攻撃の機能 is the kind of ability, not the one command.
+- [ ] ADV_800DD2E4, ADV_800DE270 - Increase deck capacity by one - "Extra deck slot" could suggest another saved deck - Room for 1 more GM per unit, pal.{br}99's the limit.
 - [ ] DPK_20014L_000 - His performance falls just short - "a little short" can sound like a remark about his height - I can see you're trying your hardest... You're almost there. I'd say you still need plenty of practice.
 - [ ] DPK_20015L_000 - Don't dwell on one defeat - "Losing just once" can imply this is his first defeat - Now, now. Don't let one loss get you down. You'll win the next one for certain. Cheer up, all right?
