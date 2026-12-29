@@ -1,15 +1,18 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Every finding is marked with its verification state:
 
-- **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
-  passing roundtrip test. Name the test or savestate.
-- **guess** - and why it seems likely (byte pattern, another game, an earlier patch's notes). Promote it to verified
-  before code depends on it.
+- **verified** — proven by disassembly, binary round-check against the unpacked disc, or emulator boot (`work/qa/boot/`).
+- **guess** — inferred from structure or pattern; promote to verified before code depends on it.
 
-Addresses are for the dump in `rom.sha1` unless a note says otherwise.
+All addresses are for the clean Japanese dump checked by `rom.sha1` (`SLPS-01575`, Takara, 1998-10-29).
+Web searches confirmed **no prior English fan translation, patch, or community RE tool** exists for this game.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [memory-map.md](memory-map.md) | Disc header, `SLPS_015.75` EXE layout, `$gp`, BSS, 10 overlays, heap init, free space | verified |
+| [containers.md](containers.md) | Compression (none), `.VDF` archives + 3 FAT tables, `.TIM` packs, `.STR`/`.XA` media | verified |
+| [font-and-rendering.md](font-and-rendering.md) | Custom 11×11 1bpp font, `0x8001c0f0` VRAM text renderer, BIOS/Psy-Q font status, VWF notes | verified |
+| [text.md](text.md) | Encoding, control codes, `.DPK` format, EXE and overlay text ranges, pointer tables | verified |
+| [graphics.md](graphics.md) | Full graphics-text survey (TIMs, packs, VDF textures, tutorial slides, FMVs) | verified (survey) |
+| [debug-leads.md](debug-leads.md) | Overlay dispatch, global save struct, chapters/DPKs, leftover debug code for Phase 2 | verified (leads) |

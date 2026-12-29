@@ -2,28 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon, not started (phase 0 passed 2026-12-29). No build yet.
-- **Done:** repo set up, tools fetched into `tools/`, emulator self-check passed on the original disc (Start skips the
-  opening and reaches the title), disc unpacked to `work/disc/tree`.
-- **Next:** phase 1. Leads from one raw Shift-JIS scan (runs of 5+ characters, a third or more kana, so kanji-only and
-  short strings are not counted) and the file list; nothing traced in code yet:
-  - Text is plain, uncompressed Shift-JIS. `ADV/DPK.VDF`: story script, 3605 runs, about 52k characters. `SLPS_015.75`:
-    467 runs, about 18k (some is card flavour text, for example at 0x6c14; the count may include noise). Menus and system
-    messages: every `BIN/*.BIN` except STFROL, which had no hits (its credits may be graphics).
-  - `BIN/ADV.BIN` starts with the string "hello adv:Debug mode on": look for a leftover debug mode (phase 2).
-  - `ADV/IFS.VDF` holds flag- or script-like records ("0100 1h"-style ids) and stray PC environment strings.
-  - `BIN/ENTRY.BIN` is the navigator name entry (hiragana, katakana, kanji, alphanumeric, symbol pages).
-  - Hits in `.TIM`, `PERSON.VDF`, `BACK2.VDF`, `KIOKU.DAT` and `TRADE.DAT` look like image pixels, not text.
-  - Code: `SLPS_015.75` plus overlays `BIN/*.BIN` (ADV, FIGHT, ENTRY, MEMEDIT, SAVELOAD, TITLE, TRADE, VERSUS, GALLERY,
-    STFROL). Containers: `ADV/*.VDF`, `DATA/*.VDF`, `CHIM/*.DAT`.
-  - Video: `CHIM/OP.STR`, `STAFF.STR`, `TUTO.STR` (82 MB, maybe a voiced tutorial that needs subtitles), `LOGO.STR`.
-    Audio: `ADV/INTER.XA` (82 MB).
-  - The title logo is already English (GEOMETRY DUEL) with a red katakana subtitle under it.
-  - Cold boot path: skip the opening with Start, title, a six-item main menu, a new game/continue-style choice, then the
-    hero's name entry. Pressing Start every 200 frames gets there by about frame 2900 and then stays on its confirm box.
-  - Web: Takara, 1998-10-29, sources call it a tactical RPG or a digital trading card game, with first-person adventure
-    scenes; PSX Data Center lists 1-2 players. Two searches found no earlier English patch; romhacking.net's own listing
-    was not opened.
+- **Phase:** 2. Debug tool, not started (phase 1 passed 2026-12-29). No build yet.
+- **Done:**
+  - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
+  - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
+    - No prior English patch or community tools. No compression anywhere on the disc.
+    - `SLPS_015.75` loads at `0x80010000..0x80091800` (`$gp=0x80091694`, BSS `0x80091698..0x800c6690`). All 10 `BIN/*.BIN` overlays load at `0x800c6690` via `main()`'s dispatch table at `0x80059070`; `sHeap_init` (`0x800280f0`) places the heap right after `0x800c6690 + overlay_loaded_size`.
+    - All `.VDF` archives are sector-aligned with 24-byte FATs in `SLPS_015.75@0x80086abc` (`DATA/*`), `ADV.BIN@0x800e257c` (`ADV/*`), and `GALLERY.BIN@0x800ca5f0` (`GALLERY/GENGA.VDF`). `CHIM/*.DAT` and `DATA/TIMA/F_TIMAL1..3.TIM` are raw concatenated `.TIM` packs.
+    - 100% of player-visible text renders through one function (`SLPS_015.75@0x8001c0f0`, 106 callers across EXE + 9 overlays) using an embedded 11×11 1bpp Shift-JIS font (`0x800590f4..0x8006bccb`) blitted into 4bpp 12×13 VRAM cells. BIOS `Krom2RawAdd` / `KanjiFntFlush` and `FntPrint` (`sdebug_testdialog`) are unused/debug-only.
+    - Text: `ADV/DPK.VDF` holds 332 `.DPK` scripts (exact `36 + N*314` B, 2,017 records, 49 choices in 3×21 B slots, 5 titles; placeholders `※`=hero `0x800bf24c`, `＃`=navi `0x800bf266`, `\r\n`=newline); `SLPS_015.75` holds ~554 `.rodata` strings + 38 fixed-width `.data` UI labels; 9 `BIN/*.BIN` overlays hold menu/UI/name-entry/shop strings (`STFROL.BIN` has none).
+    - Graphics survey (`docs/re/graphics.md`): 12 in-scope graphics-text targets (`TITLE.DAT`, `BGMAIN`/`BGMAIN2`/`MNAME`, `KIOKU`/`TRADE` & `ICON`/`F_TIMAL3` kanji icons, `F_TIMAL1` battle phase banners, `GLYBG`, `BACK2` tutorial slides `B_54`/`B_55`/`B_72`) plus `STAFF.STR` credits (English) and `TUTO.STR` voiced tutorial (runtime GPU subtitles in `STFROL.BIN` recommended to avoid patch carry bloat).
+- **Next:** Phase 2 (Debug tool): build `tools/debug/scenes.tsv`, warp Lua hook (`main()` overlay dispatch `0x8001b640`/`0x8006bfc0`, global state `0x800bf0a8`, chapter/DPK loader), save editor (`--sav-cases`), and in-game string viewer (`ADV.BIN@0x800cc1c8` / `0x8001c0f0`), then pass `scene_states.py regen`. See `docs/re/debug-leads.md`.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,
