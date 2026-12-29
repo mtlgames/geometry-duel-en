@@ -1,0 +1,188 @@
+"""Put the English into an unpacked disc tree: engine patches, then text. build.py calls apply(tree).
+
+Text goes back into its own slot when it fits. A longer string with a pointer moves to the card-commentary block
+(0x8001034C..0x800178C0, never shown: docs/decisions.md D10), which stays resident under every overlay.
+"""
+import json
+import struct
+import subprocess
+
+import extract
+import marker
+import wrap
+
+ROOT = marker.ROOT
+EXE_BASE = 0x8000F800
+OVERLAY = 0x800C6690
+FREE = (0x8001034C, 0x800178C0)
+ROW = {"dialogue": 42, "skill_effect": 20}  # a line this long fills its rows: the renderer breaks it by itself
+NAMES = {"{hero}": "※", "{navi}": "＃"}
+IDEOGRAPHIC = "\u3000"
+
+# The name entry keeps the cursor at the end of the default name, counted in two-byte letters.
+ENTRY_HERO_CURSOR = 0x800CE3E4  # .data word, 3 for ライド
+ENTRY_NAVI_CURSOR = 0x800CD810  # addiu v1, zero, 2 for ナビ
+# Both keyboards keep their page in a register that starts at 0 (hiragana); page 3 is ABC.
+WORDS = [("ENTRY", ENTRY_HERO_CURSOR, 3, 4),
+         ("ENTRY", ENTRY_NAVI_CURSOR, 0x24030002, 0x24030004),
+         ("ENTRY", 0x800C8630, 0x00008021, 0x24100003),  # move s0, zero
+         ("MEMEDIT", 0x800D04E8, 0x00008821, 0x24110003)]  # move s1, zero
+
+
+def rows():
+    """(entry, group) for every string the English build replaces."""
+    for r, g in marker.rows():
+        if r["status"] != "data" and r.get("en") and g not in wrap.KEEP:
+            yield r, g
+
+
+def fullwidth(text):
+    return "".join(chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else c for c in text)
+
+
+def line_bytes(text, where):
+    """One screen line in CP932. The renderer reads pairs, so a two-byte letter must start on an even byte."""
+    for name, code in NAMES.items():
+        text = text.replace(name, code)
+    data = bytearray()
+    for ch in text:
+        code = ch.encode("cp932")
+        if len(code) == 2 and len(data) % 2:
+            data += b" "
+        data += code
+    if any(b < 0x20 for b in data):
+        raise ValueError(f"{where}: control character in {text!r}")
+    return bytes(data)
+
+
+def even(data):
+    return data + b" " * (len(data) % 2)
+
+
+def payload(r, g):
+    """The bytes of one string, without its NUL."""
+    en = r["en"]
+    if g in wrap.FIELDS:
+        template, fields = wrap.FIELDS[g]
+        data = bytearray(template.encode("cp932"))
+        for text, (col, width) in zip(wrap.layout(r, en), fields, strict=True):
+            raw = line_bytes(text, r["id"])
+            if len(raw) > width:
+                raise ValueError(f"{r['id']}: {text!r} is wider than {width}")
+            data[col:col+len(raw)] = raw
+        return even(bytes(data))
+    lines = wrap.layout(r, en)
+    if g == "name_default" and r["id"].startswith("ENTRY"):
+        return line_bytes(fullwidth(en), r["id"])  # edited one letter at a time on the name entry
+    if g == "battle_menu":
+        lines = [en.center(10)]  # the eight letters inside the button, one blank each side
+    elif r["jp"].startswith(IDEOGRAPHIC) and len(lines) == 1:
+        # keep the Japanese line's visual centre
+        lead = len(r["jp"]) - len(r["jp"].lstrip(IDEOGRAPHIC))
+        core = len(r["jp"].strip(IDEOGRAPHIC).encode("cp932"))
+        pad = max(0, 2 * lead + (core - len(lines[0])) // 2)
+        if not r.get("ptr"):
+            pad = min(pad, (r["max"] & ~1) - len(lines[0]))
+        lines = [" " * pad + lines[0]]
+    out = bytearray()
+    for i, text in enumerate(lines):
+        raw = even(line_bytes(text, r["id"]))
+        out += raw
+        named = any(n in text for n in NAMES)
+        if i + 1 < len(lines) and (named or len(raw) != ROW.get(g)):
+            out += b"\r\n"
+    return bytes(out)
+
+
+class Pool:
+    """NUL-terminated strings in the free block, word aligned, equal strings stored once."""
+
+    def __init__(self):
+        self.at, self.seen = FREE[0], {}
+        self.data = bytearray(FREE[1] - FREE[0])
+
+    def add(self, raw):
+        if raw not in self.seen:
+            end = self.at + len(raw) + 1
+            if end > FREE[1]:
+                raise ValueError("Relocated strings overflow the free block")
+            self.data[self.at-FREE[0]:end-FREE[0]] = raw + b"\0"
+            self.seen[raw], self.at = self.at, (end + 3) & ~3
+        return self.seen[raw]
+
+
+def text(tree):
+    files, pool, moved = {}, Pool(), {}
+
+    def load(path):
+        if path not in files:
+            files[path] = bytearray((tree / path).read_bytes())
+        return files[path]
+
+    for r, g in rows():
+        data = load(marker.path_for(r))
+        raw = payload(r, g)
+        start, size = r["offset"], r["max"] + 1
+        orig = extract.codec(r["box"]).encode(r["jp"])
+        if data[start:start+size] != orig.ljust(size, b"\0"):
+            raise ValueError(f"{r['id']}: the disc does not hold the extracted Japanese")
+        if len(raw) < size:
+            data[start:start+size] = raw.ljust(size, b"\0")
+        elif r.get("ptr"):
+            moved[r["id"]] = r, raw
+        else:
+            raise ValueError(f"{r['id']}: {len(raw)} bytes for a slot of {r['max']} and no pointer")
+
+    exe = load(extract.EXE)
+    targets = {}
+    for key, (r, raw) in moved.items():
+        name, _, addr = key.partition("_")
+        old, new = int(addr, 16), pool.add(raw)
+        targets[name, old] = new
+        data = load(marker.path_for(r))
+        for at in r["ptr"]:
+            if struct.unpack_from("<I", data, at)[0] != old:
+                raise ValueError(f"{key}: no pointer at {at:#x}")
+            struct.pack_into("<I", data, at, new)
+    # An overlay may not point at an executable string: extract.py lists same-file pointers only.
+    exe_strings = {old for name, old in targets if name == "EXE"}
+    for name in extract.POOLS:
+        if name == "EXE":
+            continue
+        blob = load(f"BIN/{name}.BIN")
+        for (word,) in struct.iter_unpack("<I", blob[:len(blob) & ~3]):
+            if word in exe_strings:
+                raise ValueError(f"{name}.BIN points at moved string {word:#x}")
+    exe[FREE[0]-EXE_BASE:FREE[1]-EXE_BASE] = pool.data
+
+    for name, addr, was, now in WORDS:
+        data, at = load(f"BIN/{name}.BIN"), addr - OVERLAY
+        if struct.unpack_from("<I", data, at)[0] != was:
+            raise ValueError(f"Unexpected word at {name} {addr:#x}")
+        struct.pack_into("<I", data, at, now)
+
+    for path, data in files.items():
+        (tree / path).write_bytes(data)
+    print(f"text: {sum(1 for _ in rows())} strings, {len(moved)} moved, "
+          f"{pool.at - FREE[0]:,} of {FREE[1] - FREE[0]:,} bytes of the free block used", flush=True)
+
+
+def engine(tree):
+    marker.engine(tree)  # paired 6 px letters, bounds checked
+    before = {p: (tree / p).read_bytes() for p in (extract.EXE, "BIN/ADV.BIN")}
+    subprocess.run([marker.TOOLS / "armips/armips.exe", marker.TOOLS / "names.asm", "-erroronwarning"],
+                   cwd=tree, check=True)
+    allowed = {extract.EXE: [(0x80021E00 - EXE_BASE, 0x80022114 - EXE_BASE)],
+               "BIN/ADV.BIN": [(0x800C94F4 - OVERLAY, 0x800C94FC - OVERLAY),
+                               (0x800CC298 - OVERLAY, 0x800CC29C - OVERLAY)]}
+    for path, ranges in allowed.items():
+        after = bytearray((tree / path).read_bytes())
+        for a, b in ranges:
+            after[a:b] = before[path][a:b]
+        if after != before[path]:
+            raise ValueError(f"names.asm wrote outside its ranges in {path}")
+
+
+def apply(tree):
+    engine(tree)
+    text(tree)

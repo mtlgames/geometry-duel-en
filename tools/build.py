@@ -67,6 +67,22 @@ def build_identity(output):
         return repack(stage, output)
 
 
+def build_english(output):
+    """The patch's disc: engine, text and graphics on a fresh unpack."""
+    import gfx
+    import insert
+
+    check_rom.check()
+    work = ROOT / "work"
+    work.mkdir(exist_ok=True)
+    with TemporaryDirectory(dir=work) as tmp:
+        stage = Path(tmp)
+        unpack(stage)
+        insert.apply(stage / "tree")
+        gfx.apply(stage / "tree")
+        return repack(stage, output)
+
+
 if __name__ == "__main__":
-    image = build_identity(ROOT / "build")
+    image = build_english(ROOT / "build")
     print(f"Built {image.with_suffix('.cue')} and {image.name} ({image.stat().st_size:,} bytes)")

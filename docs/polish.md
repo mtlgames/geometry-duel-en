@@ -27,6 +27,11 @@ Minor review findings: each is fixed, or waived with a reason. Batch-review Mino
 - [x] Movie labels st_power, ability, st_text - "ATT" and "Active" shorten terms - Attack Power, Active GM - fixed after the second phase 6 review, in the game's own window and card effects too (D18). The first waiver was wrong: only the owner can allow a short form.
 - [x] ch3 - "GMs You Can Transfer" is circular - 3. Playing GMs You Can Afford - fixed.
 - [x] Movie subtitles 168.80 and 174.80 - name the commands Attack and Defend - you mainly use Attack / Defend. - waived: 攻撃の機能 is the kind of ability, not the one command.
-- [ ] ADV_800DD2E4, ADV_800DE270 - Increase deck capacity by one - "Extra deck slot" could suggest another saved deck - Room for 1 more GM per unit, pal.{br}99's the limit.
-- [ ] DPK_20014L_000 - His performance falls just short - "a little short" can sound like a remark about his height - I can see you're trying your hardest... You're almost there. I'd say you still need plenty of practice.
-- [ ] DPK_20015L_000 - Don't dwell on one defeat - "Losing just once" can imply this is his first defeat - Now, now. Don't let one loss get you down. You'll win the next one for certain. Cheer up, all right?
+- [x] ADV_800DD2E4, ADV_800DE270 - Increase deck capacity by one - "Extra deck slot" could suggest another saved deck - Room for 1 more GM per unit, pal.{br}99's the limit. - fixed.
+- [x] DPK_20014L_000 - His performance falls just short - "a little short" can sound like a remark about his height - I can see you're trying your hardest... You're almost there. I'd say you still need plenty of practice. - fixed.
+- [x] DPK_20015L_000 - Don't dwell on one defeat - "Losing just once" can imply this is his first defeat - Now, now. Don't let one loss get you down. You'll win the next one for certain. Cheer up, all right? - fixed.
+- [ ] DPK_21013H_001 - YOYO announces his email - In the supplied order, the hero has already read it in 21001H. The Japanese has the same timing issue. If this is the actual playback order, remove the time reference. - HA-HAAA! Knew I'd find you there! Got you a lead on the 'Spirit King.' Check your mail, YO! - waived: the Japanese says "I'm sending you a mail now", and the English follows it.
+- [x] DPK_32013T_000 - Silent pause - Uses three dots instead of the glossary's six-dot convention for silent boxes. - ...... - fixed.
+- [x] ENTRY_800C66B8 - Alphanumeric input tab - "ABC" hides the availability of digits. - Hiragana{br}Katakana{br}Kanji{br}ABC123{br}!?# - waived: over the tab's width, as before.
+- [x] MEMEDIT_800C86AC - Alphanumeric input tab - Same omission in the deck naming screen. - Hiragana{br}Katakana{br}Kanji{br}ABC123{br}!?# - waived: same.
+- [x] EXE_80019BE4 - Underground type - "Under" breaks the tutorial's height terminology and the wording of EXE_80019530. - Underground - waived: dormant label the game never shows, 10-letter slot.
