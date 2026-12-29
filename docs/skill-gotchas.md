@@ -27,4 +27,10 @@
 - `references/emulator-qa.md`: `L.dump_ram` wrote no file on PCSX-Redux. Write `PCSX.getMemPtr()` out with `io.open` instead.
 - `assets/visual-qa-brief.md`: agents in parallel share one scratchpad. Give each its own folder: a helper called `genga.py` there shadowed the repo's module for another script.
 - `scripts/romdiff.py`: its byte-by-byte loop over changed sectors is slow on a 125 MB disc file; `tools/romdiff.py` here compares each sector by slices first (fixed in the repo copy only, not the skill).
+- `references/emulator-qa.md` §Debug tool: a story script with branches shows every line in one boot if each record's next-record byte is rewritten to the record after it. Pin values the branches read (here the last duel's result, -1), or a script loops.
+- `scripts/vqa.py`: a 1x sheet of nine 320x240 frames came back "unreadable" for 90 of 107 menu sheets once paired with its Japanese twin. Use 2x, one column, three frames.
+- `assets/visual-qa-brief.md`: don't ask for boxes "the same size as the original's". Games size menu bars to their text, and every shorter English bar got reported.
+- `scripts/play.py`: it starts the emulator without `--debugger`, so a cheat cannot use `L.on_exec`. Patch the loaded overlay from `L.on_frame` instead.
+- `scripts/jp_left.py`: the free-text labels of a kept list need reading: 9 runs filed as "machine code" by offset were real words (placeholder rows).
+- `scripts/boxes.py`: feed it the lines as wrapped by the build, once per box, not the script's unwrapped English.
 - `references/platform-ps1.md`: Unicorn can report a stale PC when `emu_start` stops at `until`; hook the stop address instead. On Windows its handled access violations make pytest faulthandler print traces.

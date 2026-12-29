@@ -26,8 +26,8 @@ ch6	caption	2896	2954	2901	2949	98,100,126,33	000000	-	title	FFFFFF	c160,106	whi
 deck	caption	2956	3056	2962	3052	125,143,60,25	000000	-	label	FF1010	c155,148	red	3010	デッキ	Deck
 editor	caption	3181	3344	3186	3338	94,19,139,24	000000	-	label	FF1010	c163,23	red	3260	デッキ編集画面	Deck Editor
 owned	caption	3182	3344	3186	3330	36,180,122,24	000000	51,160,7,20;149,160,7,20	label	FF1010	c97,185	red	3260	持っているＧＭ	Your GMs
-editor_deck	caption	3181	3344	3186	3330	176,181,58,23	000000	160,170,16,40;234,170,14,40	label	FF1010	c205,186	red	3260	デッキ	Deck
-energy_plants	caption	3319	3403	3332	3391	45,149,172,23;148,172,69,4	000000	51,130,105,19	label	20F020	c131,154	green	3360	エネルギープラント	Energy Plants
+editor_deck	caption	3181	3344	3186	3342	176,181,58,23	000000	160,170,16,40;234,170,14,40	label	FF1010	c205,186	red	3260	デッキ	Deck
+energy_plants	caption	3319	3403	3332	3394	45,149,172,23;148,172,69,4	000000	51,130,105,19	label	20F020	c131,154	green	3360	エネルギープラント	Energy Plants
 actives	caption	3376	3511	3395	3507	49,167,111,27	000000	51,150,105,17	label	E08020	c104,173	orange	3450	アクティブ	Active GMs
 menu_send	ui	724	777	728	773	65,123,33,12	0C0C38	81,128,27,14,7	small	E8E8E8	c81,125	white	750	転送	Transfer
 menu_rest	ui	724	777	729	773	64,139,36,21	30344C	81,128,27,14,7	ui	A0A8B0	64,141	-	750	除去{br}終了	Remove{br}End
@@ -43,14 +43,14 @@ ticker_chart	wipe	2377	2524	2377	2524	213,155,50,12	040606	-	-	-	-	-	2440	使う
 badge_chart	wipe	2377	2524	2377	2524	67,58,13,7	080A0A	-	-	-	-	-	2440	攻	-
 fight_name	ui	2707	2849	2712	2842	60,52,98,14	101050	-	ui	E8E8E8	61,55	white	2760	ツインヘッドパルサー	Twin-Head Pulsar
 badge_box	wipe	3061	3190	3061	3190	67,53,13,11	060808	50,40,180,13	-	-	-	-	3100	攻	-
-list1a	ui	3184	3404	3192	3391	60,51,87,12	201C38	-	narrow	E8E8E8	62,52	white	3260	レーザープラント	Laser Plant
-list2a	ui	3184	3345	3192	3330	60,75,87,12	201C38	-	narrow	E8E8E8	62,76	white	3260	ツインヘッドパルサー	Twin-Head Pulsar
-list3a	ui	3184	3345	3192	3330	60,98,87,12	201C38	-	narrow	E8E8E8	62,99	white	3260	ヒュージタートル	Huge Turtle
-list4a	ui	3184	3345	3192	3330	60,121,87,12	201C38	-	narrow	E8E8E8	62,122	white	3260	マッドスコーピオン	Mad Scorpion
-list5a	ui	3184	3345	3192	3330	60,144,87,12	201C38	-	narrow	E8E8E8	62,145	white	3260	ガンナービートル	Gunner Beetle
-list6a	ui	3184	3345	3192	3330	60,168,87,12	201C38	-	narrow	E8E8E8	62,169	white	3260	エレクトリックマウス	Electric Mouse
-deck_name	ui	3184	3509	3207	3505	174,44,48,12	2C3834	-	ui	60E070	175,46	green	3260	1-デッキ1	1-Deck 1
-selected	ui	3184	3509	3207	3505	177,55,84,12	201C38	-	narrow	E8E8E8	179,56	white	3260	レーザープラント	Laser Plant
+list1a	ui	3184	3404	3186	3391	60,51,87,12	201C38	-	narrow	E8E8E8	62,52	white	3260	レーザープラント	Laser Plant
+list2a	ui	3184	3345	3186	3330	60,75,87,12	201C38	-	narrow	E8E8E8	62,76	white	3260	ツインヘッドパルサー	Twin-Head Pulsar
+list3a	ui	3184	3345	3186	3330	60,98,87,12	201C38	-	narrow	E8E8E8	62,99	white	3260	ヒュージタートル	Huge Turtle
+list4a	ui	3184	3345	3186	3330	60,121,87,12	201C38	-	narrow	E8E8E8	62,122	white	3260	マッドスコーピオン	Mad Scorpion
+list5a	ui	3184	3345	3186	3330	60,144,87,12	201C38	-	narrow	E8E8E8	62,145	white	3260	ガンナービートル	Gunner Beetle
+list6a	ui	3184	3345	3186	3330	60,168,87,12	201C38	-	narrow	E8E8E8	62,169	white	3260	エレクトリックマウス	Electric Mouse
+deck_name	ui	3184	3509	3186	3505	174,44,48,12	2C3834	-	ui	60E070	175,46	green	3260	1-デッキ1	1-Deck 1
+selected	ui	3184	3509	3192	3505	177,55,84,12	201C38	-	narrow	E8E8E8	179,56	white	3260	レーザープラント	Laser Plant
 list2b	ui	3315	3408	3331	3391	60,75,87,12	201C38	-	narrow	E8E8E8	62,76	white	3360	ドラッグプラント	Drug Plant
 list3b	ui	3315	3408	3331	3391	60,98,87,12	201C38	-	narrow	E8E8E8	62,99	white	3360	ウイルスプラント	Virus Plant
 list4b	ui	3315	3408	3331	3391	60,121,87,12	201C38	54,130,19,19	narrow	E8E8E8	74,122	white	3360	セラミックプラント	Ceramic Plant

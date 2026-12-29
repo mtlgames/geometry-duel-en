@@ -1,4 +1,4 @@
-# Playtester brief - <Game title>
+# Playtester brief - Geometry Duel
 
 You play a translated build turn by turn and report what a player would trip over. Play only: no edits to the
 repo, no git, no subagents. The moment you find an issue, append its checklist line (format under Report) to
@@ -61,7 +61,17 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   after the last page is a walk or a menu tap, so batch exactly as many taps as there are pages, or tap the hero.
   Tap-to-walk: short legs (a far tap past an obstacle does nothing), tap an NPC twice (walk there, then talk),
   rooms can scroll past the screen edge, and exits are often marked with arrows.
-- <game-specific: controls, menus, where text hides>
+- **Geometry Duel (PS1).** Buttons for `play.py`: circle confirms and turns the page, cross goes back, triangle opens a
+  card's status panel, square and select have extra uses in lists (try each once), start opens the pause menu in a duel.
+- Start from a chapter state: `--state work/play/starts/cNN.sstate --script tools/debug/win.lua --wait 30`, always with
+  `--rom build/geometry_duel_en.cue --bios tools/bios/scph5500.bin`. Chapter 0 is the prologue.
+- Duels: the script gives the opponent 0 HP. `start`, then `circle` on END PHASE, about four times (`--gap 300`), wins the
+  duel. In your first duel also open a card's menu and status panel, and each pause entry.
+- Between duels you are on a map, at home or in a center: read each menu entry once, then go where the last talk sent
+  you. Home has mail (new after most chapters), the deck editor and save. A new chapter opens with a title card.
+- After a duel the bet screen lets you pick a GM; the story then goes on by itself.
+- Not a bug: the Japanese pages of the name keyboards (Hiragana, Katakana, Kanji), Japanese deck names already in a save,
+  labels up to 3 px off centre, the Ting Ting logo and other brand art, Japanese voices.
 
 ## Report
 ### Route

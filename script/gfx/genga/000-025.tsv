@@ -26,7 +26,7 @@ sheet	cover	text	size	jp	en
 005	477,195,30,17;492,212,90,20	482,200,110,30	13	公転 6~8秒で1周	Orbits once{br}every 6-8 s
 005	38,240,70,19	34,241,80,42	11	三角錐状に集まり一本の光となって攻撃	They gather in a{br}pyramid and attack{br}as one beam
 005	156,240,98,27	154,240,108,44	11	三つの衛星、公転・自転を停止し、向きを敵側に向け模様の内側光りだす	Satellites stop orbit{br}and spin, face the foe,{br}patterns light up
-006	63,42,208,26	66,44,220,20	18	NO.6 攻撃防御自己修復	NO.6 Attack/Defense/Self-repair
+006	63,42,208,26	66,44,220,20	18	NO.6 攻撃防御自己修復	NO.6 Attack/Defense/Self-Repair
 006	72,70,150,26	75,74,190,18	16	B 地上 セラミック act	B, Ground, Ceramic, Active
 006	20,339,32,11;20,350,32,11	16,338,52,26	12	攻撃時のびます	Extends to{br}attack
 006	392,322,99,21;395,340,73,20	394,324,122,30	13	攻撃時プラズマ発生(左右 計4門)	Plasma when attacking{br}(left/right, 4 ports)
@@ -98,7 +98,7 @@ sheet	cover	text	size	jp	en
 017	290,99,81,25;313,121,54,24	290,102,100,34	14	5本くらいの放電	About 5{br}sparks
 017	518,88,18,23;529,101,23,25;536,124,22,32	528,104,70,34	14	3角すい	3-sided{br}pyramid
 017	400,258,71,26	404,262,100,17	15	左回転	Turns left
-018	79,34,228,26	82,38,240,18	16	NO 18(合体で攻撃力加算)	NO 18 (attack adds up when merged)
+018	79,34,228,26	82,38,240,18	16	NO 18(合体で攻撃力加算)	NO 18 (merging adds attack power)
 018	119,64,174,21	121,67,185,16	14	C 地上 セラミック act	C, Ground, Ceramic, Active
 018	524,107,58,17	510,108,80,15	12	の発光する{cut}	...glow
 018	533,162,85,19;570,178,25,14	534,162,92,30	12	発射して、一つになる	Fires, merging{br}into one

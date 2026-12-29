@@ -131,7 +131,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "またのお越しをお待ちしております。",
-  "en": "We look forward to your next visit.",
+  "en": "We hope to see you again.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -145,7 +145,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "お買いあげ有り難うございました。",
-  "en": "Thank you for your purchase.",
+  "en": "Thanks for your purchase.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -159,7 +159,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "ＨＰ拡張の限界を超えています。",
-  "en": "That exceeds the HP boost limit.",
+  "en": "That's over the HP limit.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -173,7 +173,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "デッキ容量の限界を超えています。",
-  "en": "That exceeds the deck capacity limit.",
+  "en": "That's over the deck limit.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -187,7 +187,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "お金が足りません。",
-  "en": "You do not have enough money.",
+  "en": "Not enough money.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -243,7 +243,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "そんなにＨＰ拡張できないぜ。",
-  "en": "Can't boost your HP that much, pal.",
+  "en": "HP won't go that high, pal.",
   "status": "done",
   "notes": "",
   "ptr": [
@@ -257,7 +257,7 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "そんなにデッキ増やせないぜ。",
-  "en": "Can't stretch your deck that far, pal.",
+  "en": "No deck gets that big, pal.",
   "status": "done",
   "notes": "",
   "ptr": [

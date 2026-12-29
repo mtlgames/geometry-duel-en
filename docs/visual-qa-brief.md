@@ -13,7 +13,7 @@ Sheets are contact sheets: several screenshots of one run in reading order. An `
 - Japanese still visible on the English side, except a player's own name (see below);
 - text overflowing a box, clipped by a frame, or running off screen;
 - text off-centre where the original centres it: an option in its box, a label, a button;
-- a box, bar or highlight that is a different size from the original's or cuts its text;
+- a box, bar or highlight that is too small for its text or cuts it;
 - garbage tiles, wrong or missing glyphs, a strike or stray pixels across letters;
 - broken line breaks: a word split mid-line, a one-word last line, a line that ends mid-sentence at the page's end;
 - an empty box where text belongs (the original has text there);
@@ -38,8 +38,20 @@ Standing non-bugs, `ok`:
 - runs named `*_messages`, `shop_lines`, `map`, `labels`, `center_names`, `pre_duel_menu`, `fight_controls`,
   `fight_help` put strings in a box in arbitrary order to check their size: two lines that make no sense together, a
   shop line over the pack picture, or a label in a card's name field are fine; judge fit, letters and Japanese only;
+  in `*_messages` a line may also stop at 28 or 30 letters: the picture keeps the size of the message it replaces;
+  a second line of one word ("failed.") is a line of its own that several messages share;
   in `labels`, "#" for the original's "■" is a leftover the game never shows;
 - `fight_help` shows a scrolling line in a small window: only part of it is visible at a time;
+- the keyboards' Hiragana, Katakana and Kanji pages: kept on purpose beside ABC, only their tabs and buttons are English;
+- in movies, a red circle or arrow the original draws over a menu to point at it;
+- a label up to half a letter (3 px) left of centre: letters are drawn in pairs, so odd lengths end in a blank;
+- Japanese deck and player names in the `mixed_*` and `trade_*` sheets: they come from a Japanese save;
+- "GM" after the count on a save slot: the field holds two letters;
+- in movies, labels that appear or go a few frames before or after the picture they belong to, during a fade;
+- menu bars narrower or wider than the original's: the game sizes them to their longest text;
+- the red page arrows drawn over a tutorial slide's own text: the original does the same;
+- wording that differs from a glossary phrase in a line whose Japanese differs too ("You know about the 'Spirit King'?"
+  is 知ってるか, not the glossary's 知らないか), and 'Spirit Kings' in the plural: there are four;
 - the letters A D S R F in ability icons; the English the original already has (TURN, DECK, BUFFER, CONNECT, V-TALK);
 - the logo GEOMETRY DUEL and shop or poster art in story backgrounds;
 - `gallery_art`: scanned concept sheets, designers' notes redrawn in small type; a few signatures stay as drawn;

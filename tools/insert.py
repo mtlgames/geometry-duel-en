@@ -92,6 +92,8 @@ def payload(r, g):
         if not r.get("ptr"):
             pad = min(pad, (r["max"] & ~1) - len(lines[0]))
         lines = [" " * pad + lines[0]]
+    if (g, r["max"]) in (("gamble", 16), ("tutorial", 14)):
+        lines = [lines[0].center(r["max"])]  # the Japanese fills these buttons
     if g == "save_slot":
         # The slot's bar is as wide as its string, and the count follows a label of the full name field.
         lines = [lines[0].ljust(len(r["jp"].encode("cp932")))]

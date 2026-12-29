@@ -257,7 +257,8 @@ if cfg then
 
   -- Hook 2: ADV.BIN auto-trigger loop (0x800C8260) + mode switch (0x800C82DC).
   -- Guarded by ADDR_CUR_OVL == 2 so it never fires in other overlays.
-  if cfg.ovl == 2 and cfg.adv_s1 ~= nil then
+  -- Not for a chapter from its beginning (CHAPTER with ADV_INIT=0): that one starts with its automatic events.
+  if cfg.ovl == 2 and cfg.adv_s1 ~= nil and not (CHAPTER and ADV_INIT == 0 and not SCENE) then
     L.on_exec(0x800C8260, function()
       if adv_patched or peek32(ADDR_CUR_OVL) ~= 2 then return end
       local cnt = peek32(0x800C29A8)
@@ -312,6 +313,18 @@ if STOCK then
   on_check(0x800D2DB8, function(r, sold) r.v0 = sold and 1 or 0 end)  -- on sale on this day
   on_check(0x800D2DDC, function(r) r.v0 = 0 end)                      -- story far enough
   on_check(0x800D2DEC, function(r) r.v1 = r.v0 end)                   -- this shop's kind of pack
+end
+
+-- CHAPTER=N with ADV_INIT=0: a new scenario that begins with chapter N, its events as the game sets them up. The game
+-- zeroes the chapter, then calls its event loader (0x800CD764, a0 = chapter): the first call gets N instead.
+if CHAPTER and ADV_INIT == 0 then
+  local begun = false
+  L.on_exec(0x800CD764, function()
+    if begun or peek32(ADDR_CUR_OVL) ~= 2 then return end
+    begun = true
+    poke32(ADDR_ADV_CH, CHAPTER)
+    PCSX.getRegisters().GPR.n.a0 = CHAPTER
+  end)
 end
 
 -- WIN=1 / LOSE=1: that side's master enters the battle with 0 HP. The words are read once, at the start of the battle.

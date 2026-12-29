@@ -17,4 +17,5 @@ Web searches confirmed **no prior English fan translation, patch, or community R
 | [font-and-rendering.md](font-and-rendering.md) | Custom 11×11 1bpp font, `0x8001c0f0` VRAM text renderer, BIOS/Psy-Q font status, VWF notes | verified |
 | [text.md](text.md) | Encoding, control codes, `.DPK` format, EXE and overlay text ranges, pointer tables | verified |
 | [graphics.md](graphics.md) | Full graphics-text survey (TIMs, packs, VDF textures, tutorial slides, FMVs) | verified (survey) |
+| [qa.md](qa.md) | The tour, stress saves, visual review, playtest starts, leftover-Japanese scan | verified in the emulator |
 | [debug-leads.md](debug-leads.md) | Overlay dispatch, global save struct, chapters/DPKs, leftover debug code for Phase 2 | verified (leads) |

@@ -36,6 +36,18 @@ def test_save_slot_labels_keep_the_length_that_sizes_their_bar():
         assert len(raw) == len(r["jp"].encode("cp932")), r["id"]
 
 
+def test_shop_messages_end_before_the_picture_of_the_item():
+    for r, g in insert.rows():
+        if g == "shopkeeper":
+            assert len(r["en"]) <= 27, r["id"]
+
+
+def test_labels_are_centred_where_the_japanese_fills_the_button():
+    raw = {r["id"]: insert.payload(r, g) for r, g in insert.rows() if g in ("gamble", "tutorial")}
+    assert raw["ADV_800C7B2C"] == b"  Test Fight  "
+    assert raw["ADV_800C7A14"] == b"   See My GMs   "
+
+
 def test_two_byte_letters_start_on_a_pair():
     assert insert.line_bytes("a○", "t") == b"a " + "○".encode("cp932")
     assert insert.line_bytes("a {hero}", "t") == b"a " + "※".encode("cp932")

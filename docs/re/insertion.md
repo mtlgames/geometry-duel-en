@@ -16,8 +16,11 @@
 - Lines are padded to even length (the renderer reads pairs). A two-byte letter starts on an even byte.
 - A line that fills the renderer's rows (dialogue 42, skill effects 20) has no CRLF: it breaks by itself.
 - A line whose Japanese starts with fullwidth spaces keeps that visual centre.
-- A string too long for its slot moves to 0x8001034C..0x80011E00 and its pointer words are rewritten. All 164 were
-  reached by pointer words only: no `lui`/`addiu` pair loads any of them.
+- Lines are wrapped for a 12-letter name. The same line with a 12-letter Japanese name is twice as wide: it may break
+  inside a word, but `wrap.problems` keeps it inside the box.
+- Save slot labels keep the Japanese length: the game sizes the slot's bar by it.
+- A string too long for its slot moves to 0x8001034C..0x80011C00 and its pointer words are rewritten. All 164 were
+  reached by pointer words only: no `lui`/`addiu` pair loads any of them (`tests/test_references.py`).
 - Card commentaries (D10) are gone from the disc: that whole block is ours.
 
 ## Engine patches
@@ -28,6 +31,7 @@
 | ADV 0x800C94F4 -> EXE 0x80021E00 | name substitution (`names.asm`): one pass expands both names as ASCII, lines re-padded; before a two-byte glyph on an odd column the last name letter stays fullwidth |
 | ADV 0x800C9148 | nop: the game's second call (navigator) |
 | ADV 0x800CC298 -> EXE 0x80011E00 | speaker tag draws a converted copy of the navigator's name |
+| MEMEDIT 0x800CA9E0, 0x800CAA14 -> EXE 0x80011C00 | deck rename (`deck.asm`): an ASCII name ("Deck 5") is widened for the editor, a name of letters, digits and spaces is stored back as ASCII |
 | ENTRY 0x800C8630, MEMEDIT 0x800D04E8 | keyboards open on page 3 (ABC, with lower case) |
 | ENTRY 0x800CE3E4, 0x800CD810 | cursor after the default names (ＲＩＤＥ 4, ＮＡＶＩ 4 letters) |
 

@@ -18,8 +18,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/geometry_duel_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Geometry Duel (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 3 --debugger --resume --sav-cases "work/saves/test_*.mcd" --sav-route "1400 -;8 start;350 -;8 start;350 -;8 start;90 -;8 circle;90 -;8 down;40 -;8 circle;450 -;8 circle;120 -;8 circle;450 -;8 circle;450 -" --sav-flag 0x8006BFC0=02`
 - Strview:  `python -X utf8 tools/debug/strview.py --out work/qa/strview --dpk 01001S:0-4` (save editor: `tools/debug/save.py`)
-- Release:  `python -X utf8 tools/release.py --version X.Y`  (written in phase 9; never publish without the user)
-- Clean:    `python -X utf8 tools/skill.py clean.py`  (lists rebuildable/downloadable files; `--yes` deletes)
+- QA (docs/re/qa.md): `python -X utf8 tools/tour.py [RUN ..] [--jp]` (every string and menu, sheets, coverage), `python -X utf8 tools/leftover.py` (Japanese left), `python -X utf8 tools/playtest.py` (chapter starts)
+- Release:  `python -X utf8 tools/release.py --version X.Y`  (never publish without the user); clean up: `python -X utf8 tools/skill.py clean.py` (lists; `--yes` deletes)
 
 ## Paths
 - Original disc: `rom/Geometry Duel (Japan).cue` + `.bin` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`).
