@@ -19,8 +19,10 @@ helps most.
 | Name and deck keyboards | English letters (the ABC page opens first); the Japanese pages are kept |
 | Tutorial movie and credits | English subtitles and labels, credits in English |
 
-Known issues: a few staff names have no published English spelling and use the most common reading. Tested in
-PCSX-Redux, not on a console. Others: [Issues](../../issues).
+Known issues: a few staff names have no published English spelling and use the most common reading. If
+the opponent list at Sick Boy ever shows a row with no name, don't pick it: the game crashes, and so does the Japanese
+disc (seen only when jumping to a chapter with the debug tool). Tested in PCSX-Redux, not on a console. Others:
+[Issues](../../issues).
 
 The patch is for this dump (one track, MODE2/2352): 512,891,232 bytes, CRC32 `3A65D250`, MD5
 `df0c96c268f51512ccda96a2fba18e0f`, SHA-1 `994dde209bc2c2d533bb768ed94dbcf858b25ae7`. Start it from a cold boot, not
