@@ -1,0 +1,6 @@
+# Cold boot, skip the opening movie, open the title menu.
+1800 -
+6 start
+400 -
+6 start
+400 -

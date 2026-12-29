@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+994dde209bc2c2d533bb768ed94dbcf858b25ae7  rom/Geometry Duel (Japan).bin
