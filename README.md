@@ -13,13 +13,18 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story, mail, character profiles | Translated |
+| Menus, cards, card effects, shop, battle help, memory card messages | Translated |
+| Graphics with text, including the designers' notes in the concept-art gallery | Translated |
+| Name and deck keyboards | English letters (the ABC page opens first); the Japanese pages are kept |
+| Tutorial movie and credits | English subtitles and labels, credits in English |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: a few staff names have no published English spelling and use the most common reading. Tested in
+PCSX-Redux, not on a console. Others: [Issues](../../issues).
+
+The patch is for this dump (one track, MODE2/2352): 512,891,232 bytes, CRC32 `3A65D250`, MD5
+`df0c96c268f51512ccda96a2fba18e0f`, SHA-1 `994dde209bc2c2d533bb768ed94dbcf858b25ae7`. Start it from a cold boot, not
+from a savestate of the Japanese disc.
 
 ## What's here
 

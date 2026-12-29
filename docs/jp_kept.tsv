@@ -1,0 +1,82 @@
+#file	offset	text	what it is
+SLPS_015.75	0x958	バッファに対するファイルサイズが大きすぎます	printf message to the debug console
+SLPS_015.75	0xa6bb	ブルに記述されている	printf message to the debug console
+SLPS_015.75	0xa6d5	のオブジェクトが見つかりません	printf message to the debug console
+SLPS_015.75	0xa839	オブジェクトテ	printf message to the debug console
+SLPS_015.75	0xa849	ブルはいっぱいです	printf message to the debug console
+SLPS_015.75	0xa872	該当するオブジェクトは見つかりません	printf message to the debug console
+SLPS_015.75	0xa8ae	該当するオブジェクトは見つかりません	printf message to the debug console
+SLPS_015.75	0xa8f1	は確保できません	printf message to the debug console
+SLPS_015.75	0xa912	に変更します	printf message to the debug console
+SLPS_015.75	0xa938	エリアがいっぱいです	printf message to the debug console
+SLPS_015.75	0xa963	エリアがいっぱいです	printf message to the debug console
+SLPS_015.75	0xa990	該当する	printf message to the debug console
+SLPS_015.75	0xa99c	発見できず	printf message to the debug console
+SLPS_015.75	0xaa32	ブルが見つかりません	printf message to the debug console
+SLPS_015.75	0xaa5b	管理テ	printf message to the debug console
+SLPS_015.75	0xaa63	ブルはいっぱいになりました	printf message to the debug console
+SLPS_015.75	0xab04	アドレスの指定が不正です	printf message to the debug console
+SLPS_015.75	0xab34	アドレス	printf message to the debug console
+SLPS_015.75	0xabdc	プ領域にスタックが侵入	printf message to the debug console
+SLPS_015.75	0xac9c	バッファサイズが必要セクタ数に足りていません	printf message to the debug console
+SLPS_015.75	0xad69	は見つかりません	printf message to the debug console
+SLPS_015.75	0xec7c	氾あ	machine code or data, not text
+SLPS_015.75	0x5ac48	あ形	machine code or data, not text
+SLPS_015.75	0x79837	けだはまろ	character index table
+SLPS_015.75	0x7984b	ェザヅフャヲ	character index table
+SLPS_015.75	0x798b8	ユ宕	character index table
+SLPS_015.75	0x79957	けだはまろ	character index table
+SLPS_015.75	0x7996b	ェザヅフャヲ	character index table
+SLPS_015.75	0x799d8	ユ宕	character index table
+SLPS_015.75	0x80e0f	輹ゅ	machine code or data, not text
+BIN/ADV.BIN	0x1ff	がありません	printf message to the debug console
+BIN/ADV.BIN	0x22e	がエンディングとして定義されていません	printf message to the debug console
+BIN/ADV.BIN	0x2f4	ファイト番号を解決できません	printf message to the debug console
+BIN/ADV.BIN	0x506	ルは処理できません	printf message to the debug console
+BIN/ADV.BIN	0x564	ダミ	placeholder of the map label, replaced before it is drawn (docs/re/marker.md)
+BIN/ADV.BIN	0x56a	テキスト	placeholder of the map label, replaced before it is drawn (docs/re/marker.md)
+BIN/ADV.BIN	0x1320	対戦結果リストに未登録	printf message to the debug console
+BIN/ADV.BIN	0x13d0	この	printf message to the debug console
+BIN/ADV.BIN	0x13d8	番号の	printf message to the debug console
+BIN/ADV.BIN	0x13e2	は辞書に載っていません	printf message to the debug console
+BIN/ADV.BIN	0x166a	は見つかりません	printf message to the debug console
+BIN/ADV.BIN	0x1696	は見つかりません	printf message to the debug console
+BIN/ADV.BIN	0x16bb	バッファサイズが必要セクタ数に足りていません	printf message to the debug console
+BIN/ADV.BIN	0x172c	は見つかりません	printf message to the debug console
+BIN/ENTRY.BIN	0x52cc	蒹レ	machine code or data, not text
+BIN/ENTRY.BIN	0x52e8	蒹ぎ	machine code or data, not text
+BIN/FIGHT.BIN	0xa20e	う腓	machine code or data, not text
+BIN/FIGHT.BIN	0xa7ce	う珱	machine code or data, not text
+BIN/FIGHT.BIN	0xa8b0	膾ヮ	machine code or data, not text
+BIN/FIGHT.BIN	0xa93c	膾ヮ	machine code or data, not text
+BIN/FIGHT.BIN	0xa95c	膾ヮ	machine code or data, not text
+BIN/FIGHT.BIN	0xa9a0	膾ヮ	machine code or data, not text
+BIN/FIGHT.BIN	0x10756	レ苳	machine code or data, not text
+BIN/FIGHT.BIN	0x14c02	ヤ膾	machine code or data, not text
+BIN/FIGHT.BIN	0x15cd0	姓レ	machine code or data, not text
+BIN/FIGHT.BIN	0x15e0a	ぎ限	machine code or data, not text
+BIN/FIGHT.BIN	0x15f5a	ぎ搬	machine code or data, not text
+BIN/FIGHT.BIN	0x1613a	レ瑶	machine code or data, not text
+BIN/FIGHT.BIN	0x1620e	レ瑶	machine code or data, not text
+BIN/FIGHT.BIN	0x17bdc	惓ぎ	machine code or data, not text
+BIN/FIGHT.BIN	0x18184	惓ぎ	machine code or data, not text
+BIN/FIGHT.BIN	0x181fc	惓ぎ	machine code or data, not text
+BIN/FIGHT.BIN	0x18280	惓ぎ	machine code or data, not text
+BIN/FIGHT.BIN	0x1d6b4	山ヴ	machine code or data, not text
+BIN/FIGHT.BIN	0x1d6c0	山う	machine code or data, not text
+BIN/FIGHT.BIN	0x1d9e0	山ヴ	machine code or data, not text
+BIN/FIGHT.BIN	0x1d9ec	山う	machine code or data, not text
+BIN/FIGHT.BIN	0x1dede	う梠	machine code or data, not text
+BIN/MEMEDIT.BIN	0xa3ec	鏥レ	machine code or data, not text
+BIN/MEMEDIT.BIN	0xa40c	鏥ぎ	machine code or data, not text
+BIN/MEMEDIT.BIN	0xa45c	腟レ	machine code or data, not text
+BIN/MEMEDIT.BIN	0xa47c	腟ぎ	machine code or data, not text
+BIN/SAVELOAD.BIN	0x28	みそでんがくともやしいため	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/SAVELOAD.BIN	0x54	ながしそうめんとニシンそば	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/SAVELOAD.BIN	0x80	いかそうめんとハヤシライス	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/TRADE.BIN	0x24	みそでんがくともやしいため	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/TRADE.BIN	0x50	ながしそうめんとニシンそば	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/TRADE.BIN	0x7c	いかそうめんとハヤシライス	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/VERSUS.BIN	0x60	みそでんがくともやしいため	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/VERSUS.BIN	0x8c	ながしそうめんとニシンそば	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)
+BIN/VERSUS.BIN	0xb8	いかそうめんとハヤシライス	placeholder save row, overwritten before the slot list is drawn (docs/re/marker.md)

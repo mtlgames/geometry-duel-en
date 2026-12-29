@@ -215,6 +215,19 @@ def insert(tree):
     engine(tree)
 
 
+def boxed(r, g, text, width):
+    """(jp, text) for boxes.py: what the box draws of the Japanese and of a string of ours."""
+    jp = r["jp"].replace("{br}", r"\n").replace("{hero}", "ライド").replace("{navi}", "ナビ")
+    if g == "battle_menu":
+        jp, text = jp.strip(), text.strip()
+    if g == "status_count":
+        jp, text = jp[:6], text[:12]
+    if g in ("navi_prompt", "rename_prompt", "location"):
+        # Original uploads only this prefix. Never trim English.
+        jp = jp.encode("cp932")[:width].decode("cp932", "ignore")
+    return jp, text
+
+
 def export():
     QA.mkdir(parents=True, exist_ok=True)
     limits = budgets()
@@ -224,14 +237,7 @@ def export():
             if g in INACTIVE:
                 print(tag, r["id"], g, sep="\t", file=inactive)
             width, height = limits[g]
-            jp = r["jp"].replace("{br}", r"\n").replace("{hero}", "ライド").replace("{navi}", "ナビ")
-            if g == "battle_menu":
-                jp, text = jp.strip(), text.strip()
-            if g == "status_count":
-                jp, text = jp[:6], text[:12]
-            if g in ("navi_prompt", "rename_prompt", "location"):
-                # Original uploads only this prefix. Never trim English.
-                jp = jp.encode("cp932")[:width].decode("cp932", "ignore")
+            jp, text = boxed(r, g, text, width)
             text = text.replace("{hero}", "Floyd ").replace("{navi}", "Sky ")
             en = r"\n".join(line[i:i+width] for line in text.split("\r\n")
                             for i in range(0, len(line), width))

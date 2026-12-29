@@ -238,10 +238,23 @@ def key(name, addr):
 
 
 def export(tree, out):
-    """strings.tsv (id, key of the place the game reads it) and text.tsv (id, group, jp, en) of a finished tree."""
-    places, texts, files = [], ["id\tgroup\tjp\ten"], {}
+    """Of a finished tree: strings.tsv (id, key of the place the game reads it), text.tsv (id, group, jp, en) and
+    lines.tsv (the same for boxes.py: once per box the string is drawn in, broken into the lines drawn there)."""
+    places, texts, lines, files = [], ["id\tgroup\tjp\ten"], [], {}
     for r, g in rows():
         name = r["id"].split("_")[0]
+        drawn, parts = payload(r, g).decode("cp932"), wrap.layout(r, r["en"])
+        if g in wrap.FIELDS:
+            if g in wrap.WRAPS:  # one template over two rows, broken by the box
+                width = wrap.LIMITS[g][0]
+                drawn = "\n".join(drawn[i:i+width] for i in range(0, len(drawn), width))
+        elif len(parts) > 1:
+            drawn = "\n".join(parts)
+        for code in (*NAMES, *NAMES.values()):
+            drawn = drawn.replace(code, "x" * wrap.NAME)
+        for n, box in enumerate(marker.variants(r, g), 1):
+            jp, en = marker.boxed(r, box, drawn, wrap.LIMITS[box][0])
+            lines.append("\t".join((r["id"] + f"#{n}" * (n > 1), box, jp, en.rstrip(" ").replace("\n", r"\n"))))
         if name == "DPK":
             at = key(name, r["offset"])
         elif len(payload(r, g)) > r["max"]:
@@ -254,6 +267,7 @@ def export(tree, out):
         texts.append("\t".join((r["id"], g, r["jp"], r["en"])))
     (out / "strings.tsv").write_text("\n".join(places) + "\n", "utf8")
     (out / "text.tsv").write_text("\n".join(texts) + "\n", "utf8")
+    (out / "lines.tsv").write_text("\n".join(lines) + "\n", "utf8")
 
 
 def apply(tree, log=None):
