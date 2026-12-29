@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started (phase 6 passed 2026-12-29).
+- **Phase:** 8. QA in the emulator: not started (phase 7 passed 2026-12-30).
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -26,14 +26,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Graphics: GFX-01..12 redrawn by `tools/gfx.py`. Seen in the game on a test disc (`gfx.py disc build/gfx`): title, both name entries, slides B_54/B_55/B_72, defense banner, round badges, gallery legend. Not seen yet: attack and motion banners, deck rename (GFX-04), deck and trade icons (GFX-05/06), the F icon (GFX-07).
   - Concept art (GFX-13): of the 204 gallery sheets, 174 have the designers' notes in English, sheet 021 only has faint scraps wiped, and 29 have no Japanese and are unchanged (`script/gfx/genga/`, drawn by `tools/genga.py`). A second agent compared the 174 with their originals, and its findings (64 sheets) are fixed. Codex compared sheet 021 (ok). Seen in the game: sheet 6 (gallery, select a GM, Square).
   - Movies: `script/fmv/` has the tutorial narration (31 timed lines with speaker), every Japanese label on its picture (30 burned-in captions and the filmed game screens) and the credits. `tools/fmv.py check` proves the labels on the decoded frames; `fmv.py sheet` shows them. `OP.STR` has no speech.
-- **Next:** Phase 7. Read `docs/re/marker.md`, `docs/re/graphics.md` and `tools/wrap.py` first.
-  - First: settle the 3 open notes in `docs/polish.md` with `batches.py fix FILE --since none` (check each suggestion against the Japanese). An edit voids that chapter's story verdict: run `batches.py chapters`, `qa_gate.py init`, then `review.py story CHAPTER` and `qa_gate.py verdict`.
-  - Text: extend `tools/build.py` with the paired renderer from `tools/marker.py`, `wrap.layout()` and relocation. Entries with `ptr` may move (free space: the `card_flavor` region 0x8001034C..0x800178C0); the others must fit their slot's `max`.
-  - Dialogue rows of exactly 40 letters: pad to 42, since the typewriter counts CR before LF at the 40-byte boundary.
-  - Check on screen: `EXE_800198E0` (Attack effect: the game draws the number after "Attack Power" on row 3; the Japanese leaves it letter columns 14 to 20), deck prompts (`deck_format`, drawn after a 20-byte deck name), the unit after counts ("GM"), YES/NO and OFF/ON toggles, keyboard tabs (`ABC`, `!?#`).
-  - Name entry must start on the ABC page and hold lower case.
-  - Graphics: call `gfx.apply(tree)` in the build (concept art included), then look at the gallery's Art pages in the emulator. The concept art changes 1.4 MB of pixels; still measure the patch with `patchaudit.py`.
-  - Movies: draw subtitles and labels at run time in `STFROL.BIN` (rows below y=210 are black), or re-encode only the black credits movie. Never re-encode the tutorial (patch carry limit). `fmv.paint()` is the reference. First find out whether the player shows 24-bit frames: sprites can't draw over those, so labels would go into the decoded strips before upload.
+- Phase 7 (2026-12-30) passed: `python -X utf8 tools/phase7.py` (about 2 minutes). See `docs/re/insertion.md`.
+  - `tools/build.py` now builds the English disc: 2,755 strings (164 moved into the card-commentary block), graphics
+    and concept art, player names drawn as ASCII, both name keyboards opening on ABC, and English painted on the
+    tutorial and credits movies at run time. The xdelta patch is 3.1 MB and `patchaudit.py` finds no original data.
+  - The 3 open polish notes and the new story-pass notes are settled; every chapter has a current verdict.
+  - Seen on screen from a cold boot: title menus, both name entries and the deck rename, story dialogue with a
+    typed name, shop, map, pre-duel, battle HUD / card detail / pause / help, deck editor and prompts, save, load,
+    trade and versus messages, gallery (grid, status, one art sheet, exit prompt), the tutorial movie (1,264 frames
+    matched the reference, no Japanese) and the whole credits scroll.
+- **Next:** Phase 8 (visual QA). The tour must reach, and has not yet seen:
+  - attack and motion phase banners, deck and trade ability icons at zoom, the F icon (GFX-07), the attack effect
+    with its number (EXE_800198E0), endings, chapter cards, character profiles, concept-art pages with notes;
+  - stress saves: a 12-letter name, a Japanese-era save (names stay Japanese, drawn fullwidth), renamed decks.
+  - Look at: the deck delete prompts keep the original's wide gap after a short deck name; deleting a letter from
+    a default deck name on the rename screen removes two ASCII letters at once.
+  - `tools/debug/measure.py --rom build/geometry_duel_en.cue --out work/qa/...` runs the phase 5 scenes on the build.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) a few staff names have no published English spelling and use the most common reading (D14).
   Also not blocking: keyboard input in the emulator's own window was not tried: it needs a person,

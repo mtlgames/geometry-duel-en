@@ -21,4 +21,8 @@
 - `references/translation.md` §Review: order the story chapters by event, not by file name (W and L sorted before S, so results came before the match).
 - `references/translation.md` §Voiced FMV: a cover over burned-in captions must outlast the fade. A correlation threshold missed 1 to 4 faint frames at the ends of 24 of 30 captions; look at the frame just before and just after each cover.
 - `references/translation.md` §Review: a review file nobody gates on gets waived. Make the phase check read the movie review too, and fail when the text changed after it.
+- `references/platform-ps1.md`: the stock Psy-Q STR player shows 24-bit frames (DISPENV width 480 for 320 px), so GPU sprites cannot subtitle it. Paint each 16 px strip before the slice callback's `LoadImage`; the sector header's frame number (+8) latched at `DecDCTin` matches ffmpeg's frame index + 1.
+- `references/platform-ps1.md`: check where a register holds menu state before hunting RAM: the name entry's page was `s0` in the main loop, so a RAM diff across pages found nothing.
+- `references/platform-ps1.md`: an LBA-0 alias file (here `CHIM/LOGO.STR`) changes when any early file changes. Leave it out of per-file disc diffs.
+- `references/emulator-qa.md`: `L.dump_ram` wrote no file on PCSX-Redux. Write `PCSX.getMemPtr()` out with `io.open` instead.
 - `assets/visual-qa-brief.md`: agents in parallel share one scratchpad. Give each its own folder: a helper called `genga.py` there shadowed the repo's module for another script.

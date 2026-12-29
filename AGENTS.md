@@ -7,7 +7,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check, boots the original disc)
 - Check:    `python -X utf8 tools/check.py`  (dump hash, tests; the pre-commit hook runs this)
 - Extract:  `python -X utf8 tools/extract.py --out work/redump` (choose an empty directory, compare with `script/`)
-- Build:    `python -X utf8 tools/build.py`  -> build/geometry_duel_en.cue + .bin  (unchanged Japanese disc until insertion)
+- Build:    `python -X utf8 tools/build.py`  -> build/geometry_duel_en.cue + .bin  (English; see docs/re/insertion.md)
+- Phase 7: `python -X utf8 tools/phase7.py`  (check, fresh build, strings and write ranges on disc, boot)
 - Identity: `python -X utf8 -m pytest -q tests/test_identity.py`  (fresh unpack, repack and byte comparison)
 - Marker: `python -X utf8 tools/marker.py build`, `python -X utf8 tools/debug/measure.py --suite`, `python -X utf8 tools/marker.py check` (see docs/re/marker.md)
 - Text: `python -X utf8 tools/batches.py lint|split|check|merge|fix|chapters` (`--help`), box layout in `tools/wrap.py`; reviews: `python -X utf8 tools/review.py batch b001 ..|story`

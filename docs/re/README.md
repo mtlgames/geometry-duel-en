@@ -12,6 +12,7 @@ Web searches confirmed **no prior English fan translation, patch, or community R
 |---|---|---|
 | [memory-map.md](memory-map.md) | Disc header, `SLPS_015.75` EXE layout, `$gp`, BSS, 10 overlays, heap init, free space | verified |
 | [marker.md](marker.md) | Paired font, marker tour, measured widths, dormant tables and template constraints | verified on stress build, preview exceptions listed |
+| [insertion.md](insertion.md) | How the build inserts text, names and movie English; free space left | verified in the emulator |
 | [containers.md](containers.md) | Compression (none), `.VDF` archives + 3 FAT tables, `.TIM` packs, `.STR`/`.XA` media | verified |
 | [font-and-rendering.md](font-and-rendering.md) | Custom 11×11 1bpp font, `0x8001c0f0` VRAM text renderer, BIOS/Psy-Q font status, VWF notes | verified |
 | [text.md](text.md) | Encoding, control codes, `.DPK` format, EXE and overlay text ranges, pointer tables | verified |

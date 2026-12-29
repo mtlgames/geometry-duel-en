@@ -1,0 +1,45 @@
+"""The bytes insert.py writes: pairs for the renderer, line breaks, fixed layouts."""
+import sys
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import insert  # noqa: E402
+import movie  # noqa: E402
+import wrap  # noqa: E402
+
+
+def test_every_string_is_pairs_and_fits_its_slot_or_has_a_pointer():
+    for r, g in insert.rows():
+        raw = insert.payload(r, g)
+        assert len(raw) % 2 == 0, r["id"]
+        assert 0 not in raw, r["id"]
+        assert len(raw) <= r["max"] or r.get("ptr"), r["id"]
+        for line in raw.split(b"\r\n"):
+            assert len(line) % 2 == 0, r["id"]
+
+
+@pytest.mark.parametrize("first, breaks", [("x" * 20, 0), ("x" * 19, 0), ("x" * 18, 1)])
+def test_a_full_row_breaks_itself(first, breaks):
+    entry = {"id": "EXE_800189F0", "box": "skill_effect", "jp": "a", "en": first + "{br}end", "max": 64, "ptr": [0],
+             "status": "done"}
+    assert wrap.budget(entry)[0] == "skill_effect"
+    assert insert.payload(entry, "skill_effect").count(b"\r\n") == breaks
+
+
+def test_two_byte_letters_start_on_a_pair():
+    assert insert.line_bytes("a○", "t") == b"a " + "○".encode("cp932")
+    assert insert.line_bytes("ab{hero}", "t") == b"ab" + "※".encode("cp932")
+
+
+def test_cover_rectangles_cover_the_mask_exactly():
+    mask = np.zeros((240, 320), bool)
+    mask[3:9, 5:40] = True
+    mask[5:7, 10:12] = False
+    again = np.zeros_like(mask)
+    for x, y, w, h in movie.rectangles(mask):
+        assert not again[y:y+h, x:x+w].any()
+        again[y:y+h, x:x+w] = True
+    assert (again == mask).all()
