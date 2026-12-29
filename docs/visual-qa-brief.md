@@ -44,6 +44,7 @@ Standing non-bugs, `ok`:
 - `fight_help` shows a scrolling line in a small window: only part of it is visible at a time;
 - the keyboards' Hiragana, Katakana and Kanji pages: kept on purpose beside ABC, only their tabs and buttons are English;
 - in movies, a red circle or arrow the original draws over a menu to point at it;
+- a one-word last line in the designers' handwritten notes (`gallery_art_*`): they are fitted around the drawings;
 - a label up to half a letter (3 px) left of centre: letters are drawn in pairs, so odd lengths end in a blank;
 - Japanese deck and player names in the `mixed_*` and `trade_*` sheets: they come from a Japanese save;
 - "GM" after the count on a save slot: the field holds two letters;
