@@ -1,7 +1,8 @@
 """Put the English into an unpacked disc tree: engine patches, then text. build.py calls apply(tree).
 
 Text goes back into its own slot when it fits. A longer string with a pointer moves to the card-commentary block
-(0x8001034C..0x800178C0, never shown: docs/decisions.md D10), which stays resident under every overlay.
+(0x8001034C..0x800178C0, never shown: docs/decisions.md D10), which stays resident under every overlay. The top of
+that block, from 0x80012000, holds the movie painter (movie.asm) and its data (movie.py).
 """
 import json
 import struct
@@ -9,12 +10,14 @@ import subprocess
 
 import extract
 import marker
+import movie
 import wrap
 
 ROOT = marker.ROOT
 EXE_BASE = 0x8000F800
 OVERLAY = 0x800C6690
-FREE = (0x8001034C, 0x800178C0)
+FREE = (0x8001034C, 0x80012000)
+FREE_END = 0x800178C0  # end of the commentary block
 ROW = {"dialogue": 42, "skill_effect": 20}  # a line this long fills its rows: the renderer breaks it by itself
 NAMES = {"{hero}": "※", "{navi}": "＃"}
 IDEOGRAPHIC = "\u3000"
@@ -183,6 +186,32 @@ def engine(tree):
             raise ValueError(f"names.asm wrote outside its ranges in {path}")
 
 
+def movies(tree):
+    """English on the tutorial and credits movies (movie.asm)."""
+    exe = tree / extract.EXE
+    stfrol = tree / "BIN/STFROL.BIN"
+    before = exe.read_bytes(), stfrol.read_bytes()
+    font = before[0].find(marker.font())
+    if font < 0:
+        raise ValueError("The engine's font is missing: run engine() first")
+    data = tree / "movie.bin"
+    data.write_bytes(movie.block(EXE_BASE + font))
+    size = data.stat().st_size
+    subprocess.run([marker.TOOLS / "armips/armips.exe", marker.TOOLS / "movie.asm", "-erroronwarning"],
+                   cwd=tree, check=True)
+    data.unlink()
+    for path, old, ranges in ((exe, before[0], [(0x80012000 - EXE_BASE, FREE_END - EXE_BASE)]),
+                              (stfrol, before[1], [(a - OVERLAY, a - OVERLAY + 8) for a in (0x800C6E30,)] +
+                                                  [(a - OVERLAY, a - OVERLAY + 4) for a in (0x800C6910, 0x800C6D40)])):
+        after = bytearray(path.read_bytes())
+        for a, b in ranges:
+            after[a:b] = old[a:b]
+        if after != old:
+            raise ValueError(f"movie.asm wrote outside its ranges in {path.name}")
+    print(f"movies: {size:,} bytes of data, {movie.LIMIT - 0x80012600 - size:,} free", flush=True)
+
+
 def apply(tree):
     engine(tree)
     text(tree)
+    movies(tree)
