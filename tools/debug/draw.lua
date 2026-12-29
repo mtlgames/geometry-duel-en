@@ -5,6 +5,7 @@ local function word(a)
   return mem[i] + 256 * mem[i+1]
 end
 local seen = {}
+local overlay_now
 local function setword(a, v)
   for i = 0, 3 do
     mem[(a+i)%0x200000] = v%256
@@ -33,8 +34,8 @@ if STRESS then
   end)
   hook(2, 0x800d0260, function(r)
     setword(r.s0, 1)
-    setword(r.s0+8, 0x80022000)
-    write(0x22002, assert(MAIL))
+    setword(r.s0+8, 0x80011c00)  -- unused end of the string pool (the card commentaries on the original disc)
+    write(0x11c02, assert(MAIL))
   end)
   hook(3, 0x800d8544, function(r)
     if L.frame > 1200 then setword(0xc1dcc, 0) end
@@ -67,8 +68,12 @@ L.on_exec(0x8001c0f0, function()
   end
   local key = string.format("%05x %05x %dx%d %d,%d %s", (r.ra-8)%0x200000, ptr,
       word(r.sp+28), word(r.sp+32), r.a1%65536, r.a2%65536, raw)
-  if not seen[key] then
+  if word(0x6bfc0) ~= overlay_now then
+    overlay_now = word(0x6bfc0)
+    L.log("OVL " .. overlay_now)  -- tools/tour.py: which overlay the next lines' addresses belong to
+  end
+  if not seen[overlay_now .. key] then
     L.log("DRAW " .. L.frame .. " " .. key)
-    seen[key] = true
+    seen[overlay_now .. key] = true
   end
 end)

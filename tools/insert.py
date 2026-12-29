@@ -90,6 +90,9 @@ def payload(r, g):
         if not r.get("ptr"):
             pad = min(pad, (r["max"] & ~1) - len(lines[0]))
         lines = [" " * pad + lines[0]]
+    if g == "save_slot":
+        # The slot's bar is as wide as its string, and the count follows a label of the full name field.
+        lines = [lines[0].ljust(len(r["jp"].encode("cp932")))]
     out = bytearray()
     for i, text in enumerate(lines):
         raw = even(line_bytes(text, r["id"]))
@@ -220,6 +223,34 @@ def movies(tree, log):
                                 for a, n in ((0x800C6E30, 8), (0x800C6910, 4), (0x800C6D40, 4))])):
         patched(log, tree, path, old, ranges, "movie.asm")
     print(f"movies: {size:,} bytes of data, {movie.LIMIT - 0x80012600 - size:,} free", flush=True)
+
+
+def key(name, addr):
+    """One number per place in memory, for textcover.py. The overlays share an address, so they get a prefix; DPK
+    strings use their disc offset."""
+    prefix = {"EXE": 0, "DPK": 0xD}.get(name)
+    if prefix is None:
+        prefix = 0x10 + sorted(extract.POOLS).index(name)
+    return prefix << 32 | addr
+
+
+def export(tree, out):
+    """strings.tsv (id, key of the place the game reads it) and text.tsv (id, group, jp, en) of a finished tree."""
+    places, texts, files = [], ["id\tgroup\tjp\ten"], {}
+    for r, g in rows():
+        name = r["id"].split("_")[0]
+        if name == "DPK":
+            at = key(name, r["offset"])
+        elif len(payload(r, g)) > r["max"]:
+            path = marker.path_for(r)
+            data = files.setdefault(path, (tree / path).read_bytes())
+            at = struct.unpack_from("<I", data, r["ptr"][0])[0]  # moved into the executable
+        else:
+            at = key(name, int(r["id"].split("_")[1], 16))
+        places.append(f"{r['id']}\t{at:X}")
+        texts.append("\t".join((r["id"], g, r["jp"], r["en"])))
+    (out / "strings.tsv").write_text("\n".join(places) + "\n", "utf8")
+    (out / "text.tsv").write_text("\n".join(texts) + "\n", "utf8")
 
 
 def apply(tree, log=None):

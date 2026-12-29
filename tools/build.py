@@ -80,7 +80,9 @@ def build_english(output, log=None):
         unpack(stage)
         insert.apply(stage / "tree", log)
         gfx.apply(stage / "tree", log)
-        return repack(stage, output)
+        image = repack(stage, output)
+        insert.export(stage / "tree", output)
+        return image
 
 
 if __name__ == "__main__":

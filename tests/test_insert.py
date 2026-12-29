@@ -29,6 +29,13 @@ def test_a_full_row_breaks_itself(first, breaks):
     assert insert.payload(entry, "skill_effect").count(b"\r\n") == breaks
 
 
+def test_save_slot_labels_keep_the_length_that_sizes_their_bar():
+    slots = [(r, insert.payload(r, g)) for r, g in insert.rows() if g == "save_slot"]
+    assert len(slots) == 4
+    for r, raw in slots:
+        assert len(raw) == len(r["jp"].encode("cp932")), r["id"]
+
+
 def test_two_byte_letters_start_on_a_pair():
     assert insert.line_bytes("a○", "t") == b"a " + "○".encode("cp932")
     assert insert.line_bytes("ab{hero}", "t") == b"ab" + "※".encode("cp932")

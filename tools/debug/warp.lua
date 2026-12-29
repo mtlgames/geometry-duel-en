@@ -192,6 +192,9 @@ local cfg = nil
 if SCENE and SCENE ~= "" then
   cfg = SCENES[SCENE]
   if not cfg then error("warp.lua: unknown SCENE=" .. tostring(SCENE)) end
+  if CHAPTER then cfg.chapter = CHAPTER end  -- the scene as it is in that chapter
+  if FIGHT then cfg.fight_no = FIGHT end
+  if ADV_INIT then cfg.adv_init = ADV_INIT end  -- 1: the scenario is under way (what follows a duel, not the opening)
 elseif DPK and DPK ~= "" then
   cfg = { ovl = 2, adv_s1 = 1, dpk = DPK, dpk_rec = DPK_REC, all_gms = true }
 elseif FIGHT then
@@ -204,6 +207,7 @@ local warped = (cfg == nil)  -- no SCENE: sav-cases mode (flag check + cheats on
 local adv_patched = false
 local dpk_rec_patched = false
 local pressed_queued = false
+local extra_shots, extra_end = {}, nil
 
 if cfg then
   -- Hook 1: main() overlay dispatch at 0x8001B640 (SLPS_015.75 resident code)
@@ -230,12 +234,24 @@ if cfg then
         L.press(step[2], step[1])
       end
     end
+    -- EXTRA="down circle ..": more buttons, GAP frames apart ("-" waits, "-300" waits 300). With SHOOT=1 the screen
+    -- is shot before the first and after each, just before the next press: k000.png, k001_down.png, ...
     if EXTRA then
-      L.press("-", 420)
+      local t = L.frame + (LEAD or 420)
+      for _, step in ipairs(cfg.press or {}) do t = t + step[1] end
+      L.press("-", LEAD or 420)
+      extra_shots[t - 2] = "k000.png"
+      local i = 0
       for button in EXTRA:gmatch("%S+") do
-        L.press(button, 8)
-        L.press("-", 75)
+        local wait = button:match("^%-(%d*)$")
+        local hold = wait and 0 or 8
+        local gap = wait and wait ~= "" and tonumber(wait) or GAP or 75
+        if not wait then L.press(button, hold) end
+        L.press("-", gap)
+        t, i = t + hold + gap, i + 1
+        extra_shots[t - 2] = string.format("k%03d_%s.png", i, wait and "wait" or button)
       end
+      extra_end = t
     end
   end)
 
@@ -281,6 +297,30 @@ if cfg then
   end
 end
 
+-- STOCK='5-11': the shop sells exactly these records of its table (0..26), whatever the chapter.
+if STOCK then
+  local lo, hi = STOCK:match("(%d+)%-(%d+)")
+  lo, hi = tonumber(lo), tonumber(hi)
+  local function on_check(pc, fn)
+    L.on_exec(pc, function()
+      if peek32(ADDR_CUR_OVL) ~= 2 then return end
+      local r = PCSX.getRegisters().GPR.n
+      local i = (r.s1 % 0x200000 - 0xDC590) / 398
+      fn(r, i >= lo and i <= hi)
+    end)
+  end
+  on_check(0x800D2DB8, function(r, sold) r.v0 = sold and 1 or 0 end)  -- on sale on this day
+  on_check(0x800D2DDC, function(r) r.v0 = 0 end)                      -- story far enough
+  on_check(0x800D2DEC, function(r) r.v1 = r.v0 end)                   -- this shop's kind of pack
+end
+
+-- WIN=1 / LOSE=1: that side's master enters the battle with 0 HP. The words are read once, at the start of the battle.
+if WIN or LOSE then
+  L.on_exec(WIN and 0x800CC00C or 0x800CBF9C, function()
+    if peek32(ADDR_CUR_OVL) == 3 then poke16(WIN and 0x800EAACE or 0x800EAACC, 0) end
+  end)
+end
+
 -- PROJECT 4: opt-in cheats
 local function cheats()
   if FAST then
@@ -297,6 +337,10 @@ end
 local last
 L.on_frame(function(n)
   cheats()
+  if SHOOT and extra_end then
+    if extra_shots[n] then L.shot(extra_shots[n]) end
+    if n >= extra_end then L.stop() end
+  end
   if SCENE_FLAG then
     local ok = warped and peek(SCENE_FLAG) == SCENE_VAL
     if ok ~= last then
