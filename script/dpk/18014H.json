@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "まずは肩慣らしだ。{br}いきなり負けちゃ話にもならねぇぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "First, a little warm-up.{br}If I lose right out of the gate, I'm a joke.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "エントリーナンバーを確認いたしますので、{br}しばらくお待ちください。",
-  "en": "",
-  "status": "todo",
+  "en": "Please wait a moment while I confirm your entry number.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ！マスター。ご・無・沙……",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ、どうした？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, what's wrong?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "だ、大丈夫。なんでもないわ。",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm all right. It's nothing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ならいいけど……。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, if you say so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "Well then, good luck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます。",
-  "en": "",
-  "status": "todo",
+  "en": "It is now time for a preliminary match of the World GMD Championship.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おお、やってるやってる……",
-  "en": "",
-  "status": "todo",
+  "en": "Heh, they're at it, all right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "オッス、今日はずいぶんと遅いご登場だな。{br}キーベのヤツもとっくに来てるぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey. You're making a pretty late entrance today. Even Keebe got here ages ago.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "キーベも来てるのか。でも俺はお前らみたい{br}にヒマじゃないんだよ。{br}ちょっとワケありでね、朝帰りってヤツ。",
-  "en": "",
-  "status": "todo",
+  "en": "Keebe's here too? Well, I don't have time to kill like you guys. Had a little something going on. Didn't get home till morning, you know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "またまた！{br}どーせ一晩中ＧＭＤしてたんだろ、ここで。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, sure!{br}You were here playing GMD all night, weren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あ……バレる？",
-  "en": "",
-  "status": "todo",
+  "en": "Uh... That obvious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "{hero}、今日も学校サボッたろ？{br}マリエちゃん、激怒してたぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "{hero}, you cut school again today, didn't you? Marie-chan was furious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "怒らせとけばいいンだよ。{br}幼なじみだからって、いちいちうるさいっ{br}てえの！",
-  "en": "",
-  "status": "todo",
+  "en": "So let her be furious. Just 'cause we grew up together doesn't mean she gets to nag me about every little thing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "お前ねえ、もったいないよ？{br}彼女可愛いよ、結構イイ線行ってるよ。{br}あんな子に心配して貰えるなんて、お前{br}幸せ者だよ？",
-  "en": "",
-  "status": "todo",
+  "en": "Man, what a waste. She's cute, you know. Way up there, if you ask me. With a girl like that worrying about you, you're one lucky guy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そんないいモンじゃないって！",
-  "en": "",
-  "status": "todo",
+  "en": "It's not as great as it sounds!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "誰だ？",
-  "en": "",
-  "status": "todo",
+  "en": "Who is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うっ、マリエ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, Marie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "う、じゃないわよ。今どこ？{br}またシックボーイでしょう。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you 'ugh' me. Where are you? At Sick Boy again, I suppose.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どこでもいいだろ……！",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine! What does it matter where I am...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "良くない！これから行くって言ったのに、{br}黙って出かけちゃうなんてひどいじゃない！",
-  "en": "",
-  "status": "todo",
+  "en": "It is not fine! I told you I was coming over, and you just walked out on me. That's awful!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "悪かったって。",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, okay, I'm sorry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "とにかく、今から行くから！{br}今度こそ、ぜぇったい動かないでよね！！",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I'm coming over right now!{br}And this time, do NOT move one inch!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ククク……！",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……なんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "...What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ぜぇったい動かないでよねぇ☆",
-  "en": "",
-  "status": "todo",
+  "en": "Do NOT move one inch~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……殺すぞ！",
-  "en": "",
-  "status": "todo",
+  "en": "...I'll kill you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "照れるな照れるな！",
-  "en": "",
-  "status": "todo",
+  "en": "Aw, don't be shy, don't be shy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "……ところでさ、お前が探していた例の{br}『精霊王』ってＧＭ、見つかったか？",
-  "en": "",
-  "status": "todo",
+  "en": "...By the way, that GM you were looking for, the 'Spirit King.' Ever find it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "関係ないだろ。あれは俺の獲物だ！",
-  "en": "",
-  "status": "todo",
+  "en": "None of your business. That one's mine!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "おやおや、熱くなっちゃって。{br}その様子じゃ、まだみたいだな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, well, look who's getting all worked up. I take it that's a 'not yet'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ま、『精霊王』といえば超レアな幻のＧＭ{br}だからな。そうそう見つかりゃしないって。{br}ゆっくりと、気長に探すんだな。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, the 'Spirit King' is an ultra-rare, legendary GM. It's not gonna turn up that easily. Take your time. Be patient.",
+  "status": "done",
   "notes": ""
  }
 ]

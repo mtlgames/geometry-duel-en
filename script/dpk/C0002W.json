@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "いいだろう。負けは負けだ。",
-  "en": "",
-  "status": "todo",
+  "en": "All right. A loss is a loss.",
+  "status": "done",
   "notes": ""
  }
 ]

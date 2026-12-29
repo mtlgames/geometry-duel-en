@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "こりゃあ……！",
-  "en": "",
-  "status": "todo",
+  "en": "What the...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "親父さん！？",
-  "en": "",
-  "status": "todo",
+  "en": "Sir!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "なんでもない……イズルだ。{br}なに、ちょっと暴れただけだ。",
-  "en": "",
-  "status": "todo",
+  "en": "It is nothing... It was Izuru. He merely lost his temper a little.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエは！",
-  "en": "",
-  "status": "todo",
+  "en": "What about Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "大丈夫、何もされていない。{br}『神』のことを教えたが、『精霊王』は渡せ{br}ないと言って来た。{br}フフッ、父親の威信も何もないもんだな。",
-  "en": "",
-  "status": "todo",
+  "en": "She is fine. He did nothing to her. I told him about 'God,' but he refused to hand over the 'Spirit Kings.' Heh, so much for a father's authority.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ねぇ、あなたに話したいことがあるの……。{br}『精霊王』を渡して。",
-  "en": "",
-  "status": "todo",
+  "en": "Listen, there's something I want to talk to you about... Give me the 'Spirit Kings.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なにかと思えば……。",
-  "en": "",
-  "status": "todo",
+  "en": "So that's what this is about...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "見たでしょう、メチャクチャになった部屋。{br}イズルも心を閉ざしてる。{br}私、イズルを説得したいの。私となら、イズ{br}ルだって協力してくれるかも知れない…。",
-  "en": "",
-  "status": "todo",
+  "en": "You saw what he did to that room. Izuru's shut everyone out, too. I want to talk him around. He might agree to help if I'm the one who asks...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺に口を出すなって言うのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You're telling me to butt out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そうじゃないけど……これってもう、私たち{br}クローンだけの問題な気がして。",
-  "en": "",
-  "status": "todo",
+  "en": "That's not what I mean, but... I feel like this is a problem for just us clones now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺は、お前を助けたいんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I want to help you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "気持ちは嬉しいわ。でも……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm happy you feel that way. But...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうかしてるぜ、お前は。なんで自分の{br}思い込みで人を遠ざけようとするんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong with you? Why do you get these ideas in your head and then push people away!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "遠ざけてなんか……！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm not pushing anyone...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どんな過去が出てこようと、マリエはマリエ{br}なんだ。何も変わっちゃいない！{br}俺たち、これまで通りやっていけばいいじゃ{br}ないか！",
-  "en": "",
-  "status": "todo",
+  "en": "Whatever we find out about your past, Marie is Marie. Nothing's changed! Why can't we just go on like we always have!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "でも……私……",
-  "en": "",
-  "status": "todo",
+  "en": "But... I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "だいたい、今のお前、全然説得力ないぞ。",
-  "en": "",
-  "status": "todo",
+  "en": "Besides, you're not exactly making a convincing case right now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イズルとのケリは俺がつける。",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be the one to settle things with Izuru.",
+  "status": "done",
   "notes": ""
  }
 ]

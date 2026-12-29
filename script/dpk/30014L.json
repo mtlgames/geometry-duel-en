@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "一生懸命やってるのは解るけど……。{br}後ちょっと足りない感じ。{br}まだまだ、修業不足って感じね。",
-  "en": "",
-  "status": "todo",
+  "en": "I can see you're trying your hardest... You're almost there. I'd say you still need a little more practice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "ヘヘッ、大金星だ。{br}これで今日から俺も噂の男だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hehe, what an upset! From today on, I'm the one they'll be talking about.",
+  "status": "done",
   "notes": ""
  }
 ]

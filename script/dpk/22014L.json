@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "気にしない、気にしない。{br}運が悪かっただけだってば。自信なくした{br}りしちゃダメよ。{br}次は頑張ってね。",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind, never mind. You only had bad luck, that's all. You mustn't go losing your confidence. Do your best next time, all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クソッ、こんなはずでは……。",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, it wasn't supposed to go like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "高慢なシリル",
   "jp": "落ち込んじゃいけねえよ。{br}俺が強過ぎるだけなんだからよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, don't let it get you down.{br}It's just that I'm too strong.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "あまり負けすぎますと、予選失格になります{br}から気をつけてくださいね。{br}では、次の予選までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Please note that too many losses will see you disqualified from the preliminaries. Kindly wait for your next preliminary match.",
+  "status": "done",
   "notes": ""
  }
 ]

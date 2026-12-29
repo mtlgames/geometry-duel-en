@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』思い出したか？",
-  "en": "",
-  "status": "todo",
+  "en": "Remember anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "初心者のジョウ",
   "jp": "知らないって。{br}一体それは何なんだい？",
-  "en": "",
-  "status": "todo",
+  "en": "I told you, I don't know.{br}What is that thing, anyway?",
+  "status": "done",
   "notes": ""
  }
 ]

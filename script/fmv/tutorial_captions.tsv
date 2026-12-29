@@ -1,0 +1,31 @@
+name	first	last	x	y	w	h	jp	en
+title	11	49	88	86	145	48	デュエルモード{br}チュートリアル	Duel Mode{br}Tutorial
+ch1	146	184	95	100	120	24	1・勝利条件	1. How to Win
+ch2	566	604	26	104	272	24	2・エネルギープラントを出す	2. Playing Energy Plants
+plant_type	624	726	10	118	140	24	プラントタイプ	Plant type
+stock	624	726	125	186	80	22	ストック	Stock
+transfer	730	809	108	116	46	24	転送	Transfer
+energy	819	862	86	70	98	24	エネルギー	Energy
+ch3	956	994	45	100	235	28	3・転送できるＧＭを出す	3. Playing GMs You Can Transfer
+ch4	1361	1399	94	102	136	26	4・機能を使う	4. Using Abilities
+attack_phase	1436	1581	14	80	158	26	攻撃指定フェイズ	Attack Phase
+x_button	1584	1694	102	146	62	24	ボタン	Button
+dpad1	1620	1716	64	142	82	24	方向キー	D-pad
+o_button1	1719	1822	146	132	62	24	ボタン	Button
+o_button2	1824	1903	62	112	62	24	ボタン	Button
+dpad2	1907	1971	155	128	80	22	方向キー	D-pad
+triangle_button	2093	2227	146	57	62	24	ボタン	Button
+ch5	2321	2359	74	104	178	26	5・デュエルの流れ	5. The Flow of a Duel
+flow_attack	2378	2530	80	58	42	22	攻撃指定フェイズ	Attack Phase
+flow_defense	2424	2526	80	110	42	22	防御指定フェイズ	Defense Phase
+flow_motion	2470	2526	98	158	42	22	実行フェイズ	Motion Phase
+flow_switch	2471	2579	240	148	66	20	AB交代	A and B switch
+attack	2530	2616	152	100	42	24	攻撃	Attack
+defend	2619	2706	78	88	42	26	防御	Defend
+ch6	2906	2944	112	104	100	26	6・デッキ	6. Your Deck
+deck	2972	3089	124	144	62	24	デッキ	Deck
+editor	3198	3328	94	18	140	22	デッキ編集画面	Deck Editor
+owned	3197	3329	38	184	120	22	持っているＧＭ	Your GMs
+editor_deck	3197	3327	176	196	56	10	デッキ	Deck
+energy_plants	3332	3388	46	152	172	24	エネルギープラント	Energy Plants
+actives	3399	3497	52	172	104	22	アクティブ	Actives

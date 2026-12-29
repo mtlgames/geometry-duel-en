@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "いらっしゃい。",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マスター、ＧＭＤチャンピオンシップって{br}受付けやってる？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, barkeep, are you taking entries for the GMD Championship?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "ああ。お前の分はエントリーしておいた。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah. Already put you down for it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おいおい、まだ頼んでねえぞ。",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, whoa, I haven't even asked yet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "どうせするんだろ？",
-  "en": "",
-  "status": "todo",
+  "en": "You were going to anyway, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "相変わらず、いいかげんな店だな、ここは。",
-  "en": "",
-  "status": "todo",
+  "en": "This place is as slapdash as ever.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "手際がいい、とか、気が利いてるね、ぐらい{br}言えないのか？お世辞のひとつも言えないよ{br}うじゃ、苦労するよ。{br}世間に出てからさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Can't you say 'smooth work' or 'how thoughtful'? If you can't manage one compliment, you'll have a hard time out in the real world.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "ところで、出るからには絶対勝てよ。{br}お前にはシックボーイのカンバンが{br}かかっているンだからな。",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, if you're in it, you'd damn well better win. You've got Sick Boy's good name riding on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "へいへい。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah.",
+  "status": "done",
   "notes": ""
  }
 ]

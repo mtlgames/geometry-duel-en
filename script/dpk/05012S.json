@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "おほっ、生きてたか。",
-  "en": "",
-  "status": "todo",
+  "en": "Oho, you're alive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんとかね。",
-  "en": "",
-  "status": "todo",
+  "en": "More or less.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "昨日は大変だったぜ。{br}あの後、警察の野郎がお前のこと根掘り葉{br}掘り聞きやがってさ。{br}まあ、適当にあしらっておいたけどな。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesterday was a real mess. After you left, those damn cops grilled me about you, down to the last detail. Well, I gave them the runaround.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "悪い……借りは必ず返すから。",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry... I owe you one. I'll pay you back, I swear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "そうそう、マリエちゃんが来てたぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh yeah, Marie-chan was here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエが？",
-  "en": "",
-  "status": "todo",
+  "en": "Marie was?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "あんまり心配かけるンじゃないよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't go making her worry so much.",
+  "status": "done",
   "notes": ""
  }
 ]

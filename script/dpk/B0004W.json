@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ごくろうさま！{br}本当に強いのね。負ける気しないもん。{br}なんか、私まで誇らしい気分になるわ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well done! You really are strong. I can't even imagine you losing. Somehow, it makes me feel proud, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "マグレで勝ったくらいで、いい気にならな{br}いことだね。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't let one lucky win{br}go to your head.",
+  "status": "done",
   "notes": ""
  }
 ]

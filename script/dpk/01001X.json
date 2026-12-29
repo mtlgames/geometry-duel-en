@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "この「ジオメトリー　デュエル」はテスト版{br}です。",
-  "en": "",
-  "status": "todo",
+  "en": "This \"Geometry Duel\" is a test version.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "シナリオモードでは前半のごく一部だけが{br}プレイ可能です。",
-  "en": "",
-  "status": "todo",
+  "en": "In Scenario Mode, only a small portion of the first half is playable.",
+  "status": "done",
   "notes": ""
  }
 ]

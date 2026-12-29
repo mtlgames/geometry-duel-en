@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "さっすが、マスター！{br}このタコッ、おととい来やがれっ！{br}て感じよねえー。{br}やる！　やるー！",
-  "en": "",
-  "status": "todo",
+  "en": "That's my Master!{br}It's like, 'Get lost, blockhead, and don't come back!' Right? You're good! Sooo good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "セクシーなミカ",
   "jp": "見事な腕前。どこで鍛えたのかしら。",
-  "en": "",
-  "status": "todo",
+  "en": "Splendid. Wherever did you learn to play like that?",
+  "status": "done",
   "notes": ""
  }
 ]

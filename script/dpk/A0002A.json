@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "もう逃げられないぞ。{br}覚悟はいいな？",
-  "en": "",
-  "status": "todo",
+  "en": "No running away now.{br}You ready for this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}今日のデュエルはちょおっと薄暗くて{br}ホコリっぽい『シックボーイ』、{br}アーケードナンバー１１０６２８。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See!{br}Today's duel is at the teeensy bit gloomy and dusty 'Sick Boy,' arcade number 110628.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手の顔見た？{br}あれって絶対ビビってるわよ。{br}アハハッ！{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Did you see that face? Totally scared stiff! Ahaha!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "予選くらいは通過しないと、イズルになんか{br}会えないだろうな……{br}気合い入れねぇとな。",
-  "en": "",
-  "status": "todo",
+  "en": "If I can't even make it through the preliminaries, I'll never get to face Izuru... Time to get fired up.",
+  "status": "done",
   "notes": ""
  }
 ]

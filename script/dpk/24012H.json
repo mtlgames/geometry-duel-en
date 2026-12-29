@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イズル！？　テメェ？",
-  "en": "",
-  "status": "todo",
+  "en": "Izuru!? Why, you...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様か……何のようだ？",
-  "en": "",
-  "status": "todo",
+  "en": "You... What do you want?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "捜したぜ。{br}あのときの決着をつけようじゃねえか。",
-  "en": "",
-  "status": "todo",
+  "en": "I've been looking for you.{br}Let's settle what we started.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "フフフ、熱くなるなよ。{br}貴様も予選は突破したんだろう？",
-  "en": "",
-  "status": "todo",
+  "en": "Heh. Do not get so worked up. You made it through the preliminaries as well, did you not?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ということは、お前も？",
-  "en": "",
-  "status": "todo",
+  "en": "'As well'? So you did too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "チャンピオンシップに参加している。{br}世界中のデュエリストが集まっているんだ。{br}『精霊王』を持っているヤツが一人ぐらい{br}混ざっているんじゃないかと思ってね。",
-  "en": "",
-  "status": "todo",
+  "en": "I am in the Championship. Duelists have gathered from all over the world. I thought at least one of them might have a 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "考えることは一緒か。",
-  "en": "",
-  "status": "todo",
+  "en": "So we had the same idea.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "これからは決勝リーグ。そのうち戦うことも{br}あるだろう……ただし、貴様が勝ち残ってい{br}たらの話だがなあ。",
-  "en": "",
-  "status": "todo",
+  "en": "Next is the final league. We will face each other sooner or later... But only if you are still in it by then.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "相変わらず凄い自信だな。{br}お前に聞きたいことがあるんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "Cocky as ever, I see.{br}There's something I wanna ask you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "後で聞こう。俺は逃げも隠れもしない。",
-  "en": "",
-  "status": "todo",
+  "en": "Ask me later.{br}I will not run, and I will not hide.",
+  "status": "done",
   "notes": ""
  }
 ]

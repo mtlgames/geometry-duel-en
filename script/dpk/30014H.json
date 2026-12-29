@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "よう、あんたが噂の{hero}かい？{br}チャンピオンシップ決勝リーグ進出の腕前を{br}見せてもらおうか。",
-  "en": "",
-  "status": "todo",
+  "en": "So you're {hero}, huh? I've heard all about you! Show me what got you into the Championship's final league.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "……こんにちは。",
-  "en": "",
-  "status": "todo",
+  "en": "...Hello.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエか。別にもう、ゲームのナビまで付き{br}合わなくていいぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie, huh. You don't have to go and be my navigator for games anymore, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "……迷惑かな。",
-  "en": "",
-  "status": "todo",
+  "en": "...Am I being a bother?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "でっ！？",
-  "en": "",
-  "status": "todo",
+  "en": "Wha--!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "いつもそばに居たら、うっとうしいよね。",
-  "en": "",
-  "status": "todo",
+  "en": "It must get annoying, having me by your side all the time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そ、そんなこと言ってないだろ！{br}好きにしろよ……シックボーイだろうと、俺{br}の部屋の端末だろうと、お前の好きな時にく{br}ればいいよ。",
-  "en": "",
-  "status": "todo",
+  "en": "I-I never said that! Do what you want... Sick Boy, the terminal in my room, wherever. Just come whenever you feel like it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ありがとう……。",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "でも……{br}ベッドの下のエッチな本は捨ててよね。",
-  "en": "",
-  "status": "todo",
+  "en": "But... do throw out those dirty magazines under your bed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……何故知ってるそれを。",
-  "en": "",
-  "status": "todo",
+  "en": "...And you know about those how?",
+  "status": "done",
   "notes": ""
  }
 ]

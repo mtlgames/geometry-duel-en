@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（サラのヤツ、変なことに{br}巻き込まれてなければいいんだがな）",
-  "en": "",
-  "status": "todo",
+  "en": "(I just hope Sara hasn't gotten herself mixed up in something weird.)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あれ？こんなところでなにしてんの？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What are you doing way out here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そりゃあ、こっちのセリフだよ。{br}捜しに来たんだ。お前が、変な男と一緒に{br}いたって、キーベが言ってたから……。",
-  "en": "",
-  "status": "todo",
+  "en": "That's my line. I came looking for you. Keebe said he saw you with some weird guy, so...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "えへへ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee hee...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "気になるんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "So it bothers you, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "自惚れンじゃねえって。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't flatter yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "つまんないの！",
-  "en": "",
-  "status": "todo",
+  "en": "You're no fun!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あのさぁ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, listen...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに？",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "共犯生活って楽しいけどさ、そろそろ、潮時{br}かなあって思うんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Being partners in crime is fun and all, but I've been thinking maybe it's about time to call it quits.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "それ、どういう意味？",
-  "en": "",
-  "status": "todo",
+  "en": "What's that supposed to mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "{hero}だって、{br}警察の目を気にせず、堂々とシックボーイ{br}通って、仲間とワイワイやりたいでしょう？{br}私はやりたい。",
-  "en": "",
-  "status": "todo",
+  "en": "{hero}, don't you wanna walk right into Sick Boy and goof off with the gang, and not worry about the cops? I sure do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前……。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "大丈夫。心配するなって！{br}私はもう、前の私と違うンだから！",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine. Don't you worry!{br}I'm not the same girl I used to be!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何処が！",
-  "en": "",
-  "status": "todo",
+  "en": "Could've fooled me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あ、そうだ。{br}これ、返しておいて。{br}前にマリエに借りた服の中に入ってたの。{br}大切なものなんじゃないかな。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, right. Give this back for me, okay? It was in those clothes I borrowed from Marie. I bet it's something special to her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（マリエの親父さんの写真か……）",
-  "en": "",
-  "status": "todo",
+  "en": "(A photo of Marie's dad, huh...)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "じゃあ、頼んだわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, I'm counting on you!",
+  "status": "done",
   "notes": ""
  }
 ]

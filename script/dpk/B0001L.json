@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "まさか、このままやられっぱなしって{br}わけじゃないでしょうね。{br}やられたら、やり返しなさいよ。男でしょ！",
-  "en": "",
-  "status": "todo",
+  "en": "You aren't just going to take that lying down, are you? If someone beats you, you beat them right back. You're a man, aren't you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "またやりましょう。",
-  "en": "",
-  "status": "todo",
+  "en": "Let's do this again sometime.",
+  "status": "done",
   "notes": ""
  }
 ]

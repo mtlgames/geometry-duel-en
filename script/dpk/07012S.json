@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、『精霊王』って知らないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, you know anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "何だそりゃ……{br}聞いたことねぇな。",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell is that...?{br}Never heard of it.",
+  "status": "done",
   "notes": ""
  }
 ]

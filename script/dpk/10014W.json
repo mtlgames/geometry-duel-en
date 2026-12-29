@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アハハハハハッ！{br}まだまだマスターに挑戦するには百億光年{br}早いってのよねー。{br}……百億光年……あれっ？",
-  "en": "",
-  "status": "todo",
+  "en": "Ahahahaha! You're ten billion light-years too early to challenge my Master!{br}...Ten billion light-years...{br}Wait, what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "強気のゾーグ",
   "jp": "この私が負けるとは……何者だ、君は！",
-  "en": "",
-  "status": "todo",
+  "en": "I, of all people, defeated...?{br}Who ARE you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "赤マル急上昇中のＧＭデュエリストって所か{br}な。{br}チェックしておいたほうがいいよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Just a GM duelist shooting up the charts with a bullet.{br}You'd better keep an eye on me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "強気のゾーグ",
   "jp": "くうっ、私の『精霊王』があッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Nooo! My 'Spirit King'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "やっりーッ！{br}今の対戦でゲットしたＧＭは『精霊王』！{br}捨てちゃう？それとも、残す？",
-  "en": "",
-  "status": "todo",
+  "en": "Woo-hoooo! The GM you just won is... the 'Spirit King'!{br}Wanna toss it? Or keep it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "残すに決まってるだろ。",
-  "en": "",
-  "status": "todo",
+  "en": "Keep it, obviously.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "オッケー！",
-  "en": "",
-  "status": "todo",
+  "en": "Okaaay!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "マ、マスター！強制的に割り込んでくる、{br}シッツレイなヤツがいますゥ！",
-  "en": "",
-  "status": "todo",
+  "en": "M-Master! Some terribly, horribly RUDE guy is muscling in on our connection!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに？",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "面白いものを手に入れたようだな。ひとつ、{br}この俺とも手合わせ願おうか。貴様がいま手{br}に入れた『精霊王』を賭けて……。",
-  "en": "",
-  "status": "todo",
+  "en": "It seems you have acquired something interesting. Now you will face me.{br}Stake the 'Spirit King' you just won...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "誰だか知らないけど、対戦希望なら、そっち{br}から名乗るのが礼儀ってモンじゃないの？",
-  "en": "",
-  "status": "todo",
+  "en": "I don't know who you are, but if you want a match, isn't it good manners to give your name first?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様に名乗る名前などない。{br}『精霊王』はただのＧＭじゃない……。{br}俺が持つべきものなんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "I have no name to give the likes of you. The 'Spirit King' is no mere GM...{br}It belongs in my hands!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "死なすぞ！",
-  "en": "",
-  "status": "todo",
+  "en": "You're dead meat!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ここがアンタのアジトってわけか？",
-  "en": "",
-  "status": "todo",
+  "en": "So this is your hideout, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "チョッ、なんか言ったら？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about saying something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "これは俺達の問題だ。貴様の出る幕じゃな{br}いンだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "This is our problem. You have no part in it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『神』はお前の兄弟みたいなモンなんだろ？{br}その『神』をなんで敵視するんだ。ヤツは{br}ティンティン社に操られてるだけなんだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "'God' is kinda like your brother, right? So why treat him like an enemy? He's just being controlled by Ting Ting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "前にも言ったな。俺の邪魔をするヤツはたた{br}き潰すまでだと。{br}ヤツはティンティン社の手先だ。",
-  "en": "",
-  "status": "todo",
+  "en": "I told you before. I crush anyone who gets in my way. That boy is Ting Ting's pawn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうかな？{br}俺の目にはミサキ教授に当てつけている反抗{br}期のガキのようにしか見えないぜ、イズル。",
-  "en": "",
-  "status": "todo",
+  "en": "You sure about that? All I see is a brat in his rebellious phase, acting out to spite Professor Misaki. That's you, Izuru.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "なんだとッ！",
-  "en": "",
-  "status": "todo",
+  "en": "What did you say!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺がティンティン社を潰してやる。単に{br}『神』を助けるためだけじゃない。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm gonna take down Ting Ting. And it's not just to help 'God.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエやお前が捕らわれている、{br}つまらない思い込みごと消し去るんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "You and Marie are trapped by these stupid ideas in your heads. I'm gonna wipe those out right along with it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……チッ、もういい。貴様と話すことはな{br}い。{br}用意はいいな。",
-  "en": "",
-  "status": "todo",
+  "en": "...Tch. Enough. I have nothing more to say to you. Are you ready?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "勝ったヤツが、全ての『精霊王』を手にす{br}る。{br}それでいいか？",
-  "en": "",
-  "status": "todo",
+  "en": "Winner takes all the 'Spirit Kings.' That okay with you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "オッケーだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Agreed.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "とりあえず、対戦して情報を集めようか…。{br}ここに来てる奴らと戦えば、何か教えてくれ{br}るかもな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Guess I'll play some matches and gather info... If I duel the people here, maybe they'll tell me something...",
+  "status": "done",
   "notes": ""
  }
 ]

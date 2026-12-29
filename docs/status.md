@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translation, not started (phase 5 passed 2026-12-29).
+- **Phase:** 7. Insert, fit, check: not started (phase 6 passed 2026-12-29).
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -19,8 +19,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (2026-12-29): `python -X utf8 tools/build.py` rebuilt the unchanged Japanese disc in `build/geometry_duel_en.cue` + `.bin`. All 512,891,232 bytes match the original (SHA-1 `994dde209bc2c2d533bb768ed94dbcf858b25ae7`). Cold boot reached the title menu (`work/qa/smoke/final.png`). `tests/test_identity.py` checks a fresh build and the guard on the `CHIM/LOGO.STR` directory repair (see `docs/re/containers.md`). A disposable `CHIM/CARD.DAT` marker appeared at LBA 24, confirming the packer reads the staged tree.
   - Phase 4 (2026-12-29): `tools/extract.py` and vendored `tools/tbl.py` produced 342 JSON files in `script/` (2,953 translation candidates + 45 data entries, 162,969 payload bytes). `tests/test_extract.py` passed all 16 checks on a fresh unpack. See `docs/re/text.md` for fields, offsets, pointer coverage and exclusions. Corrected DPK dialogue to 200 bytes including NUL (134 records have link IDs at +0xcc). Updated viewer cold boot passed 5/5 in `work/qa/strview_extract/`.
 - Phase 5 (2026-12-29) passed. See `docs/re/marker.md` and `docs/boxes.tsv`. The paired 6 px font preserves SJIS and numeric display. The marker run found and added MEMEDIT Back (now 2,999 rows). The gate verified 2,944 markers in a fresh unpack, 168 glyph positions in-game and 70 groups with zero box errors. Ordinary boot smoke and 45 interpreter cases passed. Proofs in `work/qa/marker/`, separate image in `build/marker/`. Five groups have viewer-only evidence, including 206 dormant candidates and nine preloaded labels. Recheck if a live window appears.
-- **Next:** Phase 6. Read the skill's translation and graphics notes and `docs/re/marker.md` before batching. Use `tools/marker.py` group and variant rules, account for name expansion, paired padding, byte limits and the shop artwork. Plan relocation for tight names before asking translators to fit them. Use the project's translator and graphics roles and independent Codex reviews. No release or visibility changes.
+- Phase 6 (2026-12-29) passed: `python -X utf8 tools/phase6.py`.
+  - Text: all 2,999 entries checked, 0 lint problems. English sits in `script/*.json` and `script/dpk/*.json` with free wrapping (`{br}` only where a break must fall); `tools/wrap.py` holds each box's layout, fields and limits. The 190 `card_flavor` texts stay Japanese (D10, never shown).
+  - Reviews: codex read all 12 dialogue batches (`tools/review.py batch`) and all 13 story chapters (`tools/review.py story`). Every chapter's last verdict is ok, with no Critical or Important finding. 10 Minor wording notes are still open in `docs/polish.md`.
+  - Graphics: GFX-01..12 redrawn by `tools/gfx.py`. Seen in the game on a test disc (`gfx.py disc build/gfx`): title, both name entries, slides B_54/B_55/B_72, defense banner, round badges, gallery legend. Not seen yet: attack and motion banners, deck rename (GFX-04), deck and trade icons (GFX-05/06), the F icon (GFX-07).
+  - Movies: `script/fmv/` has the tutorial narration (31 timed lines), its 30 burned-in captions with frames and rectangles, and the credits. `OP.STR` has no speech.
+- **Next:** Phase 7. Read `docs/re/marker.md`, `docs/re/graphics.md` and `tools/wrap.py` first.
+  - First: settle the 10 open notes in `docs/polish.md` with `batches.py fix FILE --since none` (check each suggestion against the Japanese). An edit voids that chapter's story verdict: run `batches.py chapters`, `qa_gate.py init`, then `review.py story CHAPTER` and `qa_gate.py verdict`.
+  - Text: extend `tools/build.py` with the paired renderer from `tools/marker.py`, `wrap.layout()` and relocation. Entries with `ptr` may move (free space: the `card_flavor` region 0x8001034C..0x800178C0); the others must fit their slot's `max`.
+  - Dialogue rows of exactly 40 letters: pad to 42, since the typewriter counts CR before LF at the 40-byte boundary.
+  - Check on screen: `EXE_800198E0` (Attack effect: the game draws the number after "ATT" on row 3), deck prompts (`deck_format`, drawn after a 20-byte deck name), the unit after counts ("GM"), YES/NO and OFF/ON toggles, keyboard tabs (`ABC`, `!?#`).
+  - Name entry must start on the ABC page and hold lower case.
+  - Graphics: call `gfx.apply(tree)` in the build.
+  - Movies: draw subtitles and captions at run time in `STFROL.BIN` (rows below y=210 are black), or re-encode only the black credits movie. Never re-encode the tutorial (patch carry limit).
 - **Open bugs:** none.
-- **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person,
+- **Waiting on the user:** (not blocking) the handwritten Japanese margin notes on the 204 concept-art sheets (gallery "Art") stay as they are (D11). Redrawing them would put 125 MB of original art in the patch.
+  Also not blocking: a few staff names have no published English spelling and use the most common reading (D14).
+  Also not blocking: keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,
   load the disc's .cue and press Enter (expected Start; the binding was not checked here).

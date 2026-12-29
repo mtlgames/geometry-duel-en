@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "付き合わせて悪かったな。{br}いこうぜ、マリエ。",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry for dragging you into that.{br}Let's go, Marie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……怒ってるのか？",
-  "en": "",
-  "status": "todo",
+  "en": "...Are you mad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "怒ってなんて、い・ま・せ・ん！",
-  "en": "",
-  "status": "todo",
+  "en": "I am NOT. The least bit. Angry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "やっぱり怒ってるじゃないか。{br}なに怒ってるんだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "See, you are mad.{br}What are you mad about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "……知らないッ！",
-  "en": "",
-  "status": "todo",
+  "en": "...See if I care!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "？？",
-  "en": "",
-  "status": "todo",
+  "en": "??",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "私たち……小さな頃からずっと一緒だった{br}のに、こうやって二人きりでどこかに行く{br}のって、はじめてな気がする……。",
-  "en": "",
-  "status": "todo",
+  "en": "We've been together ever since we were little... and yet I think this is the first time we've gone somewhere like this, just the two of us...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうかも知れないな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, maybe you're right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "やっぱり、来て良かった……。{br}本当に……いい思い出になると思う。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm glad we came, after all...{br}I think it will make... a truly lovely memory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "また来ればいいじゃないか。",
-  "en": "",
-  "status": "todo",
+  "en": "So we'll just come again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "うん……そうよね。",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... We could, couldn't we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "そこまでだ。",
-  "en": "",
-  "status": "todo",
+  "en": "That's far enough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "What the!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "！！",
-  "en": "",
-  "status": "todo",
+  "en": "!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "捜したぞ、クソガキ。一緒に来て貰おうか。",
-  "en": "",
-  "status": "todo",
+  "en": "Been looking all over for you, punk. How about you come along with me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ネット警察か！",
-  "en": "",
-  "status": "todo",
+  "en": "The Net Police!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "『精霊王』……。",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "えッ！？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ネット警察は、『精霊王』を狙ってる……。",
-  "en": "",
-  "status": "todo",
+  "en": "The Net Police are after the 'Spirit King'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何故！",
-  "en": "",
-  "status": "todo",
+  "en": "But why!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "お願い、『精霊王』を貸して！{br}『精霊王』は誰にも渡しちゃいけない。{br}悪用されちゃいけないのよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Please, lend me the 'Spirit King'! We have to keep it out of the wrong hands. We can't let anyone misuse it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "渡す",
-  "en": "",
-  "status": "todo",
+  "en": "Give it to her",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "渡さない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't give it to her",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ダメだ！{br}お前まで巻き込むわけにはいかないだろ！",
-  "en": "",
-  "status": "todo",
+  "en": "No way!{br}I can't drag you into this too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "私なら大丈夫。お願い、信じて！",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be all right.{br}Please, trust me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "渡す",
-  "en": "",
-  "status": "todo",
+  "en": "Give it to her",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "渡さない",
-  "en": "",
-  "status": "todo",
+  "en": "Don't give it to her",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解った、頼む……。",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. It's in your hands...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ありがとう……。{br}今日は本当に楽しかった。{br}私、ずっとあなたのこと忘れない……！",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you...{br}I had a truly wonderful time today.{br}I'll never forget you, ever...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "今の娘……お前の連れだな。{br}おい、捕まえろ。",
-  "en": "",
-  "status": "todo",
+  "en": "That girl just now... She's with you, huh.{br}Hey, go grab her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前らの相手はこの俺だ！",
-  "en": "",
-  "status": "todo",
+  "en": "You're dealing with me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "困ったもんだな。若いってのは……。",
-  "en": "",
-  "status": "todo",
+  "en": "What a pain. Kids these days...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うぐっ！",
-  "en": "",
-  "status": "todo",
+  "en": "Urgh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（……マリエ……逃げろ、マリエ……！）",
-  "en": "",
-  "status": "todo",
+  "en": "(...Marie... Run, Marie...!)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "う……！",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "気がついたようだな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Awake, are we...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ここは……？",
-  "en": "",
-  "status": "todo",
+  "en": "Where am I...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "ネット警察の取調室だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Net Police interrogation room.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエは！？",
-  "en": "",
-  "status": "todo",
+  "en": "Where's Marie!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "心配するな。じきに捕まる。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you worry. We'll have her soon enough.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "で、何処に隠した？",
-  "en": "",
-  "status": "todo",
+  "en": "So, where'd you hide it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何の話だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hide what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "とぼけるな。『精霊王』だよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't play dumb.{br}The 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "知らねえよ！{br}だいたい、なんでネット警察がＧＭごときに{br}マジになってるンだ。{br}『精霊王』って一体何なんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "How should I know!? Why are the Net Police getting so worked up over some GM, anyway? What the hell is the 'Spirit King'!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "ここは取調室だ。{br}質問するのは俺で、答えるのはお前だ！",
-  "en": "",
-  "status": "todo",
+  "en": "This is an interrogation room, kid.{br}I ask the questions. You answer 'em!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺はＩＤを消されたンだぞ！",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody erased my ID, damn it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "知ったことか。",
-  "en": "",
-  "status": "todo",
+  "en": "Not my problem.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なにいッ！",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "お前、仲間に悪いと思わないのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you feel bad for your friends?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "仲間？",
-  "en": "",
-  "status": "todo",
+  "en": "My friends?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,8 +589,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "サラって娘はもっと素直だったぜ。{br}逃亡罪、公務執行妨害、道路交通法違反、{br}ＩＤ偽造罪その他、今までの罪を全部見逃し{br}てやるって言ったら、",
-  "en": "",
-  "status": "todo",
+  "en": "That Sara girl was a lot more cooperative. Flight, obstruction, traffic violations, ID forgery, you name it. I said we'd let it all slide, and...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "喜んでお前の行き先を教えてくれた……。",
-  "en": "",
-  "status": "todo",
+  "en": "She was happy to tell us{br}where to find you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……サラが！",
-  "en": "",
-  "status": "todo",
+  "en": "...Sara did!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,8 +622,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "？",
-  "en": "",
-  "status": "todo",
+  "en": "?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,8 +633,8 @@
   "box": "dialogue",
   "speaker": "刑事",
   "jp": "ドーナン警部、ちょっと！",
-  "en": "",
-  "status": "todo",
+  "en": "Inspector Dornan, a moment!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,8 +644,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "おう、",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "……ちょっと待ってろ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Sit tight a minute.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,8 +666,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（売ったっていうのか……サラが、{br}俺を……）",
-  "en": "",
-  "status": "todo",
+  "en": "(She sold me out...?{br}Sara... sold me out...?)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,8 +677,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "出ろ。釈放だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Out you go. You're released.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どういうことだ！",
-  "en": "",
-  "status": "todo",
+  "en": "What's going on!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "晴れて外に出られるってことだ、クソガキ。{br}いいか、『精霊王』の事はキッパリ忘れろ。{br}二度と関わるンじゃねえ。解ったか。",
-  "en": "",
-  "status": "todo",
+  "en": "Means you're a free man, punk. Now listen. You forget all about the 'Spirit King.' Don't ever go near it again. Got that?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "こら貴様！そこを動くな、逮捕する！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, you! Don't move! You're under arrest!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……サラ、おまえ、何してンの？",
-  "en": "",
-  "status": "todo",
+  "en": "...Sara, what are you doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "大丈夫、張り込みの刑事はいないみたいよ。{br}もうそろそろ来る頃だろうと思って、待って{br}たンだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Relax! Looks like there aren't any cops staking the place out. I figured you'd show up about now, so I waited for you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ、偽造したＩＤは大丈夫なんだろうな。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara, that fake ID is gonna work, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "そんなの使えば解るって。",
-  "en": "",
-  "status": "todo",
+  "en": "Use it and you'll find out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おいおい……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "なに？怖いの？だらしないなあ。{br}しっかりしなさいよねー、男でしょ。",
-  "en": "",
-  "status": "todo",
+  "en": "What? You scared? That's so lame. Come on, pull yourself together! You're a man, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……聞かなきゃ良かった。",
-  "en": "",
-  "status": "todo",
+  "en": "...Sorry I asked.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あ、そうそう。{br}『精霊王』はアンタのカートリッジに移し{br}かえておいたから。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, that's right. I moved the 'Spirit King' over to your cartridge.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "えっ、くれるの？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? I can have it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "まあ、なんか巻き込んじゃったみたいだし。{br}共犯者の証ってことでアゲるよ。{br}でも、『精霊王』は使わないほうがいいよ。{br}またなにかあったらヤバいからね。",
-  "en": "",
-  "status": "todo",
+  "en": "I did kinda drag you into this, so call it proof we're partners in crime. But don't go using the 'Spirit King.' It'd be bad if something happened again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解ったよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Got it.",
+  "status": "done",
   "notes": ""
  }
 ]

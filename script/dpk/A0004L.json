@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "もーう、悔しいったらありゃしない！{br}ねえねえ！　マスター、マスター！{br}あいつさ、勝った後に笑ったのよ、{br}『ニヤ』ってさぁ。",
-  "en": "",
-  "status": "todo",
+  "en": "Ooooh, I'm so mad I can't stand it! Hey, hey! Master, Master! You know what? After winning, that creep smirked! Like, 'Heh.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "ま、出直して来るんだね。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, go home and practice, my friend.",
+  "status": "done",
   "notes": ""
  }
 ]

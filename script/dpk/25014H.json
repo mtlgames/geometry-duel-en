@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ご無沙汰。元気してた？{br}油断しちゃダメよ。あなた、すぐ調子に乗っ{br}ちゃうんだから。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a while. Have you been well? You mustn't get careless. You always get carried away so easily. Well then, good luck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ザコに用はねえんだ。さっさと始めようぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "I've got no time for small fry.{br}Let's get this over with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "ムキーッ、この俺様をザコ呼ばわりすると{br}は、なんて生意気なヤツ！{br}思い知らせてくれるわ！",
-  "en": "",
-  "status": "todo",
+  "en": "GRRR! You dare call ME small fry!?{br}You insolent little punk!{br}I'll make you regret it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "これより、世界ＧＭＤチャンピオンシップの{br}決勝リーグを行ないます。",
-  "en": "",
-  "status": "todo",
+  "en": "It is now time for a final league match of the World GMD Championship.",
+  "status": "done",
   "notes": ""
  }
 ]

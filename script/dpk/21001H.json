@@ -6,8 +6,8 @@
   "box": "event_title",
   "speaker": "",
   "jp": "ドクター・ミサキについて",
-  "en": "",
-  "status": "todo",
+  "en": "About Dr. Misaki",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "役に立つか分からんが、『精霊王』に関わっ{br}たって人間が解ったんで教えておく。{br}ドクター・ミサキ……今は行方不明だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't know if it'll help, but I found a name tied to the 'Spirit King,' so I'm passing it on. Dr. Misaki...{br}Currently missing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "スラムの辺りに潜伏してるって話もあるが、{br}詳しいことは分からん。ドクター・ミサキの{br}写真があるので添付しておく。",
-  "en": "",
-  "status": "todo",
+  "en": "There's talk of him lying low around the slums, but I don't have details. I've got a photo of Dr. Misaki, so I'm attaching it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "これって……マリエの親父じゃねえか？",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... Isn't this Marie's dad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "でも、名前も違うし……。{br}他人のそら似ってこともあるか……？",
-  "en": "",
-  "status": "todo",
+  "en": "But the name's different...{br}Could just be somebody who looks like him...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "スラムにいるのか……。",
-  "en": "",
-  "status": "todo",
+  "en": "So he's in the slums...",
+  "status": "done",
   "notes": ""
  }
 ]

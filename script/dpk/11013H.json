@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クッソー、手掛かりナシか……。",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it, not a single clue...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "よう！{br}荒れてるな、{hero}{br}さてはフラレたか？",
-  "en": "",
-  "status": "todo",
+  "en": "Yo! You're in a lousy mood, {hero}!{br}Lemme guess, you got dumped?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "誰がフラレたって？",
-  "en": "",
-  "status": "todo",
+  "en": "Who got dumped?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "外でサラとあったぜ。{br}変な野郎とこそこそ話してたみたいだった{br}から無視してきたけどよお。",
-  "en": "",
-  "status": "todo",
+  "en": "I ran into Sara outside. Looked like she was whispering with some weird jerk, so I blew right past her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "変な野郎？何処で？",
-  "en": "",
-  "status": "todo",
+  "en": "Some weird guy? Where?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "港のほうに向かってたみたいだったけど？{br}お前、捨てられたンじゃねえか？",
-  "en": "",
-  "status": "todo",
+  "en": "Looked like they were headed for the harbor. Hey, you sure she didn't throw you out with the trash?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "捨てるも何も、別に付き合ってねえって！",
-  "en": "",
-  "status": "todo",
+  "en": "She can't dump me! We're not even going out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "ギャハハハ、意地張るなって！",
-  "en": "",
-  "status": "todo",
+  "en": "Gyahahaha! Quit acting tough!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "港か……。",
-  "en": "",
-  "status": "todo",
+  "en": "The harbor, huh...",
+  "status": "done",
   "notes": ""
  }
 ]

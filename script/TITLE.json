@@ -6,8 +6,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": "",
   "ptr": [
    13688
@@ -20,8 +20,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": "",
   "ptr": [
    13668
@@ -34,8 +34,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "続きから",
-  "en": "",
-  "status": "todo",
+  "en": "Continue",
+  "status": "done",
   "notes": "",
   "ptr": [
    13548
@@ -48,8 +48,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "初めから",
-  "en": "",
-  "status": "todo",
+  "en": "New Game",
+  "status": "done",
   "notes": "",
   "ptr": [
    13528
@@ -62,8 +62,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "キャラプロフィール",
-  "en": "",
-  "status": "todo",
+  "en": "Character Profiles",
+  "status": "done",
   "notes": "",
   "ptr": [
    13508
@@ -76,8 +76,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "ＧＭギャラリー",
-  "en": "",
-  "status": "todo",
+  "en": "GM Gallery",
+  "status": "done",
   "notes": "",
   "ptr": [
    13488
@@ -90,8 +90,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "チュートリアル",
-  "en": "",
-  "status": "todo",
+  "en": "Tutorial",
+  "status": "done",
   "notes": "",
   "ptr": [
    13468
@@ -104,8 +104,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "トレーディング",
-  "en": "",
-  "status": "todo",
+  "en": "Trading",
+  "status": "done",
   "notes": "",
   "ptr": [
    13448
@@ -118,8 +118,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "セーブ・ロード",
-  "en": "",
-  "status": "todo",
+  "en": "Save/Load",
+  "status": "done",
   "notes": "",
   "ptr": [
    13428
@@ -132,8 +132,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "対戦モード",
-  "en": "",
-  "status": "todo",
+  "en": "Versus Mode",
+  "status": "done",
   "notes": "",
   "ptr": [
    13408
@@ -146,8 +146,8 @@
   "box": "title_menu",
   "speaker": "",
   "jp": "シナリオモード",
-  "en": "",
-  "status": "todo",
+  "en": "Scenario Mode",
+  "status": "done",
   "notes": "",
   "ptr": [
    13388
@@ -160,8 +160,8 @@
   "box": "title_prompt",
   "speaker": "",
   "jp": "よろしいですか？",
-  "en": "",
-  "status": "todo",
+  "en": "Is that all right?",
+  "status": "done",
   "notes": "",
   "ptr": [
    13948
@@ -174,8 +174,8 @@
   "box": "title_prompt",
   "speaker": "",
   "jp": "今までのシナリオデータはクリアされます。",
-  "en": "",
-  "status": "todo",
+  "en": "This clears your current scenario data.",
+  "status": "done",
   "notes": "",
   "ptr": [
    13944

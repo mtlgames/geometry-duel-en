@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "驚いたよ……。{br}シックボーイに警察が来たときは。{br}何か分かんねぇけど、お前らを追いかけて{br}たぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Man, that was a shock... The cops showing up at Sick Boy, I mean. Don't know what it's about, but they were chasing you two.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "やっぱりな。",
-  "en": "",
-  "status": "todo",
+  "en": "Thought so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "……携帯が繋がらなかっただろう。",
-  "en": "",
-  "status": "todo",
+  "en": "...Your phones wouldn't connect, would they?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ。俺のもサラのもダメだった。",
-  "en": "",
-  "status": "todo",
+  "en": "Nope. Mine and Sara's were both dead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "あの後、心配になったから、こっちからも{br}かけてみたけど、お前らの所には繋がらな{br}かった。",
-  "en": "",
-  "status": "todo",
+  "en": "I got worried after that, so I tried calling from my end too. Couldn't get through to either of you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何か解ったのか。",
-  "en": "",
-  "status": "todo",
+  "en": "Did you find something out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ああ……お前とサラのＩＤは消されている。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... Your ID's been erased. So has Sara's.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……！",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ＩＤだけじゃない。戸籍も何もかも……。{br}お前たちは、この世に存在しないことになっ{br}ているんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Not just your IDs. Your family records, everything... As far as the world's concerned, you two don't exist.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どういうことだ、そりゃあ！",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell does that mean!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ＩＤがなければ、買い物も、電話も、{br}バイクに乗ることも出来ない……。{br}もちろん、ゲームもな。水筒持たずに砂漠の{br}真ん中に置き去りにされたようなもんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "With no ID, you can't shop, can't call, can't ride your bike... No games either, of course. It's like being dumped in the middle of a desert without a canteen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マジかよ。",
-  "en": "",
-  "status": "todo",
+  "en": "You've gotta be kidding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "とにかく、ここで待ってろ。警察がうろつい{br}て家に帰れないだろ。{br}何か食うものを見繕ってやる。",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, wait here. You can't go home with the cops prowling around. I'll rustle you up something to eat.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "サイテー…なんでこんなことになんのよ。{br}せっかく『精霊王』ゲットして、いい気持ち{br}でいたのに！",
-  "en": "",
-  "status": "todo",
+  "en": "This sucks... Why is this happening to us? And I was feeling so good about scoring the 'Spirit King'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』か……何処で手に入れた？",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King,' huh... Where'd you get it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "まだそんな事言ってるの！{br}ゲームの事なんてどうだっていいじゃない。{br}ＩＤ消されちゃったのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "You're still on about that!? Who cares about some game! They erased our IDs!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうじゃない。{br}それ使ったら、ゲームが吹っ飛んだだろ。{br}そうしたら、ネット警察が来た……。",
-  "en": "",
-  "status": "todo",
+  "en": "That's not what I mean. You used that thing, and the game crashed, right? And then the Net Police showed up...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "私のせいだって言うの？",
-  "en": "",
-  "status": "todo",
+  "en": "Are you saying this is my fault?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "違うのかよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ちょっ……私だってＩＤ消されてンのよ。",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey... They erased my ID too, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "だから！{br}手掛かりはその『精霊王』しかないだろ。{br}何処で手に入れたンだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Exactly! That 'Spirit King' is the only lead we've got. So where'd you get it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "も、貰ったのよ……変なオトコに……。",
-  "en": "",
-  "status": "todo",
+  "en": "S-Somebody gave it to me... Some weird guy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "変なオトコ？",
-  "en": "",
-  "status": "todo",
+  "en": "A weird guy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……シックボーイで逢ったの。{br}髭面で、頬に傷があったわ。",
-  "en": "",
-  "status": "todo",
+  "en": "...I met him at Sick Boy. He had a beard, and a scar on his cheek.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……本当だろうな？",
-  "en": "",
-  "status": "todo",
+  "en": "...Is that the truth?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "疑うわけ？",
-  "en": "",
-  "status": "todo",
+  "en": "What, you don't believe me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "信用しろってわけ？",
-  "en": "",
-  "status": "todo",
+  "en": "What, you expect me to trust you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あーッ！アタマに来た！{br}私さあ、偽造ＩＤ作ってくれる所{br}知ってるんだけど。",
-  "en": "",
-  "status": "todo",
+  "en": "Argh! That does it!{br}Look, I happen to know a place that makes fake IDs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "偽造って……お前、それ違法だろ。",
-  "en": "",
-  "status": "todo",
+  "en": "Fake...? Hey, that's illegal.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ＩＤ消されてる人間が違法もへったくれもな{br}いでしょう！手掛かりは『精霊王』しかない{br}ンだからさぁ！",
-  "en": "",
-  "status": "todo",
+  "en": "Our IDs got erased! Who gives a damn what's illegal!? The 'Spirit King' is the only lead we've got, you know!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "そいつの情報、集めるしかないじゃない！{br}ゲームやってる仲間からとかさぁ！",
-  "en": "",
-  "status": "todo",
+  "en": "So all we can do is dig up info on it! Like from the people we play with!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……必死だな。",
-  "en": "",
-  "status": "todo",
+  "en": "...You're pretty desperate.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "当たり前じゃない！{br}生活かかってるもん！{br}頑張ろうぜ、共犯者。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, duh! My whole life's riding on this! Let's give it all we've got, partner in crime.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "共犯者か……上等だ！",
-  "en": "",
-  "status": "todo",
+  "en": "Partner in crime, huh... Bring it on!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "おっ、目が覚めたか。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you're awake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あれっ、サラは？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Where's Sara?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "偽造ＩＤを取りに行くとか言って、はやくに{br}出ていったぜ。{br}俺もバイトあるから行くけど、お前はまだ{br}家に戻らない方がいいぞ。やばいからな。",
-  "en": "",
-  "status": "todo",
+  "en": "She left early. Said she was off to pick up fake IDs. I've got work, so I'm going too, but you'd better not head home yet. It's not safe.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サンキュ。",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks, man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "さあ、どうするかな。",
-  "en": "",
-  "status": "todo",
+  "en": "Now, what to do...",
+  "status": "done",
   "notes": ""
  }
 ]

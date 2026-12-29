@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何か手がかりはないのか？{br}手がかりは……",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't there a clue anywhere?{br}Come on, a clue...",
+  "status": "done",
   "notes": ""
  }
 ]

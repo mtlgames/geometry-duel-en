@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "いよいよ、ティンティン社のハッキングを開{br}始する。これから言うことは覚えておいてく{br}れ。",
-  "en": "",
-  "status": "todo",
+  "en": "At last, we begin hacking Ting Ting. Remember what I am about to tell you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あいよ。",
-  "en": "",
-  "status": "todo",
+  "en": "You got it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "『精霊王』を四つ揃えていれば、どんなセ{br}キュリティープログラムでもＧＭ化すること{br}ができる…",
-  "en": "",
-  "status": "todo",
+  "en": "With all four 'Spirit Kings' together, any security program can be turned into a GM...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "君はティンティン社のセキュリティーシステ{br}ムとＧＭＤすることになる。",
-  "en": "",
-  "status": "todo",
+  "en": "You will be playing GMD against Ting Ting's security system.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "つまり、勝てばセキュリティーが解けてハッ{br}キングできるってわけだな。",
-  "en": "",
-  "status": "todo",
+  "en": "So if I win, the security comes down and we can hack in, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "そういうことだ。頼んだぞ。",
-  "en": "",
-  "status": "todo",
+  "en": "Precisely. I am counting on you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "もう後戻りは許されない。準備はいいかね。",
-  "en": "",
-  "status": "todo",
+  "en": "There can be no turning back now. Are you ready?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "まかせとけって",
-  "en": "",
-  "status": "todo",
+  "en": "Leave it to me",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "ちょっとまって",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a second",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ん……？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "今はまだ早い。準備を整えてからだ……",
-  "en": "",
-  "status": "todo",
+  "en": "It's too soon. Not until I'm ready...",
+  "status": "done",
   "notes": ""
  }
 ]

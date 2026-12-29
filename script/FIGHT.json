@@ -6,8 +6,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "ヘルプメッセージ",
-  "en": "",
-  "status": "todo",
+  "en": "Help message",
+  "status": "done",
   "notes": "",
   "ptr": [
    167460
@@ -20,8 +20,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "攻撃指定フェイズでは使えない",
-  "en": "",
-  "status": "todo",
+  "en": "Cannot be used in the Attack Phase",
+  "status": "done",
   "notes": "",
   "ptr": [
    167452
@@ -34,8 +34,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "この機能に必要な追加エネルギーが足りない",
-  "en": "",
-  "status": "todo",
+  "en": "Not enough extra energy for this ability",
+  "status": "done",
   "notes": "",
   "ptr": [
    167444
@@ -48,8 +48,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "この機能を使うと追加エネルギーを消費する",
-  "en": "",
-  "status": "todo",
+  "en": "Using this ability costs extra energy",
+  "status": "done",
   "notes": "",
   "ptr": [
    167436
@@ -62,8 +62,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "防御指定フェイズでは使えない",
-  "en": "",
-  "status": "todo",
+  "en": "Cannot be used in the Defense Phase",
+  "status": "done",
   "notes": "",
   "ptr": [
    167428
@@ -76,8 +76,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "　　　特殊機能",
-  "en": "",
-  "status": "todo",
+  "en": "Special ability",
+  "status": "done",
   "notes": "",
   "ptr": [
    167420
@@ -90,8 +90,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "出された直後は、この機能は使えない",
-  "en": "",
-  "status": "todo",
+  "en": "Cannot be used right after transfer",
+  "status": "done",
   "notes": "",
   "ptr": [
    167412
@@ -104,8 +104,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "この機能を使う",
-  "en": "",
-  "status": "todo",
+  "en": "Use this ability",
+  "status": "done",
   "notes": "",
   "ptr": [
    167404
@@ -118,8 +118,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "選んだ機能をこのＧＭに対して使う",
-  "en": "",
-  "status": "todo",
+  "en": "Use the chosen ability on this GM",
+  "status": "done",
   "notes": "",
   "ptr": [
    167396
@@ -132,8 +132,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "選んだ機能をどのＧＭに対して使うか選択中",
-  "en": "",
-  "status": "todo",
+  "en": "Choosing which GM to use the ability on",
+  "status": "done",
   "notes": "",
   "ptr": [
    167388
@@ -146,8 +146,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "すでにＧＭがある場所には出せない",
-  "en": "",
-  "status": "todo",
+  "en": "There is already a GM on this square",
+  "status": "done",
   "notes": "",
   "ptr": [
    167380
@@ -160,8 +160,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "この場所に出す",
-  "en": "",
-  "status": "todo",
+  "en": "Place it here",
+  "status": "done",
   "notes": "",
   "ptr": [
    167372
@@ -174,8 +174,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭには、これ以上ＧＭを付けられない",
-  "en": "",
-  "status": "todo",
+  "en": "No more GMs can be attached to this GM",
+  "status": "done",
   "notes": "",
   "ptr": [
    167364
@@ -188,8 +188,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭに対して使う",
-  "en": "",
-  "status": "todo",
+  "en": "Use it on this GM",
+  "status": "done",
   "notes": "",
   "ptr": [
    167356
@@ -202,8 +202,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭを出すには、目標となるＧＭが必要",
-  "en": "",
-  "status": "todo",
+  "en": "This GM needs a target GM to be used",
+  "status": "done",
   "notes": "",
   "ptr": [
    167348
@@ -216,8 +216,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "○ボタンでこのＧＭを使う、△で詳細表示",
-  "en": "",
-  "status": "todo",
+  "en": "O: use this GM, /\\: show its details",
+  "status": "done",
   "notes": "",
   "ptr": [
    167340
@@ -230,8 +230,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "使う、または調べるＧＭを選択中",
-  "en": "",
-  "status": "todo",
+  "en": "Choosing a GM to use or look at",
+  "status": "done",
   "notes": "",
   "ptr": [
    167332
@@ -244,8 +244,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "相手に反撃の準備をさせる",
-  "en": "",
-  "status": "todo",
+  "en": "Let the enemy prepare a counterattack",
+  "status": "done",
   "notes": "",
   "ptr": [
    167324
@@ -258,8 +258,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "作戦を終了し、戦闘を開始する",
-  "en": "",
-  "status": "todo",
+  "en": "End planning and start the battle",
+  "status": "done",
   "notes": "",
   "ptr": [
    167316
@@ -272,8 +272,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "デッキに戻すＧＭを選んでいない",
-  "en": "",
-  "status": "todo",
+  "en": "No GM chosen to return to the deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    167308
@@ -286,8 +286,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭをデッキに戻す",
-  "en": "",
-  "status": "todo",
+  "en": "Return this GM to the deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    167300
@@ -300,8 +300,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "デュエルから外すＧＭを選んでいない",
-  "en": "",
-  "status": "todo",
+  "en": "No GM chosen to remove from the duel",
+  "status": "done",
   "notes": "",
   "ptr": [
    167292
@@ -314,8 +314,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭをデュエルから外す",
-  "en": "",
-  "status": "todo",
+  "en": "Remove this GM from the duel",
+  "status": "done",
   "notes": "",
   "ptr": [
    167284
@@ -328,8 +328,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "詳細を表示するＧＭを選んでいない",
-  "en": "",
-  "status": "todo",
+  "en": "No GM chosen to show details for",
+  "status": "done",
   "notes": "",
   "ptr": [
    167276
@@ -342,8 +342,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭの詳細を表示",
-  "en": "",
-  "status": "todo",
+  "en": "Show this GM's details",
+  "status": "done",
   "notes": "",
   "ptr": [
    167268
@@ -356,8 +356,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "出すＧＭを選んでいない",
-  "en": "",
-  "status": "todo",
+  "en": "No GM chosen to transfer",
+  "status": "done",
   "notes": "",
   "ptr": [
    167260
@@ -370,8 +370,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "エネルギー不足のため、このＧＭは出せない",
-  "en": "",
-  "status": "todo",
+  "en": "Not enough energy to transfer this GM",
+  "status": "done",
   "notes": "",
   "ptr": [
    167252
@@ -384,8 +384,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "このＧＭをフィールドへ出す",
-  "en": "",
-  "status": "todo",
+  "en": "Transfer this GM to the Field",
+  "status": "done",
   "notes": "",
   "ptr": [
    167244
@@ -398,8 +398,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "○でメニュー表示",
-  "en": "",
-  "status": "todo",
+  "en": "O: show the menu",
+  "status": "done",
   "notes": "",
   "ptr": [
    167236
@@ -412,8 +412,8 @@
   "box": "battle_help",
   "speaker": "",
   "jp": "△でこのＧＭの詳細表示、○でメニュー表示",
-  "en": "",
-  "status": "todo",
+  "en": "/\\: show its details, O: show the menu",
+  "status": "done",
   "notes": "",
   "ptr": [
    167228
@@ -426,8 +426,8 @@
   "box": "battle_status",
   "speaker": "",
   "jp": "発動中の機能はありません。",
-  "en": "",
-  "status": "todo",
+  "en": "No abilities are active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    167532
@@ -440,8 +440,8 @@
   "box": "battle_status",
   "speaker": "",
   "jp": "発動中の機能　　／",
-  "en": "",
-  "status": "todo",
+  "en": "In effect:",
+  "status": "done",
   "notes": "",
   "ptr": [
    167528

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハー！{br}どうした、シケた面して？",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! What's with the long face?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イズルって男を探している。{br}手がかりがないんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm looking for a guy named Izuru. I've got no leads.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "イズル……イズル……{br}すまんが、解らん。",
-  "en": "",
-  "status": "todo",
+  "en": "Izuru... Izuru... Sorry, man. No clue.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "この仕事の経験から言って、探し人は人混み{br}にいることが多い。{br}スラムでもウロついてみな。",
-  "en": "",
-  "status": "todo",
+  "en": "In my line of work, you learn one thing: missing people like to hide in a crowd. Try cruising the slums, baby!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "わかった。{br}サンキュー。",
-  "en": "",
-  "status": "todo",
+  "en": "Got it. Thanks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハー！{br}この程度ならおやすいご用だ。{br}代金は安くしとくぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! That one was a breeze, baby! I'll give you a discount on the bill.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "（……金取んのかよ）",
-  "en": "",
-  "status": "todo",
+  "en": "(...You're charging me for that?)",
+  "status": "done",
   "notes": ""
  }
 ]

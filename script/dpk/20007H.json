@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハーッ！{br}金のないヤツはお断りだぜィ！{br}正確かつスピーディー！{br}ＹＯＹＯの情報屋になにか用かい？",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! No cash, no service, baby! Fast and accurate! So what can YOYO's info shop do for you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』の情報が知りたい。",
-  "en": "",
-  "status": "todo",
+  "en": "I want info on the 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "『精霊王』？",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "知ってるだろ。ＧＭＤのレアものだ。",
-  "en": "",
-  "status": "todo",
+  "en": "You know the one. That rare GMD piece.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハーッ！ＧＭＤ……{br}ティンティン社だな。{br}あのヘンはきな臭いって話だ。",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! GMD...{br}That's Ting Ting, YO! Word is, something smells fishy around there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そのきな臭い辺りが欲しい。",
-  "en": "",
-  "status": "todo",
+  "en": "That fishy smell is what I'm paying for.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ちょっと待った！時間をくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, hold it! Give me some time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＹＯＹＯは情報屋だろ。",
-  "en": "",
-  "status": "todo",
+  "en": "I thought YOYO was an info broker.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ティンティン社となると、話は別だ。{br}あそこの情報はそれこそレア中のレアだ。{br}わかりしだい連絡するから、メールはまめに{br}チェックしといてくれ。報酬は後でいい。",
-  "en": "",
-  "status": "todo",
+  "en": "Ting Ting's a different story. Info on them is the rarest of the rare. I'll be in touch when I've got it, so check your mail a lot. Pay me later.",
+  "status": "done",
   "notes": ""
  }
 ]

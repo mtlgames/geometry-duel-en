@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（相変わらず、圧倒的な強さだな……）",
-  "en": "",
-  "status": "todo",
+  "en": "(He's as overwhelming as ever...)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "決勝リーグ勝利、おめでとうございます。{br}では、次の試合までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on your victory in the final league. Please wait until your next match.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "フン……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（やっぱり、次の対戦相手はイズルか……）",
-  "en": "",
-  "status": "todo",
+  "en": "(So my next opponent's Izuru after all...)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "な、なんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "やあ、イズル。はじめまして。",
-  "en": "",
-  "status": "todo",
+  "en": "Hi, Izuru. Nice to meet you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "バカな……ＧＭＤチャンピオンシップは、{br}ティンティン社の特別回線が使われている。{br}俺でさえ割り込み出来ないのに……！{br}お前は誰だ！",
-  "en": "",
-  "status": "todo",
+  "en": "Impossible... The GMD Championship runs on Ting Ting's special lines. Not even I can break into them...! Who are you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕は……『神』。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm... 'God.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "『神』！？",
-  "en": "",
-  "status": "todo",
+  "en": "'God'!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『神』……あれが！",
-  "en": "",
-  "status": "todo",
+  "en": "'God'... That's him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕と勝負しようよ。{br}もちろん、君の持つ『精霊王』を賭けて！",
-  "en": "",
-  "status": "todo",
+  "en": "Let's have a match, you and me. And you'll bet your 'Spirit Kings,' of course!",
+  "status": "done",
   "notes": ""
  }
 ]

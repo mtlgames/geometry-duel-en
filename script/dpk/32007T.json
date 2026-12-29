@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ＹＯ！　何だい！？",
-  "en": "",
-  "status": "todo",
+  "en": "YO! What's up!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "トニーについて何か知らないか？{br}『精霊王』を持ってるらしいんだが……",
-  "en": "",
-  "status": "todo",
+  "en": "Know anything about Tony? I hear he's got a 'Spirit King'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハー！　トニーねぇ……{br}ヤツのことだ、すんなり『精霊王』を渡すハ{br}ズはないな。",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! Tony, huh... Knowing him, no way he hands over a 'Spirit King' just like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "何かと理由をつけてＧＭＤに持ち込んで来る{br}だろう。{br}せいぜいデュエルフロアにでも行って鍛えて{br}おくんだな。",
-  "en": "",
-  "status": "todo",
+  "en": "He'll find some excuse to turn it into a GMD match. Better hit the duel floor and get yourself in shape, baby!",
+  "status": "done",
   "notes": ""
  }
 ]

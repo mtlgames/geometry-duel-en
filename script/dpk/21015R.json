@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "ＢＯＮＵＳ！　対戦可能な全員に勝った{br}君には、これから始まるデュエルに勝てば{br}レアなＧＭをプレゼント。",
-  "en": "",
-  "status": "todo",
+  "en": "BONUS! You've beaten everyone there is to beat! Win the duel that's about to start, and I'll present you with a rare GM!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "挑戦するかい？",
-  "en": "",
-  "status": "todo",
+  "en": "Will you take the challenge?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "挑戦する",
-  "en": "",
-  "status": "todo",
+  "en": "Accept the challenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "挑戦しない",
-  "en": "",
-  "status": "todo",
+  "en": "Decline",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "よし、勝負だ。",
-  "en": "",
-  "status": "todo",
+  "en": "All right, it's a duel!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "さぁ、次はいつ会えるかな？{br}必ず会える訳じゃないんだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, when will we meet again? There's no guarantee we will, you know!",
+  "status": "done",
   "notes": ""
  }
 ]

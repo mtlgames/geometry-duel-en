@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "いらっしゃいませ。{br}あいにく、ＧＭＤチャンピオンシップは中止{br}しております。",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome! We regret to inform you that the GMD Championship has been suspended.",
+  "status": "done",
   "notes": ""
  }
 ]

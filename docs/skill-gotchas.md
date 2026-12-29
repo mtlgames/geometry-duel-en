@@ -9,3 +9,10 @@
 - `references/emulator-qa.md`: On PS1 games where all overlays load to one base address (here `0x800c6690`), every `L.on_exec` hook registered on an overlay address must guard on the current-overlay ID at entry so it never fires in another overlay.
 - `references/emulator-qa.md`: PS1 `scph5500.bin` BIOS boot takes ~804 frames before `SLPS_015.75` reaches `main()`, so cold-boot warp runs need >= 1400 frames.
 - `references/pipeline.md` §Extract: check the bytes after the terminator across every record before setting a field limit. A link ID at +0xcc looked like dialogue padding in 1,883 of 2,017 DPK records.
+
+- `references/translation.md` §Voiced FMV: faster-whisper 1.x breaks on PyAV 15+ (`metadata_errors`). Pass it a numpy array of 16 kHz samples instead of a file name. `large-v3` died without a message on 2 GB of free RAM; `large-v3-turbo` with `int8_float16` transcribed 4 minutes in under one.
+- `references/translation.md` §Voiced FMV: whisper's segment times span pauses. Transcribe short clips with `word_timestamps` and cut at gaps over 0.25 s for subtitle times.
+- `references/graphics.md` §Survey: one texture row can feed two elements. Here the round badges show the first 16 px of the phase banners. A disc with numbered cells painted over the sheet showed it in one run.
+- `references/translation.md` §Review: reviewers' suggested English can drop a negation (`ファイター以外`). Check every suggestion against the Japanese before `batches.py fix`.
+- `assets/batches.py`: any TSV under `script/` with `id` and `jp` columns is read as a script file. Name the key column otherwise in side tables.
+- `assets/batches.py` `check`: a glossary term inside a longer listed term was flagged. The copy here lets the longer row rule (`check_glossary` block, `longer`).

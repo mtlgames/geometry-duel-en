@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "サラでーす。本名はサラ・ウェバーっていう{br}のよ。現在１６歳の高校生、って言っても、{br}あんまり学校には行ってないんだけどね。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, I'm Sara! Full name, Sara Weber. I'm 16 and in high school. Well, not that I actually go all that much.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "スリーサイズは……、聞きたい？{br}どーしても私の口から言わせたい？{br}エヘヘ、いいわ。教えてあげる。{br}ＢＷＨ、上から８５、５５、８５センチよ☆",
-  "en": "",
-  "status": "todo",
+  "en": "My measurements... Wanna know? You just have to hear it from me? Hee hee, okay, I'll tell you. From the top, 85-55-85, in centimeters~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "趣味は……えーと、バイクかな？長い時間{br}乗るのは好きじゃないの。やっぱりスピード{br}よね。スロットル全開で突っ走れば、もう気{br}分爽快！最高の気分転換よ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hobbies... Ummm, bikes, I guess? Not long rides, though. It's all about speed! Open up the throttle and go, and I feel fantastic! Nothing clears my head better!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "{hero}のことをどう思うかって……。{br}べ、別に私は、なんとも思ってないわよ……",
-  "en": "",
-  "status": "todo",
+  "en": "What do I think of {hero}...?{br}N-nothing! I don't have feelings for him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "そりゃあね、ちょっとはいいかなって思った{br}ときも……。じ、じゃなくって！アイツと{br}は……そ、そう、いい友達よ。トモダチ！{br}も、もう、関係ないんだから……。",
-  "en": "",
-  "status": "todo",
+  "en": "I mean, sure, there were times I thought he was kinda nice... N-no, wait! He and I are... r-right, good friends. Friends! N-not that it matters anymore...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "えっと、自己紹介ね。やだ、緊張してる。{br}あの、フルネームはマリエ・ガーネットって{br}いいます。高校２年生、１７歳。学校ではク{br}ラス委員をしています。",
-  "en": "",
-  "status": "todo",
+  "en": "Um, introduce myself? Oh dear, I'm nervous. My full name is Marie Garnet. I'm 17, a second-year in high school, and I'm the class representative.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "スッ、スリーサイズですか！？ど、どうしよ{br}う、困るわ……。あの、私、そういうのあま{br}りオープンじゃなくって……。よく、人から{br}カタすぎるって言われてるの。",
-  "en": "",
-  "status": "todo",
+  "en": "M-my measurements!? Oh, what do I do... Um, I'm not very open about that sort of thing... People often tell me I'm too prim.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "や、やっぱり言わなきゃダメですか？{br}その、バスト８７センチ、ウエスト５７セン{br}チ、ヒップ８５センチです……。",
-  "en": "",
-  "status": "todo",
+  "en": "D-do I really have to say it?{br}Um, my bust is 87 centimeters, my waist is 57, and my hips are 85...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "趣味はお料理とか、読書とか……。あっ、あ{br}とエレクトーンを習っているのよ。始めてか{br}ら１０年くらいになるかな。",
-  "en": "",
-  "status": "todo",
+  "en": "My hobbies are cooking, and reading... Oh, and I take electronic organ lessons. It must be about ten years since I started.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "{hero}をどう思うかって……。{br}き、急にそんなことを訊かれても{br}困るわ……。",
-  "en": "",
-  "status": "todo",
+  "en": "What do I think of {hero}...?{br}Y-you can't just ask me that out of nowhere...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "えっ、顔、赤くなってる？耳まで赤い？{br}もう、やだっ、知らない！！",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? My face is red? Even my ears?{br}Oh, honestly! I'm not talking to you!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "ティモシー・ドーナン警部。当年取って、{br}４８歳だ。インターネットにはびこる犯罪を{br}取り締まる「ネット警察」の警部だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Inspector Timothy Dornan. I turn 48 this year. I'm with the \"Net Police\". We crack down on the crime that's all over the Internet.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "「ネット警察」ってのは通称であって、実は{br}正式名称じゃない。そもそも「ネット警察」{br}とは一部署であって……。",
-  "en": "",
-  "status": "todo",
+  "en": "Now, \"Net Police\" is just what folks call us. It's not the official name. Strictly speaking, the \"Net Police\" is one division of...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "なに？長くなりそうな説明はいらないだと？{br}ったく、最近の若え奴らときたら……。{br}まあ、いい。で、何が聞きたいんだ？{br}俺のＢＷＨか？",
-  "en": "",
-  "status": "todo",
+  "en": "What? Skip the long explanation? Sheesh, kids these days...{br}Well, fine. So what do you want to know? My measurements?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "趣味か。そうだな、俺のビリヤードの腕前は{br}ちょっとしたモンなんだぜ。よく、非番には{br}行き付けの店で常連相手にニギってる。{br}ニギるってのは賭けを……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hobbies, huh. I'm not half bad at billiards. Off duty, I'm at my usual place, making it interesting with the regulars. By that I mean we bet...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "おっと、公僕にあるまじき発言だったな。{br}まあ、聞き流しておいてくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "Whoops. Not something a public servant ought to say. Do me a favor and forget you heard it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "{hero}をどう思うかって？{br}俺に何を言わせたいんだ？すまんが、そんな{br}趣味は持ち合わせてないンでな。",
-  "en": "",
-  "status": "todo",
+  "en": "What do I think of {hero}?{br}What are you trying to make me say? Sorry, but I don't swing that way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "まあ、冗談はさておき、放っておけないんだ{br}よ、ヤツは。若さゆえの無鉄砲さというのか{br}な……。本当に若えってえことは……。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, joking aside, I can't just leave him be. Call it the recklessness of youth... Kids these days...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "俺の名はイズル。本来、苗字など持合せてい{br}ない。便宜上、イズル・ミドウと名乗ってい{br}る。不遜な態度ながら、まだ１８歳だ。",
-  "en": "",
-  "status": "todo",
+  "en": "My name is Izuru. I was never given a surname. For convenience, I go by Izuru Mido. My manner is insolent, but I am only 18.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "普段はどうやって生活しているかだと？{br}フン、ずいぶんと立ち入ったことを訊くじゃ{br}ないか。まあ、教えてやらんでもないが。",
-  "en": "",
-  "status": "todo",
+  "en": "You ask how I make my living? Hmph. That is a rather personal question.{br}Well, I suppose I could tell you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "この俺の身体を見て解らないか？{br}フフ、そうだ、この堂々たる体格は尊い肉体{br}労働によって培われたのさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Can you not tell by looking at my body? Heh. Correct. This imposing physique was built by noble manual labor.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "フンッ、趣味か。そんなものはない。{br}復讐こそが俺の全て。{br}復讐こそが俺の生き甲斐だった。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmph. Hobbies. I have none. Revenge was everything to me. Revenge was what I lived for.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "{hero}をどう思うかだと？{br}そんなことはどうでもいい。だが、ヤツには{br}言いたいことがある。",
-  "en": "",
-  "status": "todo",
+  "en": "What do I think of {hero}?{br}That does not matter. But there is something I want to say to him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "あのとき確かに俺はヤツに、後は任せたと言{br}った。だから、そのことについて文句を言う{br}つもりはない。だがな、復讐だけが俺の心の{br}支えだったんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "It is true that I left the rest to him back then. So I do not intend to complain about that. But revenge was all that held me together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "あれからというもの勤労意欲もわかない、メ{br}シを食っても旨くない。かといって相談に乗{br}ってくれる親しい友人もいない。俺にこれか{br}らどうやって生きて行けと言うんだ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Since then, I have no will to work. Food has no taste. I have no close friend to confide in, either. How am I supposed to go on living!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "まあ、優秀な僕は君たちがくどくどした説明{br}を求めていないことぐらい既に知っている。{br}簡潔にわかりやすく言うと、この僕の姿は作{br}られた映像なんだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I'm brilliant, so I already know you people don't want a long, boring explanation. To put it simply, the me you see here is a made-up image.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "ほらほら！これが本当の僕。{br}これが僕なんだよ。わかるー？",
-  "en": "",
-  "status": "todo",
+  "en": "Look, look! This is the real me.{br}This is me! Get it~?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕の名は『神』。神童計画の延長から生まれ{br}た、「人間とコンピューターの融合の結論」{br}とも言うべきクローン体なんだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "My name is 'God'. I'm a clone born of the Godchild project's next stage. You might call me the end result of merging humans and computers.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕の趣味かい？ネットサーフィンかな。{br}でも僕の言うネットサーフィンと、君たちの{br}言うそれと一緒にしてほしくないね。",
-  "en": "",
-  "status": "todo",
+  "en": "My hobby? Surfing the net, I guess.{br}But I'd hate for you to think my net surfing is anything like yours.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "どういうことかって？{br}サーバーが落ちる度に悲鳴を上げている君た{br}ちとは、少々質が違うってことさ。",
-  "en": "",
-  "status": "todo",
+  "en": "What do I mean?{br}You people scream every time a server goes down. I'm just in a slightly different class, that's all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "そうそう、僕の将来の夢を聞いてよ。{br}僕はそのうちクローン培養で自分の手とか足{br}とか自分の身体を作るんだ。自分の身体が出{br}来たら、一つやりたいことがあるんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, oh, want to hear my dream? Someday I'll clone my own arms and legs, a whole body of my own! And once I have it, there's one thing I want to do.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "青汁の一気飲み。聞くところによると、涙が{br}出るほどマズいらしい。今の僕には想像もつ{br}かない感覚。今から楽しみだなあ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Chugging aojiru, that green veggie juice.{br}It's so foul it makes you cry, they say.{br}I can't even imagine such a feeling.{br}I just can't wait...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、ご・無・沙・汰！{br}あたしよ、あたしィー！{br}健気で献身的なナビゲーターでェッーす！",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii! Long. Time. No. See!{br}It's me, it's meee!{br}Your brave and devoted navigatorrr!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あたしの年齢は……。{br}ねえ、そこのパッケージ……。そう、そのロ{br}ットナンバーの横の日付を見て。{br}え？去年製造？　ンじゃ、一歳でちゅ。",
-  "en": "",
-  "status": "todo",
+  "en": "My age is... Hey, see that package? Yeah, look at the date next to the lot number. Huh? Made last year? Then I'm one year old, goo goo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あたしのスリーサイズは……。{br}えーと、今の設定では上から７８、５２、{br}７９……。",
-  "en": "",
-  "status": "todo",
+  "en": "My measurements are...{br}Ummm, on the current settings, from the top, 78, 52, 79...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "デシリットルだったかな？{br}いやいや、ヘクトパスカルだったかな？{br}まっ、なんだっていいや。",
-  "en": "",
-  "status": "todo",
+  "en": "...deciliters, was it?{br}No, no, maybe it was hectopascals?{br}Oh well, whatever!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "趣味なんてないわ。だってあたしはマスター{br}一筋につくすンだもの。{br}将来の夢？っていうより希望とかお願いな{br}らあるわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hobbies? None! I live for my Master and nobody else!{br}Dreams for the future? More like hopes and wishes, and I do have those.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "マスター、最新バージョンのナビゲーション{br}システムが出ても、あたしを捨てないでね！{br}間違っても、中古屋とかに売らないでェ。{br}ウル、ウル、ウル………。超切実……。",
-  "en": "",
-  "status": "todo",
+  "en": "Master, don't dump me when the newest navigation system comes out! And never, ever sell me secondhand!{br}Sniffle, sniffle... I'm super serious...",
+  "status": "done",
   "notes": ""
  }
 ]

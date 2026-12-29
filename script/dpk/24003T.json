@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "いらっしゃいませ。{br}ただ今、ＧＭＤチャンピオンシップ決勝リー{br}グ開催中です。",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome! The GMD Championship final league is now in progress.",
+  "status": "done",
   "notes": ""
  }
 ]

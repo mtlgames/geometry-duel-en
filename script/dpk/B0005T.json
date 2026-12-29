@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "セクシーなミカ",
   "jp": "またあなたなのね。{br}少しは手加減して下さる？{br}私の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "So it's you again.{br}Would you go a little easy on me?{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "セクシーなミカ",
   "jp": "あら、またあなたね？{br}おあいにくさま、勝てる見込みはそんなにな{br}いわ。{br}私の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh my, you again?{br}Too bad. Your chances of winning aren't very good.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "セクシーなミカ",
   "jp": "いいわ。{br}少しは楽しませてくれるのかしら。{br}私の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "All right. I wonder if you can keep me entertained.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  }
 ]

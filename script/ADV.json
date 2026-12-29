@@ -6,8 +6,8 @@
   "box": "name_default",
   "speaker": "",
   "jp": "ライド",
-  "en": "",
-  "status": "todo",
+  "en": "Ride",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "name_default",
   "speaker": "",
   "jp": "ナビ",
-  "en": "",
-  "status": "todo",
+  "en": "Navi",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "home",
   "speaker": "",
   "jp": "その他　　",
-  "en": "",
-  "status": "todo",
+  "en": "Other",
+  "status": "done",
   "notes": "",
   "ptr": [
    83544
@@ -53,8 +53,8 @@
   "box": "home",
   "speaker": "",
   "jp": "チュートリアル",
-  "en": "",
-  "status": "todo",
+  "en": "Tutorial",
+  "status": "done",
   "notes": "",
   "ptr": [
    83540
@@ -67,8 +67,8 @@
   "box": "home",
   "speaker": "",
   "jp": "デッキ編集　",
-  "en": "",
-  "status": "todo",
+  "en": "Edit Deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    83536
@@ -81,8 +81,8 @@
   "box": "home",
   "speaker": "",
   "jp": "メール　　",
-  "en": "",
-  "status": "todo",
+  "en": "Mail",
+  "status": "done",
   "notes": "",
   "ptr": [
    83532
@@ -95,8 +95,8 @@
   "box": "home",
   "speaker": "",
   "jp": "移　動　　",
-  "en": "",
-  "status": "todo",
+  "en": "Go Out",
+  "status": "done",
   "notes": "",
   "ptr": [
    83528
@@ -109,8 +109,8 @@
   "box": "home",
   "speaker": "",
   "jp": "セーブ／ロード",
-  "en": "",
-  "status": "todo",
+  "en": "Save/Load",
+  "status": "done",
   "notes": ""
  },
  {
@@ -120,8 +120,8 @@
   "box": "home",
   "speaker": "",
   "jp": "終了",
-  "en": "",
-  "status": "todo",
+  "en": "Exit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -131,8 +131,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "またのお越しをお待ちしております。",
-  "en": "",
-  "status": "todo",
+  "en": "We look forward to your next visit.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83616
@@ -145,8 +145,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "お買いあげ有り難うございました。",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for your purchase.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83612
@@ -159,8 +159,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "ＨＰ拡張の限界を超えています。",
-  "en": "",
-  "status": "todo",
+  "en": "That exceeds the HP boost limit.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83608
@@ -173,8 +173,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "デッキ容量の限界を超えています。",
-  "en": "",
-  "status": "todo",
+  "en": "That exceeds the deck capacity limit.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83604
@@ -187,8 +187,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "お金が足りません。",
-  "en": "",
-  "status": "todo",
+  "en": "You do not have enough money.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83600
@@ -201,8 +201,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "いらっしゃいませ。　　　　",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83596
@@ -215,8 +215,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "何でぇ、冷やかしかよ。",
-  "en": "",
-  "status": "todo",
+  "en": "What, just looking?",
+  "status": "done",
   "notes": "",
   "ptr": [
    83592
@@ -229,8 +229,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "中身を確認してくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "Check what you got.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83588
@@ -243,8 +243,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "そんなにＨＰ拡張できないぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Can't boost your HP that much, pal.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83584
@@ -257,8 +257,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "そんなにデッキ増やせないぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Can't stretch your deck that far, pal.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83580
@@ -271,8 +271,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "金が足りないんじゃ売れないな。",
-  "en": "",
-  "status": "todo",
+  "en": "No cash, no sale.",
+  "status": "done",
   "notes": "",
   "ptr": [
    83576
@@ -285,8 +285,8 @@
   "box": "shopkeeper",
   "speaker": "",
   "jp": "何にする？　　　　",
-  "en": "",
-  "status": "todo",
+  "en": "What'll it be?",
+  "status": "done",
   "notes": "",
   "ptr": [
    83572
@@ -299,8 +299,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "所持金額",
-  "en": "",
-  "status": "todo",
+  "en": "Money",
+  "status": "done",
   "notes": ""
  },
  {
@@ -310,8 +310,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "容量／ＨＰ",
-  "en": "",
-  "status": "todo",
+  "en": "Deck / HP",
+  "status": "done",
   "notes": ""
  },
  {
@@ -321,8 +321,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "合計金額",
-  "en": "",
-  "status": "todo",
+  "en": "Total",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,8 +332,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "／",
-  "en": "",
-  "status": "todo",
+  "en": "/",
+  "status": "done",
   "notes": ""
  },
  {
@@ -354,8 +354,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "清算する",
-  "en": "",
-  "status": "todo",
+  "en": "Buy",
+  "status": "done",
   "notes": ""
  },
  {
@@ -365,8 +365,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "店を出る",
-  "en": "",
-  "status": "todo",
+  "en": "Leave",
+  "status": "done",
   "notes": ""
  },
  {
@@ -387,8 +387,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "デッキ容量　　　　　　＋",
-  "en": "",
-  "status": "todo",
+  "en": "Deck capacity          +",
+  "status": "done",
   "notes": ""
  },
  {
@@ -398,8 +398,8 @@
   "box": "shop_menu",
   "speaker": "",
   "jp": "ＨＰ増強　　　　　　　＋",
-  "en": "",
-  "status": "todo",
+  "en": "HP boost               +",
+  "status": "done",
   "notes": ""
  },
  {
@@ -409,8 +409,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ネット警察　取り調べ室",
-  "en": "",
-  "status": "todo",
+  "en": "Interrogation Room",
+  "status": "done",
   "notes": "",
   "ptr": [
    86852
@@ -423,8 +423,8 @@
   "box": "location",
   "speaker": "",
   "jp": "路地裏",
-  "en": "",
-  "status": "todo",
+  "en": "Back Alley",
+  "status": "done",
   "notes": "",
   "ptr": [
    86832
@@ -437,8 +437,8 @@
   "box": "location",
   "speaker": "",
   "jp": "遊園地の中",
-  "en": "",
-  "status": "todo",
+  "en": "Amusement Park",
+  "status": "done",
   "notes": "",
   "ptr": [
    86812
@@ -451,8 +451,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ミサキの隠れ家の中のマリエの部屋",
-  "en": "",
-  "status": "todo",
+  "en": "Marie's Hideout Room",
+  "status": "done",
   "notes": "",
   "ptr": [
    86792
@@ -465,8 +465,8 @@
   "box": "location",
   "speaker": "",
   "jp": "チュートリアル",
-  "en": "",
-  "status": "todo",
+  "en": "Tutorial",
+  "status": "done",
   "notes": "",
   "ptr": [
    86772
@@ -479,8 +479,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナーの席 6",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner Seat 6",
+  "status": "done",
   "notes": "",
   "ptr": [
    86752
@@ -493,8 +493,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナーの席 5",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner Seat 5",
+  "status": "done",
   "notes": "",
   "ptr": [
    86732
@@ -507,8 +507,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナーの席 4",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner Seat 4",
+  "status": "done",
   "notes": "",
   "ptr": [
    86712
@@ -521,8 +521,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナーの席 3",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner Seat 3",
+  "status": "done",
   "notes": "",
   "ptr": [
    86692
@@ -535,8 +535,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナーの席 2",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner Seat 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    86672
@@ -549,8 +549,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナーの席 1",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner Seat 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    86652
@@ -563,8 +563,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゲームコーナー",
-  "en": "",
-  "status": "todo",
+  "en": "Game Corner",
+  "status": "done",
   "notes": "",
   "ptr": [
    86632
@@ -577,8 +577,8 @@
   "box": "location",
   "speaker": "",
   "jp": "バー",
-  "en": "",
-  "status": "todo",
+  "en": "Bar",
+  "status": "done",
   "notes": "",
   "ptr": [
    86612
@@ -591,8 +591,8 @@
   "box": "location",
   "speaker": "",
   "jp": "GM自動販売機",
-  "en": "",
-  "status": "todo",
+  "en": "GM Vending Machine",
+  "status": "done",
   "notes": "",
   "ptr": [
    86592
@@ -605,8 +605,8 @@
   "box": "location",
   "speaker": "",
   "jp": "イズルの隠れ家",
-  "en": "",
-  "status": "todo",
+  "en": "Izuru's Hideout",
+  "status": "done",
   "notes": "",
   "ptr": [
    86572
@@ -619,8 +619,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ミサキ教授の隠れ家",
-  "en": "",
-  "status": "todo",
+  "en": "Misaki's Hideout",
+  "status": "done",
   "notes": "",
   "ptr": [
    86552
@@ -633,8 +633,8 @@
   "box": "location",
   "speaker": "",
   "jp": "スラム街",
-  "en": "",
-  "status": "todo",
+  "en": "The Slums",
+  "status": "done",
   "notes": "",
   "ptr": [
    86532
@@ -647,8 +647,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ＹＯＹＯの情報屋",
-  "en": "",
-  "status": "todo",
+  "en": "YOYO's Info Shop",
+  "status": "done",
   "notes": "",
   "ptr": [
    86512
@@ -661,8 +661,8 @@
   "box": "location",
   "speaker": "",
   "jp": "港",
-  "en": "",
-  "status": "todo",
+  "en": "Harbor",
+  "status": "done",
   "notes": "",
   "ptr": [
    86492
@@ -675,8 +675,8 @@
   "box": "location",
   "speaker": "",
   "jp": "トニーの店",
-  "en": "",
-  "status": "todo",
+  "en": "Tony's Shop",
+  "status": "done",
   "notes": "",
   "ptr": [
    86472
@@ -689,8 +689,8 @@
   "box": "location",
   "speaker": "",
   "jp": "ゾフィの部屋",
-  "en": "",
-  "status": "todo",
+  "en": "Zoffy's Room",
+  "status": "done",
   "notes": "",
   "ptr": [
    86452
@@ -703,8 +703,8 @@
   "box": "location",
   "speaker": "",
   "jp": "シックボーイ受付",
-  "en": "",
-  "status": "todo",
+  "en": "Sick Boy Front Desk",
+  "status": "done",
   "notes": "",
   "ptr": [
    86432
@@ -717,8 +717,8 @@
   "box": "location",
   "speaker": "",
   "jp": "マリエの部屋",
-  "en": "",
-  "status": "todo",
+  "en": "Marie's Room",
+  "status": "done",
   "notes": "",
   "ptr": [
    86412
@@ -731,8 +731,8 @@
   "box": "location",
   "speaker": "",
   "jp": "自分の部屋",
-  "en": "",
-  "status": "todo",
+  "en": "My Room",
+  "status": "done",
   "notes": "",
   "ptr": [
    86392
@@ -745,8 +745,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "Ｔｉｎｇ　Ｔｉｎｇ",
-  "en": "",
-  "status": "todo",
+  "en": "Ting Ting",
+  "status": "done",
   "notes": "",
   "ptr": [
    87576
@@ -759,8 +759,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ＢＯＮＵＳ！！",
-  "en": "",
-  "status": "todo",
+  "en": "BONUS!!",
+  "status": "done",
   "notes": "",
   "ptr": [
    87560
@@ -773,8 +773,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "決勝２回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Final League Round 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    87544
@@ -787,8 +787,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "決勝１回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Final League Round 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    87528
@@ -801,8 +801,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "予選６回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Preliminary Round 6",
+  "status": "done",
   "notes": "",
   "ptr": [
    87512
@@ -815,8 +815,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "予選５回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Preliminary Round 5",
+  "status": "done",
   "notes": "",
   "ptr": [
    87496
@@ -829,8 +829,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "予選４回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Preliminary Round 4",
+  "status": "done",
   "notes": "",
   "ptr": [
    87480
@@ -843,8 +843,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "予選３回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Preliminary Round 3",
+  "status": "done",
   "notes": "",
   "ptr": [
    87464
@@ -857,8 +857,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "予選２回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Preliminary Round 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    87448
@@ -871,8 +871,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "予選１回戦め　参加",
-  "en": "",
-  "status": "todo",
+  "en": "Preliminary Round 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    87432
@@ -885,8 +885,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "自動販売機",
-  "en": "",
-  "status": "todo",
+  "en": "Vending Machine",
+  "status": "done",
   "notes": "",
   "ptr": [
    87416
@@ -899,8 +899,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "刑事",
-  "en": "",
-  "status": "todo",
+  "en": "Detective",
+  "status": "done",
   "notes": "",
   "ptr": [
    87400
@@ -913,8 +913,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "コートの男",
-  "en": "",
-  "status": "todo",
+  "en": "Man in Coat",
+  "status": "done",
   "notes": "",
   "ptr": [
    87384
@@ -927,8 +927,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "主人公",
-  "en": "",
-  "status": "todo",
+  "en": "Hero",
+  "status": "done",
   "notes": "",
   "ptr": [
    87368
@@ -941,8 +941,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "強気のゾーグ",
-  "en": "",
-  "status": "todo",
+  "en": "Cocky Zorg",
+  "status": "done",
   "notes": "",
   "ptr": [
    87352
@@ -955,8 +955,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "コワれ気味のジオ",
-  "en": "",
-  "status": "todo",
+  "en": "Half-Cracked Gio",
+  "status": "done",
   "notes": "",
   "ptr": [
    87336
@@ -969,8 +969,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "セクシーなミカ",
-  "en": "",
-  "status": "todo",
+  "en": "Sexy Mika",
+  "status": "done",
   "notes": "",
   "ptr": [
    87320
@@ -983,8 +983,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "プロ気取りのアル",
-  "en": "",
-  "status": "todo",
+  "en": "Wannabe-Pro Al",
+  "status": "done",
   "notes": "",
   "ptr": [
    87304
@@ -997,8 +997,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ＧＭマニアのコーキー",
-  "en": "",
-  "status": "todo",
+  "en": "GM Maniac Corky",
+  "status": "done",
   "notes": "",
   "ptr": [
    87288
@@ -1011,8 +1011,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "兄貴なボブ",
-  "en": "",
-  "status": "todo",
+  "en": "Big Bro Bob",
+  "status": "done",
   "notes": "",
   "ptr": [
    87272
@@ -1025,8 +1025,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "やる気のないエミ",
-  "en": "",
-  "status": "todo",
+  "en": "Unmotivated Emi",
+  "status": "done",
   "notes": "",
   "ptr": [
    87256
@@ -1039,8 +1039,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "育ちの良いマルコ",
-  "en": "",
-  "status": "todo",
+  "en": "Well-Bred Marco",
+  "status": "done",
   "notes": "",
   "ptr": [
    87240
@@ -1053,8 +1053,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "手堅いザック",
-  "en": "",
-  "status": "todo",
+  "en": "Steady Zack",
+  "status": "done",
   "notes": "",
   "ptr": [
    87224
@@ -1067,8 +1067,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "マルチ戦術のワン",
-  "en": "",
-  "status": "todo",
+  "en": "Multi-Tactic Wang",
+  "status": "done",
   "notes": "",
   "ptr": [
    87208
@@ -1081,8 +1081,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "クールなバズ",
-  "en": "",
-  "status": "todo",
+  "en": "Cool Buzz",
+  "status": "done",
   "notes": "",
   "ptr": [
    87192
@@ -1095,8 +1095,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "キメてるウォレス",
-  "en": "",
-  "status": "todo",
+  "en": "Wired Wallace",
+  "status": "done",
   "notes": "",
   "ptr": [
    87176
@@ -1109,8 +1109,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "高慢なシリル",
-  "en": "",
-  "status": "todo",
+  "en": "Haughty Cyril",
+  "status": "done",
   "notes": "",
   "ptr": [
    87160
@@ -1123,8 +1123,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "常連のブッチ",
-  "en": "",
-  "status": "todo",
+  "en": "Butch the Regular",
+  "status": "done",
   "notes": "",
   "ptr": [
    87144
@@ -1137,8 +1137,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "高飛車なメイ",
-  "en": "",
-  "status": "todo",
+  "en": "Stuck-Up Mei",
+  "status": "done",
   "notes": "",
   "ptr": [
    87128
@@ -1151,8 +1151,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "初心者のジョウ",
-  "en": "",
-  "status": "todo",
+  "en": "Rookie Joe",
+  "status": "done",
   "notes": "",
   "ptr": [
    87112
@@ -1165,8 +1165,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ＹＯＹＯ",
-  "en": "",
-  "status": "todo",
+  "en": "YOYO",
+  "status": "done",
   "notes": "",
   "ptr": [
    87096
@@ -1179,8 +1179,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "チンピラ",
-  "en": "",
-  "status": "todo",
+  "en": "Thug",
+  "status": "done",
   "notes": "",
   "ptr": [
    87080
@@ -1193,8 +1193,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "マスター",
-  "en": "",
-  "status": "todo",
+  "en": "Barkeep",
+  "status": "done",
   "notes": "",
   "ptr": [
    87064
@@ -1207,8 +1207,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "コンパニオン",
-  "en": "",
-  "status": "todo",
+  "en": "Hostess",
+  "status": "done",
   "notes": "",
   "ptr": [
    87048
@@ -1221,8 +1221,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ドーナン",
-  "en": "",
-  "status": "todo",
+  "en": "Dornan",
+  "status": "done",
   "notes": "",
   "ptr": [
    87032
@@ -1235,8 +1235,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "トニー",
-  "en": "",
-  "status": "todo",
+  "en": "Tony",
+  "status": "done",
   "notes": "",
   "ptr": [
    87016
@@ -1249,8 +1249,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "神",
-  "en": "",
-  "status": "todo",
+  "en": "God",
+  "status": "done",
   "notes": "",
   "ptr": [
    87000
@@ -1263,8 +1263,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "キーベ",
-  "en": "",
-  "status": "todo",
+  "en": "Keebe",
+  "status": "done",
   "notes": "",
   "ptr": [
    86984
@@ -1277,8 +1277,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ゾフィ",
-  "en": "",
-  "status": "todo",
+  "en": "Zoffy",
+  "status": "done",
   "notes": "",
   "ptr": [
    86968
@@ -1291,8 +1291,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ミサキ",
-  "en": "",
-  "status": "todo",
+  "en": "Misaki",
+  "status": "done",
   "notes": "",
   "ptr": [
    86952
@@ -1305,8 +1305,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "イズル",
-  "en": "",
-  "status": "todo",
+  "en": "Izuru",
+  "status": "done",
   "notes": "",
   "ptr": [
    86936
@@ -1319,8 +1319,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "マリエ",
-  "en": "",
-  "status": "todo",
+  "en": "Marie",
+  "status": "done",
   "notes": "",
   "ptr": [
    86920
@@ -1333,8 +1333,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "サラ",
-  "en": "",
-  "status": "todo",
+  "en": "Sara",
+  "status": "done",
   "notes": "",
   "ptr": [
    86904
@@ -1347,8 +1347,8 @@
   "box": "speaker",
   "speaker": "",
   "jp": "ナビ",
-  "en": "",
-  "status": "todo",
+  "en": "Navi",
+  "status": "done",
   "notes": "",
   "ptr": [
    86888
@@ -1375,8 +1375,8 @@
   "box": "center",
   "speaker": "",
   "jp": "話しかける",
-  "en": "",
-  "status": "todo",
+  "en": "Talk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1386,8 +1386,8 @@
   "box": "center",
   "speaker": "",
   "jp": "バーへ行く",
-  "en": "",
-  "status": "todo",
+  "en": "To the Bar",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1397,8 +1397,8 @@
   "box": "center",
   "speaker": "",
   "jp": "デュエルフロアへ",
-  "en": "",
-  "status": "todo",
+  "en": "To Duel Floor",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1408,8 +1408,8 @@
   "box": "center",
   "speaker": "",
   "jp": "ＧＭ自動販売機",
-  "en": "",
-  "status": "todo",
+  "en": "Buy GMs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1419,8 +1419,8 @@
   "box": "center",
   "speaker": "",
   "jp": "出る",
-  "en": "",
-  "status": "todo",
+  "en": "Exit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1430,8 +1430,8 @@
   "box": "win_loss",
   "speaker": "",
   "jp": "勝",
-  "en": "",
-  "status": "todo",
+  "en": "W",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1441,8 +1441,8 @@
   "box": "win_loss",
   "speaker": "",
   "jp": "敗",
-  "en": "",
-  "status": "todo",
+  "en": "L",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1452,8 +1452,8 @@
   "box": "gamble",
   "speaker": "",
   "jp": "賭けるＧＭの選択",
-  "en": "",
-  "status": "todo",
+  "en": "Choose GM to Bet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1463,8 +1463,8 @@
   "box": "gamble",
   "speaker": "",
   "jp": "自分のＧＭを見る",
-  "en": "",
-  "status": "todo",
+  "en": "See My GMs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1474,8 +1474,8 @@
   "box": "gamble",
   "speaker": "",
   "jp": "相手のＧＭを見る",
-  "en": "",
-  "status": "todo",
+  "en": "See Their GMs",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1485,8 +1485,8 @@
   "box": "gamble",
   "speaker": "",
   "jp": "　　選択終了",
-  "en": "",
-  "status": "todo",
+  "en": "Done",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1496,8 +1496,8 @@
   "box": "gamble",
   "speaker": "",
   "jp": "何も賭けない",
-  "en": "",
-  "status": "todo",
+  "en": "Bet Nothing",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1518,8 +1518,8 @@
   "box": "pre_duel",
   "speaker": "",
   "jp": "デッキ編集と選択",
-  "en": "",
-  "status": "todo",
+  "en": "Edit/Choose Deck",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1529,8 +1529,8 @@
   "box": "pre_duel",
   "speaker": "",
   "jp": "デュエル開始",
-  "en": "",
-  "status": "todo",
+  "en": "Start Duel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1540,8 +1540,8 @@
   "box": "pre_duel",
   "speaker": "",
   "jp": "ファイト中止",
-  "en": "",
-  "status": "todo",
+  "en": "Cancel Duel",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1551,8 +1551,8 @@
   "box": "tutorial",
   "speaker": "",
   "jp": "　基本ルール",
-  "en": "",
-  "status": "todo",
+  "en": "Basic Rules",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1562,8 +1562,8 @@
   "box": "tutorial",
   "speaker": "",
   "jp": "テストファイト",
-  "en": "",
-  "status": "todo",
+  "en": "Test Fight",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1573,8 +1573,8 @@
   "box": "tutorial",
   "speaker": "",
   "jp": "　　終了",
-  "en": "",
-  "status": "todo",
+  "en": "Exit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1584,8 +1584,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "Ｍ５",
-  "en": "",
-  "status": "todo",
+  "en": "M5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1595,8 +1595,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "初心者向けにチョイスされた{br}セットです。",
-  "en": "",
-  "status": "todo",
+  "en": "A set chosen for beginners.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1606,8 +1606,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ＧＭＤ－１ＳＴ",
-  "en": "",
-  "status": "todo",
+  "en": "GMD-1ST",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1617,8 +1617,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "公式な第１版のＧＭパック{br}です。",
-  "en": "",
-  "status": "todo",
+  "en": "The official first-edition GM pack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1628,8 +1628,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "Ｍ５",
-  "en": "",
-  "status": "todo",
+  "en": "M5",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1639,8 +1639,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "初心者向けにチョイスされた{br}セットです。",
-  "en": "",
-  "status": "todo",
+  "en": "A set chosen for beginners.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1650,8 +1650,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ＧＭＤ－１ＳＴ",
-  "en": "",
-  "status": "todo",
+  "en": "GMD-1ST",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1661,8 +1661,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "公式な第１版のＧＭパック{br}です。",
-  "en": "",
-  "status": "todo",
+  "en": "The official first-edition GM pack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1672,8 +1672,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ＧＭＤ－２ＮＤ",
-  "en": "",
-  "status": "todo",
+  "en": "GMD-2ND",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1683,8 +1683,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "公式な第２版のＧＭパック{br}です。",
-  "en": "",
-  "status": "todo",
+  "en": "The official second-edition GM pack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1694,8 +1694,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "Ｍ５（セール品）",
-  "en": "",
-  "status": "todo",
+  "en": "M5 (On Sale)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1705,8 +1705,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "初心者用だよ。{br}特価品だけどこんなので{br}いいのか？",
-  "en": "",
-  "status": "todo",
+  "en": "It's for beginners. Sure, it's on sale, but you really want this one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1716,8 +1716,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ダイノバイズ９",
-  "en": "",
-  "status": "todo",
+  "en": "Dinovise 9",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1727,8 +1727,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "レアもんの品揃えは初心者用{br}と変えてある。{br}まあまあかな。",
-  "en": "",
-  "status": "todo",
+  "en": "Different rares from the beginner set. Not bad, I'd say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1738,8 +1738,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ミクロマニア",
-  "en": "",
-  "status": "todo",
+  "en": "Micromania",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1749,8 +1749,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "ここにしか入ってないＧＭも{br}ある、限定版パックさ。{br}買うなら今のうちってこと。",
-  "en": "",
-  "status": "todo",
+  "en": "A limited pack. Got GMs you won't find anywhere else. Buy it while you can.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1760,8 +1760,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "デッキ容量拡張",
-  "en": "",
-  "status": "todo",
+  "en": "Deck Capacity Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1771,8 +1771,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "１単位につきデッキ容量が　　　　　　　　　一つ増えるぜ　　　　　　　　　　　　　　　最大は９９だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Adds 1 to your deck capacity per unit.{br}Maximum is 99.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1782,8 +1782,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ライフ増設",
-  "en": "",
-  "status": "todo",
+  "en": "Life Upgrade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1793,8 +1793,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "デュエルん時のＨＰが１０増　　　　　　　　える。コイツはキクぜぇ…　　　　　　　　　最大は２００までだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Gives you 10 more HP in duels. This stuff really kicks... Maximum is 200.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1804,8 +1804,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ファンタズムＡ",
-  "en": "",
-  "status": "todo",
+  "en": "Fantasm A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1815,8 +1815,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "こいつが噂の新製品だ。{br}もっとも、全部が新しいＧＭ{br}って訳じゃないけどな。",
-  "en": "",
-  "status": "todo",
+  "en": "Here's that new release everybody's on about. Not that every GM in it is new.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1826,8 +1826,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ファンタズムＢ",
-  "en": "",
-  "status": "todo",
+  "en": "Fantasm B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1837,8 +1837,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "新製品は、なんかＡとＢに別{br}れてるんだと。{br}ようやく後半の登場だ。",
-  "en": "",
-  "status": "todo",
+  "en": "The new release comes in two halves, A and B. The second half's finally here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1848,8 +1848,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ガオガマイトＪ",
-  "en": "",
-  "status": "todo",
+  "en": "Gaogamite J",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1859,8 +1859,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "新しい奴だけを抜き出して{br}集めたパックだ。{br}出所は秘密にしろよ。",
-  "en": "",
-  "status": "todo",
+  "en": "A pack of nothing but the new ones. Keep quiet about where you got it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1870,8 +1870,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "イリュージョン",
-  "en": "",
-  "status": "todo",
+  "en": "Illusion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1881,8 +1881,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "３版となる新ＧＭセットだ。{br}限定版の強力なＧＭが{br}復活してるってよ。マジかよ。",
-  "en": "",
-  "status": "todo",
+  "en": "The third-edition GM set. They say the strong limited GMs are back. For real?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1892,8 +1892,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "イーフリート",
-  "en": "",
-  "status": "todo",
+  "en": "Ifrit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1903,8 +1903,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "このセットには『細胞分解砲』が{br}入ってるよ。{br}運がよければ引けるかもな",
-  "en": "",
-  "status": "todo",
+  "en": "There's a 'Cell Disruptor' in this set. Get lucky and you might draw it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1914,8 +1914,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "Ｍ５（セール品）",
-  "en": "",
-  "status": "todo",
+  "en": "M5 (On Sale)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1925,8 +1925,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "初心者用だよ。{br}特価品だけどこんなので{br}いいのか？",
-  "en": "",
-  "status": "todo",
+  "en": "It's for beginners. Sure, it's on sale, but you really want this one?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1936,8 +1936,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ダイノバイズ９",
-  "en": "",
-  "status": "todo",
+  "en": "Dinovise 9",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1947,8 +1947,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "レアもんの品揃えは初心者用{br}と変えてある。{br}まあまあかな。",
-  "en": "",
-  "status": "todo",
+  "en": "Different rares from the beginner set. Not bad, I'd say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1958,8 +1958,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ミクロマニア",
-  "en": "",
-  "status": "todo",
+  "en": "Micromania",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1969,8 +1969,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "ここにしか入ってないＧＭも{br}ある、限定版パックさ。{br}買うなら今のうちってこと。",
-  "en": "",
-  "status": "todo",
+  "en": "A limited pack. Got GMs you won't find anywhere else. Buy it while you can.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1980,8 +1980,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "デッキ容量拡張",
-  "en": "",
-  "status": "todo",
+  "en": "Deck Capacity Up",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1991,8 +1991,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "１単位につきデッキ容量が　　　　　　　　　一つ増えるぜ　　　　　　　　　　　　　　　最大は９９だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Adds 1 to your deck capacity per unit.{br}Maximum is 99.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2002,8 +2002,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ライフ増設",
-  "en": "",
-  "status": "todo",
+  "en": "Life Upgrade",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2013,8 +2013,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "デュエルん時のＨＰが１０増　　　　　　　　える。コイツはキクぜぇ…　　　　　　　　　最大は２００までだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Gives you 10 more HP in duels. This stuff really kicks... Maximum is 200.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2024,8 +2024,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ファンタズムＡ",
-  "en": "",
-  "status": "todo",
+  "en": "Fantasm A",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2035,8 +2035,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "こいつが噂の新製品だ。{br}もっとも、全部が新しいＧＭ{br}って訳じゃないけどな。",
-  "en": "",
-  "status": "todo",
+  "en": "Here's that new release everybody's on about. Not that every GM in it is new.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2046,8 +2046,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ファンタズムＢ",
-  "en": "",
-  "status": "todo",
+  "en": "Fantasm B",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2057,8 +2057,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "新製品は、なんかＡとＢに別{br}れてるんだと。{br}ようやく後半の登場だ。",
-  "en": "",
-  "status": "todo",
+  "en": "The new release comes in two halves, A and B. The second half's finally here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2068,8 +2068,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "ガオガマイトＪ",
-  "en": "",
-  "status": "todo",
+  "en": "Gaogamite J",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2079,8 +2079,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "新しい奴だけを抜き出して{br}集めたパックだ。{br}出所は秘密にしろよ。",
-  "en": "",
-  "status": "todo",
+  "en": "A pack of nothing but the new ones. Keep quiet about where you got it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2090,8 +2090,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "イリュージョン",
-  "en": "",
-  "status": "todo",
+  "en": "Illusion",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2101,8 +2101,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "３版となる新ＧＭセットだ。{br}限定版の強力なＧＭが{br}復活してるってよ。マジかよ。",
-  "en": "",
-  "status": "todo",
+  "en": "The third-edition GM set. They say the strong limited GMs are back. For real?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2112,8 +2112,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "イーフリート",
-  "en": "",
-  "status": "todo",
+  "en": "Ifrit",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2123,8 +2123,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "このセットには『細胞分解砲』が{br}入ってるよ。{br}運がよければ引けるかもな",
-  "en": "",
-  "status": "todo",
+  "en": "There's a 'Cell Disruptor' in this set. Get lucky and you might draw it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2134,8 +2134,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "アイナム００２",
-  "en": "",
-  "status": "todo",
+  "en": "Einam 002",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2145,8 +2145,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "ん？これか。コイツは{br}コレクターさん向けの特製さ。{br}あんたもどうだい？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? This? A special made for collectors. How about it, pal?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2156,8 +2156,8 @@
   "box": "pack_name",
   "speaker": "",
   "jp": "マキシマム",
-  "en": "",
-  "status": "todo",
+  "en": "Maximum",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2167,8 +2167,8 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "損はさせないよ。{br}あんたなら買ってくれると{br}シンジテルぜ",
-  "en": "",
-  "status": "todo",
+  "en": "You won't regret it. I just KNOW you're gonna buy it.",
+  "status": "done",
   "notes": ""
  }
 ]

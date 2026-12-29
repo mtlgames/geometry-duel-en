@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ヤッターッ！！{br}無敵、最強、カッコイイ、ステキッ！{br}あたし、マスターに一生ついていくわ。{br}ラブラブ☆",
-  "en": "",
-  "status": "todo",
+  "en": "Yaaay!! Invincible! Unbeatable! So cool! So dreamy! I'm gonna follow you for the rest of my life, Master!{br}Lovey-dovey~",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "やるねえ、アンタ。",
-  "en": "",
-  "status": "todo",
+  "en": "Not bad, man. Not bad at all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "ところで、可愛いコ連れてるねえ。{br}カノジョかい？",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, that's a cute girl you've got there. She your girlfriend?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "い、いや、そんなんじゃねえけど。",
-  "en": "",
-  "status": "todo",
+  "en": "N-no, it's not like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "そうかい。またそのうちＧＭＤやろうぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "That so? Well, let's play some GMD again sometime.",
+  "status": "done",
   "notes": ""
  }
 ]

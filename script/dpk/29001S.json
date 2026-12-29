@@ -6,8 +6,8 @@
   "box": "event_title",
   "speaker": "",
   "jp": "チャンピオンシップ中止",
-  "en": "",
-  "status": "todo",
+  "en": "Championship Suspended",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "ティンティンコーポレーションからの{br}お知らせ",
-  "en": "",
-  "status": "todo",
+  "en": "A notice from Ting Ting Corporation",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "ＧＭＤの王者を決定するチャンピオンシップ{br}において、回線のトラブルが発生いたしまし{br}た。",
-  "en": "",
-  "status": "todo",
+  "en": "A line failure has occurred during the Championship to determine the GMD champion.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "現在、回線復旧中につき、開催を見合わせて{br}おります。{br}再開の日程が決まり次第、改めてご案内差し{br}上げます。",
-  "en": "",
-  "status": "todo",
+  "en": "Our lines are being restored, and the event is on hold. A new schedule will be announced as soon as it is set.",
+  "status": "done",
   "notes": ""
  }
 ]

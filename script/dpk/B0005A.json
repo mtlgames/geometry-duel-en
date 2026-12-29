@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "セクシーなミカ",
   "jp": "お手並み拝見ときましょうか。",
-  "en": "",
-  "status": "todo",
+  "en": "Let's see what you can do, shall we?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ご無沙汰。元気してた？{br}油断しちゃダメよ。あなた、すぐ調子に乗っ{br}ちゃうんだから。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a while. Have you been well? You mustn't get careless. You always get carried away so easily. Well then, good luck.",
+  "status": "done",
   "notes": ""
  }
 ]

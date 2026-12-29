@@ -17,3 +17,8 @@ D1-D8 are the owner's standing answers, given with the one-shot run's prompt on 
 | D7 | 2026-12-29 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py`. |
 | D8 | 2026-12-29 | Existing saves or savestates | provide, none | None: build the debug tool as usual. |
 | D9 | 2026-12-29 | Publishing | release, stop at the zip | The run ends at a built and verified release zip. Never `gh release create`, never change the repo's visibility. |
+| D10 | 2026-12-29 | The 190 card commentaries (`card_flavor`, 0x8001034C..0x800178C0) | translate, leave | Agent ruling: left untranslated. No code or data refers to their table 0x8006C004 or its renderer 0x8002585C, and they describe an older card list. Players never see them. Their ~29 KB is free space for longer English strings. |
+| D11 | 2026-12-29 | Handwritten margin notes on the 204 concept-art sheets (`GALLERY/GENGA.VDF`) | redraw, keep | Agent default: kept Japanese, as archive artwork. A redraw would put 125 MB of original art in the patch. Listed for the owner in `docs/status.md`. |
+| D12 | 2026-12-29 | GEOMETRY FIGHTER in the tutorial text | keep, Geometry Duel | Agent ruling: Geometry Duel. The tutorial kept an early working title, and two names for one game only confuse. A reviewer preferred the old title. |
+| D13 | 2026-12-29 | Letters for the ability icons 攻防機機回運 | words, letters | Agent ruling: A D S S R F (Attack, Defense, Special, Repair, Fate). The battle screen of the original already uses A D S R. |
+| D14 | 2026-12-29 | Staff names without a published English spelling | leave Japanese, most common reading | Agent ruling: most common reading, Western order (`script/fmv/credits.tsv`). Wrong readings are possible for a few names. |

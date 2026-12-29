@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ウソだろ……。",
-  "en": "",
-  "status": "todo",
+  "en": "You've gotta be kidding...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだよ、こりゃあ……！{br}なんで何もないンだよ！{br}ふざけるなよ、マリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell is this...!?{br}Why is everything gone!?{br}This isn't funny, Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "『{hero}へ』",
-  "en": "",
-  "status": "todo",
+  "en": "'Dear {hero},'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "手紙……？",
-  "en": "",
-  "status": "todo",
+  "en": "A letter...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "『黙って立ち去ることを許してください。{br}これ以上、あなたの側に居られません。{br}迷惑ばかりかけてごめんなさい』",
-  "en": "",
-  "status": "todo",
+  "en": "'Please forgive me for leaving without a word. I can't stay by your side any longer. I'm sorry for all the trouble I've caused you.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "『ＧＭのカートリッジからは『精霊王』の{br}データだけ抜いておきました。これで、警{br}察の人にも追われずに済むようになると思{br}います』",
-  "en": "",
-  "status": "todo",
+  "en": "'I took only the \"Spirit King\" data out of your GM cartridge. Now I think the police will stop chasing you.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "『残りのデータは全部無事です。{br}これまで通り使えると思います……』",
-  "en": "",
-  "status": "todo",
+  "en": "'All the rest of your data is safe.{br}I think you can go on using it just as you always have...'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "『今まで、どうもありがとう。{br}本当にごめんなさい。{br}　　　　　　　　　　　　　　　マリエ』",
-  "en": "",
-  "status": "todo",
+  "en": "'Thank you for everything you've done for me. I am so very sorry.{br}-- Marie'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なにがありがとうだよ！{br}何処に行っちまったンだ、マリエのヤツ！",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you, my ass!{br}Where the hell did you go, Marie!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……よっ！",
-  "en": "",
-  "status": "todo",
+  "en": "...Yo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "何しょぼくれてるのよ。元気出せよ！{br}あれ、マリエは？",
-  "en": "",
-  "status": "todo",
+  "en": "What are you moping around for?{br}Come on, cheer up!{br}Hey, where's Marie?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ、てめえ！",
-  "en": "",
-  "status": "todo",
+  "en": "Sara, you...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "な、なによ？",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何で、警察にチクッたりしたんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "Why'd you go and rat to the cops!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "えっ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前のせいで、マリエはいなくなっちまっ{br}たンだぞ！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie's gone, and it's all because of you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "やだな、冗談はやめてよ。{br}あの警部、『精霊王』さえ渡したら、今まで{br}のこと全部見逃してくれるって……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, come on, don't joke like that. That inspector said as long as he got the 'Spirit King,' he'd let everything we did slide...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……ウソでしょ？",
-  "en": "",
-  "status": "todo",
+  "en": "...You're kidding, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "出て行け！{br}仲間を売るようなヤツの顔は見たくねえ！",
-  "en": "",
-  "status": "todo",
+  "en": "Get out! I don't wanna look at someone who sells out her friends!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "そうよね……はい、解りました。{br}出て行けばいいンでしょう？{br}ま、これで奇麗な体になったわけだし、{br}共犯生活も終わりってわけよね！",
-  "en": "",
-  "status": "todo",
+  "en": "Right... Okay, got it. You want me out, so I'm out! Well, our records are clean now, so I guess that's it for partners in crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "バイバイ。もう二度と逢わない。",
-  "en": "",
-  "status": "todo",
+  "en": "Bye-bye.{br}You won't see me again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  }
 ]

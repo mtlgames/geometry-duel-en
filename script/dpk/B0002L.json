@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "気にしない、気にしない。{br}運が悪かっただけだってば。自信なくした{br}りしちゃダメよ。{br}次は頑張ってね。",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind, never mind. You only had bad luck, that's all. You mustn't go losing your confidence. Do your best next time, all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "なんだ、このザマは？{br}俺がヘマしろと言ったか？",
-  "en": "",
-  "status": "todo",
+  "en": "What kind of a showing was that?{br}Did I tell you to screw up?",
+  "status": "done",
   "notes": ""
  }
 ]

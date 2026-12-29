@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、口ほどにもないな。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh. All talk, aren't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……クソッ！",
-  "en": "",
-  "status": "todo",
+  "en": "...Damn it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "ンー、何か負けたのが信じらンねえってツラ{br}だなあ。{br}何ならもう一回、試してみるかい？",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh. You look like you can't believe you lost. Wanna give it another try, pal?",
+  "status": "done",
   "notes": ""
  }
 ]

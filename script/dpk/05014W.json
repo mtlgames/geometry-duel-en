@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "さっすが、マスター！{br}このタコッ、おととい来やがれっ！{br}て感じよねえー。{br}やる！　やるー！",
-  "en": "",
-  "status": "todo",
+  "en": "That's my Master!{br}It's like, 'Get lost, blockhead, and don't come back!' Right? You're good! Sooo good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "初心者のジョウ",
   "jp": "初心者相手に本気出すなんてナシだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, no fair going all out on a rookie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ところで『精霊王』って知らないか？",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, you know anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "初心者のジョウ",
   "jp": "『精霊王』？なにそれ？",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King'? What's that?",
+  "status": "done",
   "notes": ""
  }
 ]

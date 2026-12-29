@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "一生懸命やってるのは解るけど……。{br}後ちょっと足りない感じ。{br}まだまだ、修業不足って感じね。",
-  "en": "",
-  "status": "todo",
+  "en": "I can see you're trying your hardest... You're almost there. I'd say you still need a little more practice.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クソッ、こんなはずでは……。",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, it wasn't supposed to go like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "高飛車なメイ",
   "jp": "やる気がないんだったら、さっさと帰りな{br}さいよ。{br}場違いなのよ。",
-  "en": "",
-  "status": "todo",
+  "en": "If you're not even going to try,{br}just go home. You don't belong here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "あまり負けすぎますと、予選失格になります{br}から気をつけてくださいね。{br}では、次の予選までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Please note that too many losses will see you disqualified from the preliminaries. Kindly wait for your next preliminary match.",
+  "status": "done",
   "notes": ""
  }
 ]

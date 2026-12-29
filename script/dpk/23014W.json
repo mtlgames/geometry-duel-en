@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, you're so strong! You know, it's only when you're playing GMD that you seem dependable. You looked cool out there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ま、ざっとこんなもんさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's how it's done.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "君の瞳に乾杯！",
-  "en": "",
-  "status": "todo",
+  "en": "Here's looking at you, kid!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "予選勝利、おめでとうございます。{br}これで予選は終了です。{br}決勝大会開始までしばらくお待ちください。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on winning your preliminary match. This concludes the preliminaries. Kindly wait for the final league to begin.",
+  "status": "done",
   "notes": ""
  }
 ]

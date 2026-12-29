@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "もう終わり？もう少し楽しませてくれると{br}思ったのにな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Is it over already? And I thought you'd be fun for a little longer...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "そうか……この圧倒的な強さは……やはり、{br}お前は！",
-  "en": "",
-  "status": "todo",
+  "en": "I see... This overwhelming strength... So you are...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "さあ、『精霊王』は僕が貰うよ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, I'll be taking the 'Spirit Kings'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "そうはさせるか！{br}『精霊王』は、貴様達だけにはわたせん！",
-  "en": "",
-  "status": "todo",
+  "en": "I will not allow it! You people are the last ones I'd ever give the 'Spirit Kings' to!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "ぐおおおおッ！",
-  "en": "",
-  "status": "todo",
+  "en": "GRAAAAAAH!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "やめて！",
-  "en": "",
-  "status": "todo",
+  "en": "Stop it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "どうしたの……何が起きたの？",
-  "en": "",
-  "status": "todo",
+  "en": "What's going on...? What just happened?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解らない……イズルのヤツ、自分で回線を{br}無理やり遮断しちまったみたいだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I don't know... Looks like Izuru cut the connection himself. By force.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ここじゃマズい……外に運び出そう。",
-  "en": "",
-  "status": "todo",
+  "en": "We can't stay here... Let's get him outside.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "ここは……！",
-  "en": "",
-  "status": "todo",
+  "en": "Where am I...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺の部屋だ。",
-  "en": "",
-  "status": "todo",
+  "en": "My place.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様の情けなど、俺は受けん！",
-  "en": "",
-  "status": "todo",
+  "en": "I have no need of your pity!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "カタイね、お前も。誰かそっくり……。",
-  "en": "",
-  "status": "todo",
+  "en": "Man, you're pretty uptight yourself. Just like someone else I know...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そのプラグ、ドラッグ用とは違うな。",
-  "en": "",
-  "status": "todo",
+  "en": "Those plugs of yours. They're not the kind for drugs, are they?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "黙れ。",
-  "en": "",
-  "status": "todo",
+  "en": "Silence.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "バカ、意地張るな。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't be so stubborn, stupid.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ん？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハーッ！ＹＯ、元気かい！",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! YO, how ya doing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＹＯＹＯ！何か解ったのか？",
-  "en": "",
-  "status": "todo",
+  "en": "YOYO! Did you find something out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ああ！レア中のレア情報！{br}ドクター・ミサキの居所が解った！",
-  "en": "",
-  "status": "todo",
+  "en": "You bet! The rarest of the rare, baby! I know where Dr. Misaki is!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "見つけたのか！",
-  "en": "",
-  "status": "todo",
+  "en": "You found him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "残念ながらハズレだ。向こうから名乗り出て{br}来た。ついさっきだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Bzzt! Sorry, wrong answer. He came forward on his own. Just a minute ago.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マジかよ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ドクター・ミサキから伝言だ。{br}『イズルと一緒に来てくれ』だとさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Got a message from Dr. Misaki. 'Come see me, and bring Izuru,' he says.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イズル？",
-  "en": "",
-  "status": "todo",
+  "en": "Izuru?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ドクターは案の定スラム街にいる……{br}住所はＪの４１１。{br}料金は後で請求するからな。",
-  "en": "",
-  "status": "todo",
+  "en": "The Doc's in the slums, just like I figured... Address: J-411. I'll send you the bill later!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……ミサキ教授と言ったな。",
-  "en": "",
-  "status": "todo",
+  "en": "...Professor Misaki, you said.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "行こう……向こうが望むなら、俺は会う{br}だけだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Let us go... If he wishes to see me, then I will see him. That is all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解った……。",
-  "en": "",
-  "status": "todo",
+  "en": "Got it...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエス！撃破！",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! Busted it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "セキュリティープログラムの消滅確認。{br}今なら、データを読み取れる。",
-  "en": "",
-  "status": "todo",
+  "en": "Security program confirmed deleted. We can read the data now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あっ！",
-  "en": "",
-  "status": "todo",
+  "en": "Oh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうした！",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "違うプログラムがアクセスしてきたわ。{br}ううん、これはプログラムじゃない。{br}もっと別の……！",
-  "en": "",
-  "status": "todo",
+  "en": "A different program is accessing us. No, this isn't a program. It's something else...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "君は誰？イズルじゃないの？",
-  "en": "",
-  "status": "todo",
+  "en": "Who are you? You're not Izuru?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前、『神』！",
-  "en": "",
-  "status": "todo",
+  "en": "You're... 'God'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "知ってるんだ、僕の名前……どうして？",
-  "en": "",
-  "status": "todo",
+  "en": "So you know my name... How come?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あなたはティンティン社に利用されているの{br}よ。{br}お願い、目を覚まして！",
-  "en": "",
-  "status": "todo",
+  "en": "Ting Ting is using you. Please, open your eyes!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "誰？",
-  "en": "",
-  "status": "todo",
+  "en": "Who's that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あなたの仲間よ。{br}あなたと同じ場所で生まれた姉弟よ！{br}私は、あなたを助けに……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm just like you. We were born in the same place. I'm your sister!{br}I came here to help you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ああッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Aaah!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕の仕事は『精霊王』を回収すること。{br}この間は失敗しちゃったから、ここで待って{br}たンだ、ずっと……。",
-  "en": "",
-  "status": "todo",
+  "en": "My job is to collect the 'Spirit Kings.' I messed up last time, so I've been waiting here, all this time...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "テメエ、助けに来てやったのに、これか！",
-  "en": "",
-  "status": "todo",
+  "en": "You jerk! We came here to help you, and this is how you pay us back!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "助けなんかいらない。僕はとっても楽しい{br}よ。{br}僕の意識はネットワークを伝わって、世界中{br}に行くことが出来るんだもの。",
-  "en": "",
-  "status": "todo",
+  "en": "I don't need any help. I'm having lots of fun. My mind can travel through the network and go anywhere in the world, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前はティンティン社が『精霊王』を使って{br}何をしようとしているのか解ってンのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Do you even get what Ting Ting's trying to do with the 'Spirit Kings'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "知っているよ。彼らは富と権力を手に入れ{br}ようとしている。『精霊王』の力でね。{br}でも、そんなことはどうだっていいよ。{br}僕には興味ないからね。",
-  "en": "",
-  "status": "todo",
+  "en": "I know. They want to get rich and powerful, using the 'Spirit Kings.' But I don't care about any of that. It's not interesting to me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "それより、僕とゲームしようよ。{br}ＧＭＤ……出来るんでしょう？",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind that, let's play a game. GMD... You can play it, can't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前、ホントにガキだな。{br}遊んでる場合じゃねえって解らないのか！",
-  "en": "",
-  "status": "todo",
+  "en": "You really are just a kid. Don't you get that this is no time for games!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "な、何をした！",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What did you do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "回線を閉じたんだ。もう出られないよ……。{br}僕に勝ったら出してあげるけどね。",
-  "en": "",
-  "status": "todo",
+  "en": "I locked the way out. You can't leave now... I'll let you out if you beat me, though.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺が勝ったら、言うこと聞くか？",
-  "en": "",
-  "status": "todo",
+  "en": "If I win, will you do what I say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "いいよ。万にひとつもないと思うけど。",
-  "en": "",
-  "status": "todo",
+  "en": "Okay. Not that there's one chance in a million.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "上等だ！",
-  "en": "",
-  "status": "todo",
+  "en": "Bring it on!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "まさか、このままやられっぱなしって{br}わけじゃないでしょうね。{br}やられたら、やり返しなさいよ。男でしょ！",
-  "en": "",
-  "status": "todo",
+  "en": "You aren't just going to take that lying down, are you? If someone beats you, you beat them right back. You're a man, aren't you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "手堅いザック",
   "jp": "この程度の実力で大会出場とは、無謀なん{br}じゃないか？",
-  "en": "",
-  "status": "todo",
+  "en": "With the way you play, don't you think entering this tournament was a little reckless?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うるさいな。余計なお世話だ。{br}ところで、『精霊王』って知らないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Shut up. Mind your own business.{br}By the way, you know anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "手堅いザック",
   "jp": "残念だけど、僕はよく知らない。{br}君、情報屋のＹＯＹＯは知ってる？{br}彼なら、何か教えてくれるかも知れない。",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, I don't really know much about it. Do you know YOYO, the info broker? He might be able to tell you something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＹＯＹＯか……サンキュー。",
-  "en": "",
-  "status": "todo",
+  "en": "YOYO, huh... Thanks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "あまり負けすぎますと、予選失格になります{br}から気をつけてくださいね。{br}では、次の予選までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Please note that too many losses will see you disqualified from the preliminaries. Kindly wait for your next preliminary match.",
+  "status": "done",
   "notes": ""
  }
 ]

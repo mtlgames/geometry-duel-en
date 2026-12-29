@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ぐやじぃー！　ねえ、マスターあんなヤツに{br}のさばらせておいていいの？{br}もう一回やってボッコボコにしちゃおうよ。{br}ねっ、ねっ、ねーッ！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so maaad! Master, are you gonna let a creep like that strut around? Let's go again and beat 'em to a pulp! C'mon, c'mon, c'mooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "高慢なシリル",
   "jp": "ま、これが実力の差ってやつだな。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's what they call a difference in skill.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ひとつ聞きたいんだが、{br}『精霊王』って知ってるか？",
-  "en": "",
-  "status": "todo",
+  "en": "Let me ask you something.{br}You know about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "高慢なシリル",
   "jp": "『精霊王』か……もしかしたら、それ、{br}『神』ってデュエリストかも知れないな。",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King,' huh... Maybe that's actually the duelist they call 'God.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『神』？",
-  "en": "",
-  "status": "todo",
+  "en": "'God'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "高慢なシリル",
   "jp": "ハンドルネームなのか、あだ名なのかは{br}知らないけど。そいつはＧＭを自在に操る、{br}凶悪な強さのデュエリストらしいぜ。{br}どんなヤツか、一度対戦してみたいけどな。",
-  "en": "",
-  "status": "todo",
+  "en": "Handle or nickname, I couldn't say. But I hear he's a brutally strong duelist who controls GMs at will. I'd like to play him once, see what he's like.",
+  "status": "done",
   "notes": ""
  }
 ]

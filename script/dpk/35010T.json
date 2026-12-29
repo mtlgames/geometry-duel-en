@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "今度は少しマシな戦いをしてくれるんだ{br}ろうな。",
-  "en": "",
-  "status": "todo",
+  "en": "I trust you will put up a slightly better fight this time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "挑戦する",
-  "en": "",
-  "status": "todo",
+  "en": "Accept the challenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "今は挑戦しない",
-  "en": "",
-  "status": "todo",
+  "en": "Not right now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "もう俺に勝てると思うなよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Don't think you can beat me again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "フッ、そうでなくてはな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh. That is more like it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "今はまだ早い。準備を整えてからだ……",
-  "en": "",
-  "status": "todo",
+  "en": "It's too soon. Not until I'm ready...",
+  "status": "done",
   "notes": ""
  }
 ]

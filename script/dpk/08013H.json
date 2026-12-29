@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ん？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（なんだあのオヤジ……ゲームもやらない{br}で、ジッとこっち見つめてやがる。警察{br}か？）",
-  "en": "",
-  "status": "todo",
+  "en": "(What's with that old guy...? He's not even playing, just staring right at me. Is he a cop?)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "コートの男",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（まずいな……なんとかすっとぼけるか）",
-  "en": "",
-  "status": "todo",
+  "en": "(Not good... I'd better play dumb somehow.)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "やっぱり、ここに居たのね……。",
-  "en": "",
-  "status": "todo",
+  "en": "I knew I'd find you here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "この間、来たのよ、警察の人……私の所に。",
-  "en": "",
-  "status": "todo",
+  "en": "They came the other day, you know. The police... They came to see me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "あなたのこと、いろいろ聞くの。{br}気になって電話したのに全然出ないし…。{br}家にも帰ってないみたいだし……。{br}一体、今まで何やってたのよ。",
-  "en": "",
-  "status": "todo",
+  "en": "They asked all sorts of things about you. I was worried, so I called, but you never answered... You haven't been home, either, have you...? What have you been up to?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いろいろだよ。言ったって解んねえよ……。",
-  "en": "",
-  "status": "todo",
+  "en": "All sorts of things. You wouldn't get it if I told you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "いつもそうじゃない、何も説明しないで。{br}危ないことばかりして……！{br}心配だったんだから、私……！",
-  "en": "",
-  "status": "todo",
+  "en": "You're always like that. You never explain anything. You just keep doing dangerous things...! I was worried about you...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お、おい……！",
-  "en": "",
-  "status": "todo",
+  "en": "H-Hey...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ううっ……ううう……！",
-  "en": "",
-  "status": "todo",
+  "en": "*Sniff*... *sob*...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "泣くなって……。{br}今はマズいんだ。尾行されてる……。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't cry...{br}Now's a bad time. I'm being followed...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "……え？",
-  "en": "",
-  "status": "todo",
+  "en": "...What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "詳しい説明は後でする。{br}お前は先に家に戻れ。俺も後から必ず行く。",
-  "en": "",
-  "status": "todo",
+  "en": "I'll explain everything later. You go on home first. I'll come by after, I promise.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "解った……気をつけてね。",
-  "en": "",
-  "status": "todo",
+  "en": "All right... Be careful, okay?",
+  "status": "done",
   "notes": ""
  }
 ]

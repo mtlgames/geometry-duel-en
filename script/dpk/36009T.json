@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "もう後戻りは許されない。準備はいいかね。",
-  "en": "",
-  "status": "todo",
+  "en": "There can be no turning back now. Are you ready?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "まかせとけって",
-  "en": "",
-  "status": "todo",
+  "en": "Leave it to me",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "ちょっとまって",
-  "en": "",
-  "status": "todo",
+  "en": "Wait a second",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ん……？",
-  "en": "",
-  "status": "todo",
+  "en": "Hm...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "今はまだ早い。準備を整えてからだ……",
-  "en": "",
-  "status": "todo",
+  "en": "It's too soon. Not until I'm ready...",
+  "status": "done",
   "notes": ""
  }
 ]

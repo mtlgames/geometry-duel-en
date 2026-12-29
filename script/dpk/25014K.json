@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "チッ……見てたのか。",
-  "en": "",
-  "status": "todo",
+  "en": "Tch... So you were watching.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "話とはなんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "What did you want to talk about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』ってなんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "What is the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……いきなりだな。",
-  "en": "",
-  "status": "todo",
+  "en": "...Straight to the point.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なぜ、お前は『精霊王』を集める？",
-  "en": "",
-  "status": "todo",
+  "en": "Why are you collecting the 'Spirit Kings'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "ちょっと待て……じゃあ、こうしよう。{br}貴様こそ、なぜ『精霊王』にこだわる？{br}ちゃんと答えるのなら教えてやらんでも{br}ない。",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... All right, let us do it this way. Why are you so fixated on the 'Spirit King'? Give me a proper answer, and I might tell you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺は、マリエを取り戻したいだけだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I just want to get Marie back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "マリエ……？",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエは言ってた。『精霊王』は渡しちゃ{br}いけない……悪用させちゃいけないって。{br}俺にはよく解らないけど、アイツは何か{br}『精霊王』のことで悩んでるんだ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie said I can't hand over the 'Spirit King'... can't let it be misused. I don't really get it, but something about it is eating at her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "だったら、俺がそいつをすっきりさせて{br}やる他にないだろ！",
-  "en": "",
-  "status": "todo",
+  "en": "Then I guess it's up to me to take that weight off her shoulders!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……甘いな。",
-  "en": "",
-  "status": "todo",
+  "en": "...You are soft.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに！",
-  "en": "",
-  "status": "todo",
+  "en": "What!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様……ティンティン社は知っているな？",
-  "en": "",
-  "status": "todo",
+  "en": "You... You know of Ting Ting, I take it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＧＭＤを作った会社だろ。",
-  "en": "",
-  "status": "todo",
+  "en": "The company that made GMD, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "それは一部の姿に過ぎない。ティンティン{br}社は世界的規模を持つ総合商社だ。{br}そして『精霊王』とは、ティンティン社が{br}独自に開発した情報兵器なのさ。",
-  "en": "",
-  "status": "todo",
+  "en": "That is only one face of it. Ting Ting is a global trading conglomerate. And the 'Spirit King' is an information weapon of its own making.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "『精霊王』は四つ揃って初めて効果を発揮{br}するハッキングツールだ。",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King' is a hacking tool. It only takes effect once all four are brought together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "『精霊王』は、あらゆるコンピューターワク{br}チンやプロテクトに柔軟に対応、凌駕し、情{br}報を引き出す。",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King' adapts to any antivirus program or security system, overcomes it, and extracts the data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "コンピューターネットワークが万能のこの{br}社会において、『精霊王』は世界を思うが{br}ままに操る無敵のツールなのさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Networks run everything in this society. The 'Spirit King' is an invincible tool for bending the whole world to your will.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……面白すぎるな。",
-  "en": "",
-  "status": "todo",
+  "en": "...That story's a little too good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "信じる信じないは貴様の自由だ。{br}だが、俺の邪魔をするのであれば、{br}容赦なく叩き潰す！",
-  "en": "",
-  "status": "todo",
+  "en": "Believe it or not, as you please. But if you get in my way, I will crush you without mercy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "待てよ！お前は何で『精霊王』を{br}集めてるんだ？{br}やっぱり世界征服とかしてみたいわけ？",
-  "en": "",
-  "status": "todo",
+  "en": "Hold on! So why are you collecting the 'Spirit Kings'? Don't tell me you wanna try taking over the world?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……復讐さ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Revenge.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "復讐？",
-  "en": "",
-  "status": "todo",
+  "en": "Revenge?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "俺はティンティン社を叩き潰す！{br}二度と、俺の邪魔はするな。いいな。",
-  "en": "",
-  "status": "todo",
+  "en": "I will crush Ting Ting! Never get in my way again. Understood?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ＧＭマニアのコーキー",
   "jp": "いいわ。私の最新ＧＭセットで返り討ちよ！{br}私の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "Fine. You'll go down to my state-of-the-art GM set!{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＧＭマニアのコーキー",
   "jp": "フフン。私の最強デッキの試験に、ちょうど{br}いいカモが来たわ。{br}私の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh. Just the sucker I needed to test my ultimate deck on.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ＧＭマニアのコーキー",
   "jp": "いいわ。{br}私がわざわざ相手にするにはチト不満がある{br}けど。{br}私の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "Fine.{br}Though you're not quite worth my trouble.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  }
 ]

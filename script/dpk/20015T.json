@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "育ちの良いマルコ",
   "jp": "おもしろい。{br}受けて立とうじゃありませんか。",
-  "en": "",
-  "status": "todo",
+  "en": "How amusing. I can hardly refuse a challenge, can I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "えっと、こんにちは。元気？",
-  "en": "",
-  "status": "todo",
+  "en": "Um, hello. How are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いつもと調子が違うぞ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Something's off about you today...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そんなこと……ないよ。{br}つまらないこと気にしてるとデュエル負け{br}ちゃうよ。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "That's... not true. If you fret over silly little things, you'll lose your duel, you know.{br}Well then, good luck.",
+  "status": "done",
   "notes": ""
  }
 ]

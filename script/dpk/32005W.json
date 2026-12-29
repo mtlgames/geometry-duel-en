@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエス！{br}約束だからな……『精霊王』いただくぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yes! A deal's a deal... That 'Spirit King' is mine.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "……！",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "これに懲りたら、二度とサラにはちょっかい{br}出すなよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Let that be a lesson to you. Don't you ever mess with Sara again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "アハハハハ、カッコいい！{br}なんつーかこー、ナイスガイって感じ！",
-  "en": "",
-  "status": "todo",
+  "en": "Ahahahaha, so cool! You're like... what's the word? A real stand-up guy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "二度とごめんだぜ。あんな戦い……。",
-  "en": "",
-  "status": "todo",
+  "en": "Never again. Not a match like that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "私は何度でもオッケー！{br}ちょっと惚れなおしちゃったかな……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'd be up for it any time! I might've just fallen for you all over again...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なにいってんだかな。",
-  "en": "",
-  "status": "todo",
+  "en": "What are you even talking about?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "アハハッ。",
-  "en": "",
-  "status": "todo",
+  "en": "Ahaha!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "さて、と。『精霊王』二枚目ゲットしたし。{br}マリエの親父の所でも行ってくるかなー。",
-  "en": "",
-  "status": "todo",
+  "en": "All righty. That's 'Spirit King' number two in the bag. Guess I'll go drop in on Marie's dad...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……マリエ、見つかったんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "...So you did find Marie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ……悪い。言ってなかったっけ！？",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... Sorry. I didn't tell you the whole story, did I?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ううん……良かったじゃない。早く行けば？",
-  "en": "",
-  "status": "todo",
+  "en": "It's okay... That's great, isn't it? Go on, you'd better hurry.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "私、待ってるからさ。",
-  "en": "",
-  "status": "todo",
+  "en": "I'll be waiting, okay?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……じゃあ。",
-  "en": "",
-  "status": "todo",
+  "en": "...See you, then.",
+  "status": "done",
   "notes": ""
  }
 ]

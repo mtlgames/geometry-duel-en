@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ほら、ほら。{br}一回負けたくらいでくよくよしない。{br}次は絶対勝てるわ。元気だしてね。",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now. Don't mope over losing just once. You'll win the next one for certain. Cheer up, all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＧＭマニアのコーキー",
   "jp": "その程度のショボいデッキじゃ、話にならな{br}いわ。",
-  "en": "",
-  "status": "todo",
+  "en": "With a crummy deck like that,{br}you're not even worth my time.",
+  "status": "done",
   "notes": ""
  }
 ]

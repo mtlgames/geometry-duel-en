@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "マスター、ＧＭＤやりすぎなのよ！{br}もー脳ミソ、デロンデロンに溶けてる{br}でしょ？{br}いまに鼻から垂れるわよー。",
-  "en": "",
-  "status": "todo",
+  "en": "Master, you play waaay too much GMD! I bet your brain's all melty and gloopy by now! Any minute it's gonna come dribbling out your nose!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "残念だったな。ギャラリーの目を気にしすぎ{br}てたんじゃないのかい？",
-  "en": "",
-  "status": "todo",
+  "en": "Tough luck, man. Sure you weren't too busy worrying about the crowd?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "ところで、可愛いコ連れてるねえ。{br}カノジョかい？",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, that's a cute girl you've got there. She your girlfriend?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "い、いや、そんなんじゃねえけど。",
-  "en": "",
-  "status": "todo",
+  "en": "N-no, it's not like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "そうかい。またそのうちＧＭＤやろうぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "That so? Well, let's play some GMD again sometime.",
+  "status": "done",
   "notes": ""
  }
 ]

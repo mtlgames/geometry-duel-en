@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "イズルの戦い方見て、傾向と対策を考えとい{br}た方がいいんじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, shouldn't you watch how Izuru fights and work out some kind of strategy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "そうだな……",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, good point...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "今は必要ない",
-  "en": "",
-  "status": "todo",
+  "en": "No need right now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "じゃあ、来て！{br}もう始まってるみたいよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Then come on! Looks like it's already started.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "他の奴らを探ってみるか……",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe I'll go scope out the others...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "event_title",
   "speaker": "",
   "jp": "チャンピオンシップ開催",
-  "en": "",
-  "status": "todo",
+  "en": "The Championship Opens",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "ＧＭＤチャンピオンシップのお知らせ。{br}今年のＧＭＤ王者を決定するＧＭＤチャン{br}ピオンシップ、ついに開催！{br}世界規模の通信対戦！",
-  "en": "",
-  "status": "todo",
+  "en": "Announcing the GMD Championship! The event that decides this year's GMD champion is here at last! Networked duels on a global scale!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "開催期間は一週間を予定。腕に自信の{br}あるデュエリストは奮ってご参加ください。",
-  "en": "",
-  "status": "todo",
+  "en": "The event is scheduled to run for one week. All duelists confident in their skills are cordially invited to enter.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "詳細はティンティンコーポレーション、も{br}しくは公認ＧＭショップ、デュエルフロア{br}まで。",
-  "en": "",
-  "status": "todo",
+  "en": "For details, please contact Ting Ting Corporation, or visit an authorized GM shop or Duel Floor.",
+  "status": "done",
   "notes": ""
  }
 ]

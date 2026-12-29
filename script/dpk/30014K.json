@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "マリエ、見つかったの？",
-  "en": "",
-  "status": "todo",
+  "en": "Did you find Marie?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ……どうして？",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "マリエの家に明かりがついてたから……。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, the lights were on at Marie's place...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "えっ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "でも、何か変だったよ。バッタンバッタン{br}何か引っ繰り返してるみたいな音がして。",
-  "en": "",
-  "status": "todo",
+  "en": "But hey, something was weird. There was all this banging and crashing, like somebody was turning the place upside down.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……！",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ね、ね、聞いた聞いた？{br}ＧＭＤチャンピオンシップの話！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, did you hear, did you hear? About the GMD Championship!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、やってるらしいな。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, sounds like it's on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "だったら、ボーッとしてる場合じゃないで{br}しょー！{br}世界中からデュエリストが集う！{br}強いヤツもいっぱいいる！",
-  "en": "",
-  "status": "todo",
+  "en": "Then what are you spacing out for!? Duelists are coming from all over the world! Tons of strong ones too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "情報がわんさか集まる！",
-  "en": "",
-  "status": "todo",
+  "en": "There'll be info by the truckload!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そう簡単にいかないンじゃないの？",
-  "en": "",
-  "status": "todo",
+  "en": "You sure it's gonna be that easy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あら、自信ないんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh? Not feeling so confident?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうじゃないけどさ。",
-  "en": "",
-  "status": "todo",
+  "en": "It's not that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "『精霊王』持ってるヤツも来るかもよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Somebody with a 'Spirit King' might show up too, you know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……！そうか、イズルも……。",
-  "en": "",
-  "status": "todo",
+  "en": "...! Right, even Izuru...",
+  "status": "done",
   "notes": ""
  }
 ]

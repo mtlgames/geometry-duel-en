@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "さて！{br}行くわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, then.{br}Here goes.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ご無沙汰。元気してた？{br}絶対負けちゃダメよ。やるからには１００回{br}やって、１００回勝たなきゃ。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a while. Have you been well?{br}You absolutely must not lose. If you play 100 times, you have to win 100 times.{br}Well, good luck.",
+  "status": "done",
   "notes": ""
  }
 ]

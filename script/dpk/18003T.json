@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "いらっしゃいませ。{br}ただ今、ＧＭＤチャンピオンシップ予選中で{br}す。",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome! The GMD Championship preliminaries are now in progress.",
+  "status": "done",
   "notes": ""
  }
 ]

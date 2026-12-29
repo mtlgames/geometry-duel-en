@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "クッ、俺の負けだ……。{br}悔しいが勝負は勝負だ。{br}貴様に『精霊王』を託そう。",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... I lose. It galls me, but a deal is a deal. I entrust the 'Spirit Kings' to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "復讐はいいのか？",
-  "en": "",
-  "status": "todo",
+  "en": "What about your revenge?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "ああ。{br}貴様と戦いながら、思い出していたよ。{br}教授を父と慕っていた頃を……{br}あの頃の俺は、心に血の通った人間だった。",
-  "en": "",
-  "status": "todo",
+  "en": "I can let it go. As we fought, I recalled the days when I loved the Professor like a father... I was human then. I still had a heart.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前は人間だ、いまでも……。",
-  "en": "",
-  "status": "todo",
+  "en": "You're human. You still are...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "ティンティン社を脱走するとき、俺はよほど{br}『精霊王』を消去しようと思った。{br}しかしできなかったんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "When I escaped from Ting Ting, I came very close to deleting the 'Spirit Kings.' But I could not do it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "変わり果てた姿になったとはいえ、俺たちは{br}兄弟のようなものだ……震える手で、ネット{br}ワークに放った……。",
-  "en": "",
-  "status": "todo",
+  "en": "However changed they were, they were like my own siblings... With shaking hands, I set them free into the network...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "後は、任せたぜ……。",
-  "en": "",
-  "status": "todo",
+  "en": "I leave the rest to you...",
+  "status": "done",
   "notes": ""
  }
 ]

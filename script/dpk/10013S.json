@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "オーッス！どう、やってる？",
-  "en": "",
-  "status": "todo",
+  "en": "Heyyy! How's it going, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうもこうも……何者だ、お前？",
-  "en": "",
-  "status": "todo",
+  "en": "How's it going...?{br}Who the heck are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "え、なにが？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "元気良すぎって言うか、ほとんど別人……。{br}熱でもあるンじゃないのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You're way too perky. It's like you're a whole different person...{br}Sure you're not running a fever?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ヘヘっ、風邪引いちゃって、もう大変よ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh, yeah, I caught a cold.{br}It's been just awful!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ、この間の事……。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara, about the other day...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ああ、こっちこそごめん……。{br}なんか、嬉しかった。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, hey, I'm the one who's sorry...{br}It kinda made me happy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "気持ちいいっていうの？{br}ああいう事言われるの、初めてだったから。{br}もう、テクノドラッグとか手ェ出さないよ、{br}たぶん……。",
-  "en": "",
-  "status": "todo",
+  "en": "Like, it felt good, you know? Nobody ever said stuff like that to me before. I'm not touching techno-drugs or any of that anymore. Probably...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうか……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah...? Good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ま、こっちはこっちで上手くやるから。{br}そっちもしっかり情報集めてくれたまえ。",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway, I'll be doing just fine on my end! You, sir, shall kindly keep gathering that information.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "信じてるぞ、共犯者！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm counting on you, partner in crime!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お、おう……。",
-  "en": "",
-  "status": "todo",
+  "en": "Uh, right...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "サラ、元気が戻ったみたい……。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara seems to have her spirits back...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "テンション高くて不気味……。",
-  "en": "",
-  "status": "todo",
+  "en": "She's so wound up it's creepy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "誰かが元気くれたからじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "Perhaps somebody cheered her up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そんなことないって。{br}アイツ、一人で勝手に立ち直ってたぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "No way. She got over it all by herself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに？",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "解ってないのね……。",
-  "en": "",
-  "status": "todo",
+  "en": "You really don't understand, do you...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ、マリエのヤツ……。",
-  "en": "",
-  "status": "todo",
+  "en": "What's with Marie...?",
+  "status": "done",
   "notes": ""
  }
 ]

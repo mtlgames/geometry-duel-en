@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "マスター、なんで負けちゃったのよーッ！{br}もー、だからけちけちしないでＧＭ買い足{br}しておけば良かったのにーッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Master, why'd you have to go and looose!? Jeez, you should've quit being so stingy and bought some more GMs!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "なんだ、君、たいしたことないね。{br}この店って、レベル低いんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, well, you're nothing special. I suppose the competition here isn't up to much.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ひとつ聞きたいんだが、『精霊王』って知っ{br}てるか？",
-  "en": "",
-  "status": "todo",
+  "en": "Let me ask you something.{br}You know about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "名前だけは知ってるよ。『精霊王』は、この{br}世でたった四枚しかないって話だから、コレ{br}クターは目の色を変えて探しているよ。{br}見つけたら僕に教えてくれよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Only by name. They say there are just four 'Spirit Kings' in the whole world, so collectors are hunting for them like mad. If you find one, do let me know.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "高く買ってくれるヤツを知ってるんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I know someone who'll pay good money for it.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それじゃあ、予選に参加するわね。",
-  "en": "",
-  "status": "todo",
+  "en": "All right, I'll enter you in the preliminary match now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "……ねえ、緊張してる？",
-  "en": "",
-  "status": "todo",
+  "en": "...Say, are you nervous?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "えっ、なんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "顔がこわばってるよ。{br}ジェットコースター乗るわけじゃないンだ{br}からリラックス、リラックス！",
-  "en": "",
-  "status": "todo",
+  "en": "You look so tense. It isn't as if you're getting on a roller coaster, so relax, relax!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うるさいヤツだな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Man, you're a pain...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます。",
-  "en": "",
-  "status": "todo",
+  "en": "It is now time for a preliminary match of the World GMD Championship.",
+  "status": "done",
   "notes": ""
  }
 ]

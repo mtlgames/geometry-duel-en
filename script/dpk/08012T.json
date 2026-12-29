@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "妙な男が来てたぜ……{br}カンベンしてくれよ。ウチも手入ればっかり{br}受けてられないんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Some strange guy was in here... Give me a break, will you? I can't have this place getting raided all the time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "チョッ……俺のせいなのかよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey... How is that my fault!?",
+  "status": "done",
   "notes": ""
  }
 ]

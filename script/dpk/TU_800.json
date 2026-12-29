@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "{hero}さんこんにちわ。{br}ナビゲーターの{navi}です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Hello, {hero}-san.{br}I'm {navi}, your navigator.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "く……かなわねえ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Ngh... I'm no match for him...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "おまえ、その程度の腕でティンティン社と渡{br}りあおうって言うのか？{br}お前の力はそんなものなのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You intend to take on Ting Ting with skills like that? Is that all the strength you have?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "話にならんな……。{br}だが、貴様が望むなら、もう一度チャンスを{br}やろう。",
-  "en": "",
-  "status": "todo",
+  "en": "Pathetic... But if you wish, I will give you one more chance.",
+  "status": "done",
   "notes": ""
  }
 ]

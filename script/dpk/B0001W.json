@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ごくろうさま！{br}本当に強いのね。負ける気しないもん。{br}なんか、私まで誇らしい気分になるわ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well done! You really are strong. I can't even imagine you losing. Somehow, it makes me feel proud, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "あら、負けちゃった。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. I lost.",
+  "status": "done",
   "notes": ""
  }
 ]

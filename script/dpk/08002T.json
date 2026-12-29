@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おーい、マリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "Heeey, Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……まだ帰ってないのか？しょうがねえな。{br}先に帰ってろって言ったのに。",
-  "en": "",
-  "status": "todo",
+  "en": "...She's not back yet? Jeez.{br}I told her to go home ahead of me.",
+  "status": "done",
   "notes": ""
  }
 ]

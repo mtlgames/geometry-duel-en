@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ぐやじぃー！　ねえ、マスターあんなヤツに{br}のさばらせておいていいの？{br}もう一回やってボッコボコにしちゃおうよ。{br}ねっ、ねっ、ねーッ！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so maaad! Master, are you gonna let a creep like that strut around? Let's go again and beat 'em to a pulp! C'mon, c'mon, c'mooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "高飛車なメイ",
   "jp": "退屈しのぎにもならなかったわねえ。",
-  "en": "",
-  "status": "todo",
+  "en": "How dull. I'm just as bored as I was before.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ところで『精霊王』って知らないか？",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, you know anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "高飛車なメイ",
   "jp": "それなら、聞いたことがあるわ……。{br}何でも、『精霊王』を手に入れたヤツは、{br}片っ端から、事故に遭ったり、行方不明に{br}なったりしてるって話よ。",
-  "en": "",
-  "status": "todo",
+  "en": "Now that, I have heard of... They say people who get hold of the 'Spirit King' have accidents or go missing, one after another.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "高飛車なメイ",
   "jp": "まさか、あなたも『精霊王』持ってるの？",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me you have a 'Spirit King,' too?",
+  "status": "done",
   "notes": ""
  }
 ]

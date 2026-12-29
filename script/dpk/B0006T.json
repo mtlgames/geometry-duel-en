@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "コワれ気味のジオ",
   "jp": "また？勝負？俺と？その顔で？{br}俺の賭けるＧＭはな…",
-  "en": "",
-  "status": "todo",
+  "en": "Again? A duel? With me? With that face?{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "コワれ気味のジオ",
   "jp": "また負けにきたのか？この若僧が。{br}俺の賭けるＧＭはな…",
-  "en": "",
-  "status": "todo",
+  "en": "Back to lose again, sonny boy?{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コワれ気味のジオ",
   "jp": "いいっつーかダメっつーか、まぁいいだろ{br}う。{br}俺の賭けるＧＭはな…",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine, or like, not fine, or, eh, sure, fine.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "終了",
-  "en": "",
-  "status": "todo",
+  "en": "Exit",
+  "status": "done",
   "notes": "",
   "ptr": [
    58064
@@ -20,8 +20,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "タイプ別に並べ替え",
-  "en": "",
-  "status": "todo",
+  "en": "Sort by Type",
+  "status": "done",
   "notes": "",
   "ptr": [
    58044
@@ -34,8 +34,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "属性別に並べ替え",
-  "en": "",
-  "status": "todo",
+  "en": "Sort by Element",
+  "status": "done",
   "notes": "",
   "ptr": [
    58024
@@ -48,8 +48,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "デッキ名登録",
-  "en": "",
-  "status": "todo",
+  "en": "Name Deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    58004
@@ -62,8 +62,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "デッキリセット",
-  "en": "",
-  "status": "todo",
+  "en": "Reset Deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    57984
@@ -76,8 +76,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "デッキ複製",
-  "en": "",
-  "status": "todo",
+  "en": "Copy Deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    57964
@@ -90,8 +90,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "デッキ設定",
-  "en": "",
-  "status": "todo",
+  "en": "Set Deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    57944
@@ -104,8 +104,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "決定",
-  "en": "",
-  "status": "todo",
+  "en": "OK",
+  "status": "done",
   "notes": "",
   "ptr": [
    58184
@@ -188,8 +188,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": "",
   "ptr": [
    58224
@@ -202,8 +202,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": "",
   "ptr": [
    58204
@@ -216,8 +216,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "（うち１枚はプラント）が必要です。",
-  "en": "",
-  "status": "todo",
+  "en": "(at least 1 of them a Plant).",
+  "status": "done",
   "notes": "",
   "ptr": [
    60800
@@ -230,8 +230,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "使用するデッキ内容には最低４枚のＧＭ",
-  "en": "",
-  "status": "todo",
+  "en": "A deck needs at least 4 GMs",
+  "status": "done",
   "notes": "",
   "ptr": [
    60796
@@ -244,8 +244,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "名前を変更するデッキを選択して下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "Please choose the deck to rename.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60788
@@ -258,8 +258,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "組み込み元のＧＭが不足しています。",
-  "en": "",
-  "status": "todo",
+  "en": "You do not have enough of that GM.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60780
@@ -272,8 +272,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "デッキ容量が一杯です。",
-  "en": "",
-  "status": "todo",
+  "en": "The deck is full.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60772
@@ -286,8 +286,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "４個です。",
-  "en": "",
-  "status": "todo",
+  "en": "is 4.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60768
@@ -300,8 +300,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "プラント以外のＧＭの最大組み込み数は",
-  "en": "",
-  "status": "todo",
+  "en": "The most copies of a non-Plant GM",
+  "status": "done",
   "notes": "",
   "ptr": [
    60764
@@ -314,8 +314,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "デッキ名を初期化しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The deck name has been reset.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60760
@@ -328,8 +328,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "リセット完了しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The deck has been reset.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60756
@@ -342,8 +342,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "２　　　　　　　　　をリセットしますか？",
-  "en": "",
-  "status": "todo",
+  "en": " : reset this deck?",
+  "status": "done",
   "notes": "",
   "ptr": [
    60748
@@ -356,8 +356,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "選択してください。",
-  "en": "",
-  "status": "todo",
+  "en": "to reset.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60744
@@ -370,8 +370,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "リセットするデッキを",
-  "en": "",
-  "status": "todo",
+  "en": "Please choose the deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    60740
@@ -384,8 +384,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "複写元と複写先が同じです！",
-  "en": "",
-  "status": "todo",
+  "en": "You cannot copy a deck onto itself!",
+  "status": "done",
   "notes": "",
   "ptr": [
    60736
@@ -398,8 +398,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "複製完了しました。",
-  "en": "",
-  "status": "todo",
+  "en": "The deck has been copied.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60724
@@ -412,8 +412,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "１　　　　　　　　　に複製しますか？",
-  "en": "",
-  "status": "todo",
+  "en": " : OK to copy here?",
+  "status": "done",
   "notes": "",
   "ptr": [
    60720
@@ -426,8 +426,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "０　　　　　　　　　を",
-  "en": "",
-  "status": "todo",
+  "en": " will be copied to",
+  "status": "done",
   "notes": "",
   "ptr": [
    60716
@@ -440,8 +440,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "複写先を選択してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Please choose the deck to copy to.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60708,
@@ -455,8 +455,8 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "複写元を選択してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Please choose the deck to copy from.",
+  "status": "done",
   "notes": "",
   "ptr": [
    60700
@@ -469,8 +469,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ５",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 5",
+  "status": "done",
   "notes": "",
   "ptr": [
    60916
@@ -483,8 +483,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ４",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 4",
+  "status": "done",
   "notes": "",
   "ptr": [
    60912
@@ -497,8 +497,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ３",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 3",
+  "status": "done",
   "notes": "",
   "ptr": [
    60908
@@ -511,8 +511,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ２",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    60904
@@ -525,8 +525,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ１",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    60900
@@ -539,8 +539,8 @@
   "box": "deck_menu",
   "speaker": "",
   "jp": "戻る",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -689,8 +689,8 @@
   "box": "keyboard_tabs",
   "speaker": "",
   "jp": "ひらがな　カタカナ　漢字　英数　記号",
-  "en": "",
-  "status": "todo",
+  "en": "Hiragana{br}Katakana{br}Kanji{br}ABC{br}!?#",
+  "status": "done",
   "notes": ""
  },
  {
@@ -700,8 +700,8 @@
   "box": "rename_prompt",
   "speaker": "",
   "jp": "新しいデッキ名を入力して下さい。：",
-  "en": "",
-  "status": "todo",
+  "en": "Enter the new deck name:",
+  "status": "done",
   "notes": ""
  }
 ]

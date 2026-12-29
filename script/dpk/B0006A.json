@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "コワれ気味のジオ",
   "jp": "そのＧＭ、いっただっきまーす。",
-  "en": "",
-  "status": "todo",
+  "en": "One GM, coming up! Let's diiig in!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ご無沙汰。元気してた？{br}いつも通りやれば絶対勝てるからね。{br}あなた、ＧＭＤの才能だけはあるんだから。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a while. Have you been well? Just play as you always do and you'll win. You do have a talent for GMD, if nothing else. Well then, good luck.",
+  "status": "done",
   "notes": ""
  }
 ]

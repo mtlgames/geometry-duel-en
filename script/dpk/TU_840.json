@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それではテストファイトを開始します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now the test fight will begin.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "あら、また？{br}私の賭けるＧＭは…",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, again?{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "えー、またなの？{br}私の賭けるＧＭは…",
-  "en": "",
-  "status": "todo",
+  "en": "Ugh, again?{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "ええ、良いけど。{br}私の賭けるＧＭは…",
-  "en": "",
-  "status": "todo",
+  "en": "Sure, I guess.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  }
 ]

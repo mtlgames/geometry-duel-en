@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "なんだ、このザマは？{br}俺がヘマしろと言ったか？",
-  "en": "",
-  "status": "todo",
+  "en": "What kind of a showing was that?{br}Did I tell you to screw up?",
+  "status": "done",
   "notes": ""
  }
 ]

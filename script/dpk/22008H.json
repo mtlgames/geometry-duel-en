@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あっちゃー、こんな所でどうやってミサキ教{br}授を捜せばいいんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, man. How am I supposed to find Professor Misaki in a place like this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あれは、マリエ！？",
-  "en": "",
-  "status": "todo",
+  "en": "Is that... Marie!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ、マリエ！{br}チイッ、聞こえないのか！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie! Marie!{br}Damn, can't she hear me!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おまえ！",
-  "en": "",
-  "status": "todo",
+  "en": "You!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "ガキはこんな所うろつかないもんだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "This is no place for a kid to be wandering around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "邪魔だ、どけよ！",
-  "en": "",
-  "status": "todo",
+  "en": "You're in my way! Move!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "急ぐことはないだろ。{br}ちょっと話をしようじゃねぇか。",
-  "en": "",
-  "status": "todo",
+  "en": "What's the rush?{br}Let's you and me have a little chat.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "それともまさか、俺との約束を破って、また{br}危ない道に片足突っ込んでる訳じゃないだろ{br}うな？",
-  "en": "",
-  "status": "todo",
+  "en": "You haven't gone and broken your promise to me, have you, kid? Getting yourself into trouble again?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（待てよ、いま俺が追いかけたら、マリエが{br}捕まっちまう！）",
-  "en": "",
-  "status": "todo",
+  "en": "(Wait. If I go after her now, Marie's gonna get caught!)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解ったよ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Fine, I get it...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "あまり危ないことばっかりやってると、あと{br}で痛い目みるぜ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Keep playing with fire, kid, and sooner or later you're gonna get burned...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（マリエは……！）",
-  "en": "",
-  "status": "todo",
+  "en": "(Where's Marie...!?)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "見失ったか……でも、あれはたぶん、マリエ{br}だった……。",
-  "en": "",
-  "status": "todo",
+  "en": "Lost her... But I'm pretty sure that was Marie...",
+  "status": "done",
   "notes": ""
  }
 ]

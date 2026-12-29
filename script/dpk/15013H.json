@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "よう。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ。俺は気が立ってるンだ。{br}近寄らない方がいいぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "What? I'm in a rotten mood.{br}You'd be smart to keep your distance.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "サラとケンカしたンだってな。",
-  "en": "",
-  "status": "todo",
+  "en": "Heard you had a fight with Sara.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ケンカじゃねえ。アイツとは縁切った。",
-  "en": "",
-  "status": "todo",
+  "en": "It wasn't a fight. We're through, her and me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "縁切っただと？ナニサマのつもりだ？{br}お前にそんなこと言う権利があるのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You're through? Who do you think you are? What gives you the right to say that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "アイツのせいでマリエは消えたんだぞ！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie's gone because of her!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "なるほど、マリエちゃんのほうが大切って{br}わけか……。",
-  "en": "",
-  "status": "todo",
+  "en": "I get it. So Marie-chan's the one who matters more to you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "別に、俺は……",
-  "en": "",
-  "status": "todo",
+  "en": "It's not like I...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "いまさら、言い訳すンじゃねえよ……。{br}言い訳なんかしたら、お前はサラの気持ち{br}まで踏みにじることになるんだぜ！",
-  "en": "",
-  "status": "todo",
+  "en": "Don't start making excuses now...{br}Make excuses, and you're trampling all over Sara's feelings too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに？",
-  "en": "",
-  "status": "todo",
+  "en": "What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "サラはな……お前のためを思って警察と取り{br}引きしたンだ。お前のＩＤを最優先で戻して{br}貰うって条件でな。",
-  "en": "",
-  "status": "todo",
+  "en": "Listen. Sara cut that deal with the cops for your sake. Her condition was that they restore your ID before anything else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺のＩＤ？",
-  "en": "",
-  "status": "todo",
+  "en": "My ID?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "サラ、ずっと気にしてたぜ。{br}お前を事件に巻き込んじまったこと。{br}だから、あちこち走り回って手を尽くして{br}頑張ってた。",
-  "en": "",
-  "status": "todo",
+  "en": "It was eating at Sara the whole time, getting you mixed up in all this. So she ran all over town, trying everything she could think of.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "お前だけは見逃して貰えるようにってな。",
-  "en": "",
-  "status": "todo",
+  "en": "All so they'd let you off the hook, if nobody else.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "アイツ、生きるの不器用だけどさ、{br}誰よりもお前のことだけを思ってたんだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "She doesn't always know how to handle life. But you were all she thought about. Nobody cared about you more.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……サラは？",
-  "en": "",
-  "status": "todo",
+  "en": "...Where's Sara?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "そのぐらい、自分で捜せ。",
-  "en": "",
-  "status": "todo",
+  "en": "That much you can find out yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "行ってくる……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ああ。行かなかったらぶっ飛ばすところだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Good. If you'd said no,{br}I'd have knocked you flat.",
+  "status": "done",
   "notes": ""
  }
 ]

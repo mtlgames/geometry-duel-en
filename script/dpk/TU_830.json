@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それでは戦略・戦術の説明をしますね。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain strategy and tactics.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "{hero}さん、メニューを選んでください。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san, please choose from the menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・初中級",
-  "en": "",
-  "status": "todo",
+  "en": "Basic/Intermediate",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・上級",
-  "en": "",
-  "status": "todo",
+  "en": "Advanced",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・もどる",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それでは、初中級レベルの戦略・戦術につ{br}いて解説します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain basic and intermediate strategy and tactics.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "最初はファイトをうまく進める方法です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "First, how to make a fight go your way.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "バッファにプラントが転送されて来たなら{br}ば、フィールドに転送しましょう。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "When a Plant arrives in your Buffer, transfer it to the Field.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "バッファにあるうちは、エネルギーを放出{br}しません。また、無駄にエネルギーを放出{br}したとしても害はありません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "A Plant generates no energy while it's in your Buffer. There's no harm in generating more energy than you need.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "メインフェイズのみでなく、インターセプ{br}トでバッファにＧＭが転送されてきたとき{br}にも、フィールド転送を行えます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You can transfer to the Field not only in the Main Phase, but also when a GM arrives in your Buffer in the Intercept Phase.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "バッファに４個目のＧＭが転送された時、{br}記憶に戻す事ができますが、戻される{br}位置は何処かわからない場所です。{br}そのため、連続で引く事もありえます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "When a 4th GM arrives in your Buffer, you can return it to the deck, but there is no telling where in the deck it goes. You may even draw it again right away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "もし、このファイトでは必要でないと判断{br}出来るＧＭならば、思い切って捨ててしま{br}った方がよいでしょう。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "If you're sure you won't need a GM in this fight, you're better off removing it from the duel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手のバッファのＧＭは、詳細を見ること{br}は出来ませんが、外観は表示されます。{br}プレイを重ねて覚えれば、何を持っている{br}かわかるようになるでしょう。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You cannot see the details of the GMs in your opponent's Buffer, but you can see what they look like. With practice, you will recognize them by sight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アクティブＧＭで攻撃出来るのは、アクテ{br}ィブＧＭだけです。ファイターはアクティ{br}ブＧＭとしても扱われるので、攻撃の対象{br}に出来ます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Active GMs can attack only Active GMs. The Fighter also counts as an Active GM, so you can attack it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "プラント、ウェポン、エンバイロメントを{br}攻撃することは出来ません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You cannot attack Plants, Weapons, or Environments.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭを攻撃するときは、対象の情報をあら{br}かじめ見ておく事が重要です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Before you attack a GM, it is important to look at its information.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手によっては全くダメージが行かなかっ{br}たり、反撃されて逆に破壊される場合もあ{br}ります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Some targets take no damage at all, and others may counterattack and destroy your GM instead.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "また、対象の自己修復機能の有無もあらか{br}じめ調べておく必要が有るでしょう。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You should also check beforehand whether the target has the Self-Repair ability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "自己修復の出来る相手は、１ターンで倒し{br}きらなければ回復されるため攻撃する意味{br}がありません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "A target with Self-Repair will recover unless you take it down in one turn. If you cannot do that, there is no point in attacking it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手を攻撃する時は、ファイター本体を攻{br}撃するよりも、攻撃機能のあるアクティブ{br}ＧＭを優先して破壊した方が良い場合もあ{br}ります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "When you attack, it is sometimes better to destroy Active GMs that can attack before you go after the Fighter itself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "逆に、ファイターのＨＰが十分あるうちは{br}、味方のアクティブＧＭをファイターで防{br}御することも大切です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "On the other hand, while your Fighter has plenty of HP, it is also important to defend your Active GMs with your Fighter.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "攻撃をする時は敵のＧＭを選択しますが、{br}ウェポンＧＭ等を使う時は、敵味方両方か{br}ら選べます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "When you attack, you choose an enemy GM. When you use a Weapon GM or the like, you can choose from both sides.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そのために、間違って味方にダメージを与{br}えたりしないよう、注意して対象を選ぶ必{br}要があります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "So please choose your target carefully, or you may damage your own side by mistake.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "次に記憶を構築する際のアドバイスです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Next, some advice on building your deck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "まず、プラントは必ず入れる必要が有りま{br}す。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "First of all, you must always include Plants.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "また、使いたいＧＭの属性と合ったプラン{br}トを入れなければ、フィールド転送するた{br}めのエネルギーが得られません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Also, unless you include Plants that match the elements of the GMs you want to use, you will not get the energy to transfer them to the Field.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "エネルギーは蓄積しません。残留エネルギ{br}ーは、自分の番の最初にクリアされます。{br}そして、プラントの個数だけエネルギーが{br}放出されます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Energy does not carry over. At the start of your turn, any leftover energy is cleared. You then gain 1 energy for each Plant on your Field.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "つまり、エネルギーが５個必要なＧＭを転{br}送するにはプラントが５個も必要になりま{br}す。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "In other words, you need 5 Plants to transfer a GM that costs 5 energy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "記憶には十分な数のプラントを入れる必要{br}が有ります。プラントは記憶に入れる個数{br}に制限がないので少なくとも記憶に１／４{br}以上入れる事をお勧めします。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Your deck needs enough Plants. There is no limit on how many you can include, so we recommend making them at least 1/4 of your deck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ファイター自身は、相手を攻撃してダメー{br}ジを与える事が出来ませんので、相手にダ{br}メージを与えられるＧＭを入れる必要が有{br}ります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Your Fighter cannot attack, so be sure to include GMs that can deal damage to your opponent.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "もしそれらのＧＭを使い切ったり、すべて{br}破壊されてしまった時は、相手が記憶を使{br}い切ってダメージを受けるのを待つしか無{br}くなります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "If you use up all of those GMs, or they are all destroyed, you can only wait for your opponent to use up their deck and take damage.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ウェポンでは一度ダメージを与えて終わり{br}ですが、アクティブＧＭならフィールドに{br}いる間、ずっとダメージを与える事ができ{br}ます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "A Weapon deals damage once and is done, but an Active GM can keep dealing damage for as long as it is on the Field.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "まずは攻撃の出来るアクティブを中心にし{br}て、記憶を作ってみてください。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "To begin with, try building a deck around Active GMs that can attack.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "以上で戦略・戦術についての解説を終わり{br}ます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "That concludes our lesson on strategy and tactics.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "上級レベルの戦略・戦術は体験版では解説{br}しません。ご了承下さい。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Advanced strategy and tactics are not covered in the demo version. Thank you for your understanding.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "メニューに戻ります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Returning to the menu.",
+  "status": "done",
   "notes": ""
  }
 ]

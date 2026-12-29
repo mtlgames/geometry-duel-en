@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "ＢＯＮＵＳ！　１クリアにつき１度の大{br}チャンス。{br}勝てばデュエリストポイントを３０００{br}プレゼントだ。",
-  "en": "",
-  "status": "todo",
+  "en": "BONUS! One big chance for each time you clear the game. Win, and I'll give you 3000 Duelist Points!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "挑戦するかい？",
-  "en": "",
-  "status": "todo",
+  "en": "Will you take the challenge?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "挑戦する",
-  "en": "",
-  "status": "todo",
+  "en": "Accept the challenge",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "挑戦しない",
-  "en": "",
-  "status": "todo",
+  "en": "Decline",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "よし、勝負だ。",
-  "en": "",
-  "status": "todo",
+  "en": "All right, it's a duel!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "さぁ、次はいつ会えるかな？{br}クリアすれば必ず会える訳じゃないんだ{br}ぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Now, when will we meet again? Clearing the game doesn't guarantee you'll see me, you know.",
+  "status": "done",
   "notes": ""
  }
 ]

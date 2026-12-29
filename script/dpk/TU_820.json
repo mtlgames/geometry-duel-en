@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それではパラメータの説明をしますね。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain the parameters.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "{hero}さん、メニューを選んでください。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san, please choose from the menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・タイプと属性",
-  "en": "",
-  "status": "todo",
+  "en": "Types & Elements",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・機能",
-  "en": "",
-  "status": "todo",
+  "en": "Abilities",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・もどる",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それでは、ＧＭの各タイプについて説明し{br}ます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain each type of GM.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭには、５種類のタイプがあります。フ{br}ァイター、プラント、アクティブ、ウエポ{br}ン、エンバイロメント、のいずれかに分類{br}されます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "There are 5 types of GMs. Every GM is a Fighter, a Plant, an Active, a Weapon, or an Environment.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『アクティブ』　　　　　　　　　　　　{br}プレイヤーの指示どうりに敵と戦ってくれ{br}るＧＭです。ＧＭによって様々な機能が備{br}わっています。 {br}",
-  "en": "",
-  "status": "todo",
+  "en": "'Active'{br}These GMs fight the enemy as you direct. Different GMs have different abilities.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アクティブは大雑把に防御指向のものと攻{br}撃指向のものの２種類に分類できます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Actives can be roughly divided into 2 kinds: defensive and offensive.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『ファイター』　　　　　　　　　　　　{br}ファイト中のプレイヤーの分身です。最初{br}にフィールドの両端に転送されます。通常{br}、アクティブとして扱われます。 {br}",
-  "en": "",
-  "status": "todo",
+  "en": "'Fighter'{br}This GM represents you in the fight. Fighters start at opposite ends of the Field. They normally count as Actives.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "攻撃は出来ません。他のアクティブを守る{br}ため身代わりにダメージを受ける能力があ{br}りますが、ＨＰが無くなったらファイトに{br}敗北します。気を付けてください。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "It cannot attack. It can take damage in place of your other Actives, but if its HP runs out, you lose the fight. Please be careful.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『プラント』　　　　　　　　　　　　　{br}ＧＭをフィールドに転送するためのエネル{br}ギーを放出するＧＭです。 {br}",
-  "en": "",
-  "status": "todo",
+  "en": "'Plant'{br}These GMs give the energy you need to transfer GMs to the Field.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "特に、レーザー、ドラッグ、ウイルス、セ{br}ラミックの４種のプラントはエネルギーを{br}使わずにフィールドに転送できる特殊なＧ{br}Ｍです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The 4 Plants for Laser, Drug, Virus, and Ceramic are special: they can be transferred to the Field without using any energy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "つまり、『プラント』を最初に転送してエ{br}ネルギーを得ないと、他のＧＭも転送でき{br}ないってことですね。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "In other words, unless you first transfer a 'Plant' and get energy, you cannot transfer your other GMs either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『ウェポン』　　　　　　　　　　　　　{br}アイテムとして使用するＧＭです。フィー{br}ルドに転送すると自動で発動し、機能を発{br}動した後は、無くなります。 {br}",
-  "en": "",
-  "status": "todo",
+  "en": "'Weapon'{br}A GM used as an item. It activates by itself when transferred to the Field, and is gone after its ability is used.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "使用しても、持ち物から消えてしまうわけ{br}ではありません。違うファイトになればま{br}た使う事が出来ます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Using one does not remove it from your collection. You can use it again in another fight.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『エンバイロメント』　　　　　　　　　{br}転送済のアクティブに装備させるＧＭです{br}。装備させるとアクティブの持つ機能が拡{br}張されます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "'Environment'{br}These GMs are attached to an Active already on the Field. They expand the abilities of that Active.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "１つのアクティブに最大３つまで付ける事{br}が出来ます。エンバイロメントが破壊され{br}ると拡張した機能は無くなります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You can attach up to 3 to a single Active. If an Environment is destroyed, the abilities it added are lost.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アクティブ以外のＧＭ（プラント、ウェポ{br}ン、エンバイロメント）にはＨＰのパラメ{br}ータがありません。直接『破壊』の効果を{br}受けた時に破壊されます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "GMs other than Actives (Plants, Weapons, and Environments) have no HP. They are destroyed when hit directly by a 'Destroy' effect.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭの高度は、地上に置かれるものを基準{br}とし、それより下のものを地下、高い物を{br}空中と呼称して３段階に分けます。特定の{br}高度を範囲にする場合に影響します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "GMs have 3 heights. The standard is Ground. Anything lower is Underground, and anything higher is Sky. This matters when an effect covers only a certain height.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "エンバイロメントは、装備の対象のアクテ{br}ィブと同じ高度になります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "An Environment has the same height as the Active it is attached to.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "次に、ＧＭの属性について説明します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Next, I will explain the elements of GMs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＥＯＭＥＴＲＹ　ＦＩＧＨＴＥＲでのエ{br}レメントは、旧世代的な”地水火風”では{br}なく、{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The elements in Geometry Duel are not the old-fashioned \"earth, water, fire, and wind\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "「セラミック」「ドラッグ」「レーザー」{br}「ウイルス」といった性質に近かったので{br}そう呼ばれ、ＧＭは、これらエレメントの{br}うちの一つに属します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Their nature is closer to \"Ceramic\", \"Drug\", \"Laser\", and \"Virus\", so that is what they are called. Every GM belongs to one of these elements.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "レーザー（ＬＡＳＥＲ）　　　　　　　　{br}炎と破壊を支配する元素で、イメージカラ{br}ーは赤。頭文字の「Ｌ」で表されることも{br}あります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Laser (LASER){br}The element that rules fire and destruction. Its color is red. It is sometimes shown by its initial, \"L\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "レーザーは攻撃的で、攻撃力の高いもの、{br}攻撃力を上げるＧＭがある反面、構造が脆{br}弱でＨＰが低いという欠点があります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Laser GMs favor offense. Some have high attack power (ATT), while others boost it. The downside is that they're fragile and have low HP.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ドラッグ（ＤＲＵＧ）　　　　　　　　　{br}水と癒しを支配する元素で、イメージカラ{br}ーは青。頭文字の「Ｄ」で表されることも{br}あります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Drug (DRUG){br}The element that rules water and healing. Its color is blue. It is sometimes shown by its initial, \"D\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ドラッグは変幻自在の技で相手を惑わしま{br}す。回復から直接破壊するまで様々なＧＭ{br}があります。全般的に転送コストが高いの{br}が欠点です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Drug confuses the enemy with ever-changing tricks. Its GMs do everything from recovery to outright destruction. Its weakness is a high transfer cost overall.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ウイルス（ＶＩＲＵＳ）　　　　　　　　{br}大気と汚染を支配する元素で、イメージカ{br}ラーは紫。頭文字の「Ｖ」で表されること{br}もあります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Virus (VIRUS){br}The element that rules air and pollution. Its color is purple. It is sometimes shown by its initial, \"V\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ウイルスは陰湿で、相手に嫌がらせをする{br}ＧＭがあります。時には味方をも巻き込ん{br}だり、味方の犠牲を要求するのが欠点です{br}。空中を主体とします。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Virus is sneaky, with GMs that harass the enemy. Its weakness is that some also hurt your own side or demand sacrifices from it. Most are Sky GMs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "セラミック（ＣＥＲＡＭＩＣ）　　　　　{br}大地と保護を支配する元素で、イメージカ{br}ラーは黄。頭文字の「Ｃ」で表されること{br}もあります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic (CERAMIC){br}The element that rules earth and protection. Its color is yellow. It is sometimes shown by its initial, \"C\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "セラミックは守りを重視し、ＨＰ回復や防{br}御の出来るＧＭがあります。コストの割に{br}恵まれています。攻撃力の高いものが少な{br}いのが欠点です。地下を主体とします。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic GMs focus on defense. Some restore HP or use Defend. They're a good value, but few have high attack power. Most are Underground.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "以上で、タイプと属性についての解説を終{br}わります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "That is the end of types and elements.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それでは、ＧＭの持つ機能について基本的{br}なものを説明します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain the basic abilities that GMs have.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "攻撃　　　　　　　　　　　　　　　　　{br}敵のアクティブＧＭ１体を攻撃してＡＴＴ{br}分のダメージを与える機能です。メインフ{br}ェイズに使用します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Attack{br}Attacks 1 enemy Active GM and deals damage equal to ATT. Used in the Main Phase.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "反撃　　　　　　　　　　　　　　　　　{br}攻撃を受ける際、同時に返しダメージを与{br}える機能です。「攻撃」にしか反応しませ{br}ん。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Counterattack{br}When this GM is attacked, it deals damage back at the same time. It responds only to \"Attack\".",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "防御　　　　　　　　　　　　　　　　　{br}味方のアクティブＧＭが攻撃された際に、{br}ダメージを肩代わりする機能です。インタ{br}ーセプトフェイズで使用します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Defend{br}When one of your Active GMs is attacked, this GM takes the damage in its place. Used in the Intercept Phase.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "自己修復　　　　　　　　　　　　　　　{br}自分の番の最初に、ＨＰがＭＡＸＨＰの値{br}まで完全回復します。この機能が無い限り{br}、ＧＭは自然には回復しません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Self-Repair{br}At the start of your turn, HP recovers fully, up to Max HP. Without this ability, a GM does not recover on its own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "運命　　　　　　　　　　　　　　　　　{br}ＧＭには時として運命が課せられます。こ{br}れは決まったタイミング、条件を満たした{br}時に発動するものです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Fate{br}Some GMs have a Fate placed on them. It activates at a set time, when its conditions are met.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ダメージ　　　　　　　　　　　　　　　{br}ウェポンＧＭなどに備わっています。アク{br}ティブＧＭの攻撃と違い、インターセプト{br}でも使用出来ます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Damage{br}Found on Weapon GMs and others. Unlike the Attack of an Active GM, it can also be used in the Intercept Phase.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "破壊　　　　　　　　　　　　　　　　　{br}体力のパラメータの無いＧＭはこれで除去{br}します。アクティブＧＭの場合は体力の如{br}何を問わず破壊します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Destroy{br}This is how you get rid of GMs that have no HP. An Active GM is destroyed no matter how much HP it has.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "発電　　　　　　　　　　　　　　　　　{br}フィールド転送された時と、以降自分の番{br}の最初にエネルギーを放出します。プラン{br}トの持つ機能です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Generate{br}Gives energy when the GM is transferred to the Field, and then at the start of each of your turns. Plants have this ability.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ステルス{br}フィールドのＧＭを対象に選択する時に選{br}べなくなります。防御の際や特定の属性の{br}み反応するものなどまちまちです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Stealth{br}This GM cannot be targeted on the Field. Some forms work only when defending, others only against certain elements.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "その他、ＧＭによってフローの流れやルー{br}ルそのものが変えられてしまうこともある{br}ようです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "There also seem to be GMs that change the flow of the duel, or even the rules themselves.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "単体では無意味に思える機能が、他のＧＭ{br}と組み合わせると思わぬ能力を発揮するこ{br}ともありますよ。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "An ability that seems pointless by itself can show unexpected power when combined with other GMs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "以上で、ＧＭの持つ機能についての説明を{br}終わります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "That concludes our explanation of GM abilities.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "メニューに戻ります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Returning to the menu.",
+  "status": "done",
   "notes": ""
  }
 ]

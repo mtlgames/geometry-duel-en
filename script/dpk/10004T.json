@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "お前ら追われてる身なんだから、ケンカして{br}る場合じゃねぇぞ。",
-  "en": "",
-  "status": "todo",
+  "en": "You two are on the run, remember?{br}This is no time to be fighting.",
+  "status": "done",
   "notes": ""
  }
 ]

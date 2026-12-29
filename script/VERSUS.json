@@ -6,8 +6,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "１Ｐ開始待ち",
-  "en": "",
-  "status": "todo",
+  "en": "1P is waiting",
+  "status": "done",
   "notes": "",
   "ptr": [
    24996
@@ -20,8 +20,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "２Ｐ開始待ち",
-  "en": "",
-  "status": "todo",
+  "en": "2P is waiting",
+  "status": "done",
   "notes": "",
   "ptr": [
    24916
@@ -34,8 +34,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "２Ｐデッキ未設定",
-  "en": "",
-  "status": "todo",
+  "en": "2P: no deck set",
+  "status": "done",
   "notes": "",
   "ptr": [
    24836
@@ -48,8 +48,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "１Ｐデッキ未設定",
-  "en": "",
-  "status": "todo",
+  "en": "1P: no deck set",
+  "status": "done",
   "notes": "",
   "ptr": [
    24756
@@ -104,8 +104,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "終了",
-  "en": "",
-  "status": "todo",
+  "en": "Exit",
+  "status": "done",
   "notes": "",
   "ptr": [
    24576,
@@ -119,8 +119,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "対戦開始",
-  "en": "",
-  "status": "todo",
+  "en": "Start Duel",
+  "status": "done",
   "notes": "",
   "ptr": [
    24556,
@@ -134,8 +134,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "デッキ編集",
-  "en": "",
-  "status": "todo",
+  "en": "Edit Deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    24536,
@@ -149,8 +149,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "ロード",
-  "en": "",
-  "status": "todo",
+  "en": "Load",
+  "status": "done",
   "notes": "",
   "ptr": [
    24516,
@@ -164,8 +164,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口２に",
-  "en": "",
-  "status": "todo",
+  "en": "In MEMORY CARD slot 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    25376
@@ -178,8 +178,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカードがありません。",
-  "en": "",
-  "status": "todo",
+  "en": "there is no memory card.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25372,
@@ -193,8 +193,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口１に",
-  "en": "",
-  "status": "todo",
+  "en": "In MEMORY CARD slot 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    25368
@@ -207,8 +207,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "データをロードしました。",
-  "en": "",
-  "status": "todo",
+  "en": "the data has been loaded.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25356,
@@ -222,8 +222,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口２のロードに",
-  "en": "",
-  "status": "todo",
+  "en": "Loading from MEMORY CARD slot 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    25344,
@@ -238,8 +238,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "失敗しました。",
-  "en": "",
-  "status": "todo",
+  "en": "failed.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25340,
@@ -256,8 +256,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口１のロードに",
-  "en": "",
-  "status": "todo",
+  "en": "Loading from MEMORY CARD slot 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    25336,
@@ -271,8 +271,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口２から",
-  "en": "",
-  "status": "todo",
+  "en": "From MEMORY CARD slot 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    25328,
@@ -286,8 +286,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "データをロードしていません。",
-  "en": "",
-  "status": "todo",
+  "en": "no data has been loaded.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25324,
@@ -301,8 +301,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口１から",
-  "en": "",
-  "status": "todo",
+  "en": "From MEMORY CARD slot 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    25320,
@@ -316,8 +316,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口２からロード中です。",
-  "en": "",
-  "status": "todo",
+  "en": "Loading from MEMORY CARD slot 2.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25312
@@ -330,8 +330,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口１からロード中です。",
-  "en": "",
-  "status": "todo",
+  "en": "Loading from MEMORY CARD slot 1.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25304
@@ -344,8 +344,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "初期化されていません。",
-  "en": "",
-  "status": "todo",
+  "en": "It is not formatted.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25288,
@@ -359,8 +359,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "（メモリーカード差込口２）",
-  "en": "",
-  "status": "todo",
+  "en": "(MEMORY CARD slot 2)",
+  "status": "done",
   "notes": "",
   "ptr": [
    25284,
@@ -374,8 +374,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "（メモリーカード差込口１）",
-  "en": "",
-  "status": "todo",
+  "en": "(MEMORY CARD slot 1)",
+  "status": "done",
   "notes": "",
   "ptr": [
    25276,
@@ -389,8 +389,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "ゲームのデータがありません。",
-  "en": "",
-  "status": "todo",
+  "en": "There is no data for this game.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25272,
@@ -404,8 +404,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "（メモリーカード差込口２から読み出し）",
-  "en": "",
-  "status": "todo",
+  "en": "(Reading from MEMORY CARD slot 2)",
+  "status": "done",
   "notes": "",
   "ptr": [
    25268
@@ -418,8 +418,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "（メモリーカード差込口１から読み出し）",
-  "en": "",
-  "status": "todo",
+  "en": "(Reading from MEMORY CARD slot 1)",
+  "status": "done",
   "notes": "",
   "ptr": [
    25260
@@ -432,8 +432,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "使用するデータを選択して下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "Please choose the data to use.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25256,
@@ -447,8 +447,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口２の読込中です。",
-  "en": "",
-  "status": "todo",
+  "en": "Reading MEMORY CARD slot 2.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25248
@@ -461,8 +461,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "Do not remove the memory card.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25244,
@@ -478,8 +478,8 @@
   "box": "versus_menu",
   "speaker": "",
   "jp": "メモリーカード差込口１の読込中です。",
-  "en": "",
-  "status": "todo",
+  "en": "Reading MEMORY CARD slot 1.",
+  "status": "done",
   "notes": "",
   "ptr": [
    25240
@@ -492,8 +492,8 @@
   "box": "save_slot",
   "speaker": "",
   "jp": "　　　　　　　　　　　　　：煎餅が２３枚",
-  "en": "",
-  "status": "todo",
+  "en": "GM",
+  "status": "done",
   "notes": ""
  },
  {
@@ -503,8 +503,8 @@
   "box": "save_slot",
   "speaker": "",
   "jp": "　　　　－データがありません－　　　　",
-  "en": "",
-  "status": "todo",
+  "en": "- No Data -",
+  "status": "done",
   "notes": ""
  },
  {

@@ -6,8 +6,8 @@
   "box": "keyboard_tabs",
   "speaker": "",
   "jp": "ひらがな　カタカナ　漢字　英数　記号",
-  "en": "",
-  "status": "todo",
+  "en": "Hiragana{br}Katakana{br}Kanji{br}ABC{br}!?#",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "entry_prompt",
   "speaker": "",
   "jp": "主人公の名前を入力して下さい：",
-  "en": "",
-  "status": "todo",
+  "en": "Enter the hero's name:",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "entry_prompt",
   "speaker": "",
   "jp": "ナビゲーターの名前を入力して下さい：",
-  "en": "",
-  "status": "todo",
+  "en": "Enter the navigator's name:",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "entry_menu",
   "speaker": "",
   "jp": "　　主人公の名前入力終了　　　",
-  "en": "",
-  "status": "todo",
+  "en": "Finish the hero's name",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "entry_menu",
   "speaker": "",
   "jp": "　ナビゲーターの名前入力終了　",
-  "en": "",
-  "status": "todo",
+  "en": "Finish the navigator's name",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "entry_menu",
   "speaker": "",
   "jp": "　　　　　入力し直す　　　　　",
-  "en": "",
-  "status": "todo",
+  "en": "Enter it again",
+  "status": "done",
   "notes": ""
  },
  {
@@ -222,8 +222,8 @@
   "box": "name_default",
   "speaker": "",
   "jp": "ライド",
-  "en": "",
-  "status": "todo",
+  "en": "Ride",
+  "status": "done",
   "notes": ""
  },
  {
@@ -233,8 +233,8 @@
   "box": "name_default",
   "speaker": "",
   "jp": "ナビ",
-  "en": "",
-  "status": "todo",
+  "en": "Navi",
+  "status": "done",
   "notes": ""
  }
 ]

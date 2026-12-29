@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "覚悟は出来た？",
-  "en": "",
-  "status": "todo",
+  "en": "So, are you ready for this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "覚悟できた",
-  "en": "",
-  "status": "todo",
+  "en": "I'm ready",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "まだ出来ない",
-  "en": "",
-  "status": "todo",
+  "en": "Not yet",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "わざわざ来たと思ったら、まだそんなこと{br}言ってんの？{br}ホラ、グズグズしない！",
-  "en": "",
-  "status": "todo",
+  "en": "You came all the way over here, and you're still saying that? Come on, quit stalling!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "見せてあげる。『精霊王』の力！",
-  "en": "",
-  "status": "todo",
+  "en": "I'll show you. The power of the 'Spirit King'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "な、なんだ！",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "なにこれ！どうなってるの？",
-  "en": "",
-  "status": "todo",
+  "en": "What is this!? What's going on?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだよ……ブッ飛んじまったのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on... Did it crash?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "最低！まだまだ、これからだったのに……。",
-  "en": "",
-  "status": "todo",
+  "en": "This sucks! We were just getting to the good part...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ……。{br}その『精霊王』バッタモンじゃねぇのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Sara...{br}You sure that 'Spirit King' isn't a knockoff?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "冗談！正真正銘のホンモノだって！{br}手に入れるの苦労したンだから！",
-  "en": "",
-  "status": "todo",
+  "en": "As if! It's one hundred percent the real thing! Do you know how hard it was to get!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "な、なんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "ネット警察だ。全員そのまま動くな。",
-  "en": "",
-  "status": "todo",
+  "en": "Net Police. Everybody stay right where you are.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "や、ヤバい……！",
-  "en": "",
-  "status": "todo",
+  "en": "Th-This is bad...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだよ！{br}なんでネット警察がでてくるンだ！",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell!? What are the Net Police doing here!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "話はあと！一緒に逃げて！",
-  "en": "",
-  "status": "todo",
+  "en": "Talk later! Come on, run with me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんでだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Why should I!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "早く！",
-  "en": "",
-  "status": "todo",
+  "en": "Hurry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "仕方ねぇ、付き合うか！",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, hell. Fine, I'm with you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "動くなって言っただろう、クソガキが！{br}待て！",
-  "en": "",
-  "status": "todo",
+  "en": "I told you not to move, you damn punk! Stop!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ハアハア……。{br}なんとか、まいたみたいね。",
-  "en": "",
-  "status": "todo",
+  "en": "Hah... Hah...{br}Looks like we lost them, somehow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前、何やったんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "What the hell did you do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "へ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "万引きぐらいじゃ、あんなに警察ゾロゾロ{br}来ないだろ。",
-  "en": "",
-  "status": "todo",
+  "en": "They don't send that many cops over a little shoplifting.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "何それ？もしかして、私のこと疑ってくれ{br}ちゃってるわけ？{br}それってあんまりじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "What's that supposed to mean? Wait, you seriously think I did something!? That's pretty harsh, don't you think?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "じゃあ、なんで逃げるんだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Then why run?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "嫌いなの、警察！",
-  "en": "",
-  "status": "todo",
+  "en": "I hate cops, okay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "とにかく……俺、ゾフィの所行くから。{br}そっちはそっちで勝手にやって。",
-  "en": "",
-  "status": "todo",
+  "en": "Anyway... I'm heading over to Zoffy's. You go do your own thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "勝手にって……見捨てるつもり？",
-  "en": "",
-  "status": "todo",
+  "en": "My own thing...? You're ditching me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "一緒にいたら目立つだろ。",
-  "en": "",
-  "status": "todo",
+  "en": "We'd stand out together.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "まだその辺、警察がウロウロしてるかも知れ{br}ないじゃない。その危険のまっただ中に、か{br}弱い女性を一人にするわけ？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, the cops might still be prowling around here! You'd leave a delicate lady all alone in the middle of that kind of danger?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "か弱い女性？",
-  "en": "",
-  "status": "todo",
+  "en": "A delicate lady?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "私を大都会に置き去りにするわけ！？{br}ワケ解ンないまま放っぽり投げとくわけ！？{br}ほほう……。",
-  "en": "",
-  "status": "todo",
+  "en": "You'd abandon me in the big city!? Just toss me aside without a clue what's going on!? Well, well, well...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前なあ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, come on...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "共犯者、でしょ。",
-  "en": "",
-  "status": "todo",
+  "en": "We're partners in crime, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……解ったよ。{br}ちょっと待ってろ、今電話するから！",
-  "en": "",
-  "status": "todo",
+  "en": "...All right, all right.{br}Hang on, I'll call him now!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ラッキー！",
-  "en": "",
-  "status": "todo",
+  "en": "Lucky me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おかしいな、繋がらない。",
-  "en": "",
-  "status": "todo",
+  "en": "Weird. It won't connect.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "壊れてンじゃないの？",
-  "en": "",
-  "status": "todo",
+  "en": "Maybe it's broken?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "参ったな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's just great...",
+  "status": "done",
   "notes": ""
  }
 ]

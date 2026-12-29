@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "マスター、なんで負けちゃったのよーッ！{br}もー、だからけちけちしないでＧＭ買い足{br}しておけば良かったのにーッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Master, why'd you have to go and looose!? Jeez, you should've quit being so stingy and bought some more GMs!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "初心者のジョウ",
   "jp": "ちょろいぜ。初心者でも勝てるもんだな。",
-  "en": "",
-  "status": "todo",
+  "en": "Piece of cake.{br}Guess even a rookie can win.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ひとつ聞きたいんだが、{br}『精霊王』って知ってるか？",
-  "en": "",
-  "status": "todo",
+  "en": "Let me ask you something.{br}You know about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "初心者のジョウ",
   "jp": "『精霊王』？なにそれ？",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King'? What's that?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ぐやじぃー！　ねえ、マスターあんなヤツに{br}のさばらせておいていいの？{br}もう一回やってボッコボコにしちゃおうよ。{br}ねっ、ねっ、ねーッ！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm so maaad! Master, are you gonna let a creep like that strut around? Let's go again and beat 'em to a pulp! C'mon, c'mon, c'mooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うーん……。まだまだ、だな。俺も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmm... Guess I've still got a long way to go...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "コワれ気味のジオ",
   "jp": "んー、俺様ってステキかつラブラブではあり{br}ませんか？　っつーコトで、さっくりパクっ{br}とＧＭ頂きますんで。{br}支払いは月末締めの翌月末払いな。",
-  "en": "",
-  "status": "todo",
+  "en": "Mmm, am I not both gorgeous and lovable?{br}Sooo, I'll just gobble up that GM.{br}Billing closes at the end of the month,{br}payment due the month after.",
+  "status": "done",
   "notes": ""
  }
 ]

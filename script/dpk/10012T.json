@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "さっきマリエちゃんが来てたぜ。{br}まだ近くにいるんじゃないのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Marie-chan was in here a minute ago. Bet she's still around someplace.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "それから、デュエルフロアの方で『精霊王』{br}がどうとか盛り上がってたぜ。{br}行ってみたらどうだ？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and they were getting all worked up about some 'Spirit King' over on the Duel Floor. Why don't you go have a look?",
+  "status": "done",
   "notes": ""
  }
 ]

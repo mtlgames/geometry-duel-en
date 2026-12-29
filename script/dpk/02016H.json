@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "カーッ！！むかつく！{br}ったく、ふざけンじゃねーよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Gaaah!! That pisses me off!{br}You've gotta be kidding me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "キーベ？　ずいぶん荒れてンな。{br}どうした？",
-  "en": "",
-  "status": "todo",
+  "en": "Keebe? You're in a real mood.{br}What's wrong?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "おう、{hero}。{br}どうもこうもねぇよ！{br}対戦したヤローが、汚い手ェ使いやがって{br}よおッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, {hero}.{br}What ISN'T wrong!? That jerk I just played pulled some damn dirty tricks on me!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おいおい、壊すなよ。{br}それに、ＧＭＤは紳士のゲームだぜ。勝負に{br}汚いもきれいもないだろ？",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, don't break anything. Besides, GMD is a gentleman's game. All's fair once the match starts, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "そんなこと言うなら、お前やって見ろよ。{br}絶対ムカつくからよ！",
-  "en": "",
-  "status": "todo",
+  "en": "If that's what you think, you go play him. He'll piss you off, guaranteed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、解ったよ。俺が仇とってやるから。{br}お前はそこで頭冷やしてなって！",
-  "en": "",
-  "status": "todo",
+  "en": "All right, I hear you. I'll avenge you. You just stay there and cool your head!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "いいけど……　彼の友達かい？",
-  "en": "",
-  "status": "todo",
+  "en": "I don't mind, but... Are you a friend of his?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}今日のデュエルはちょおっと薄暗くて{br}ホコリっぽい『シックボーイ』、{br}アーケードナンバー１１０６２８。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See!{br}Today's duel is at the teeensy bit gloomy and dusty 'Sick Boy,' arcade number 110628.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手の顔見た？{br}あれって絶対ビビってるわよ。{br}アハハッ！{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Did you see that face? Totally scared stiff! Ahaha!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

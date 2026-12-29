@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "高慢なシリル",
   "jp": "自信ありげじゃないか。{br}俺に勝とうって言うのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You look pretty sure of yourself.{br}You think you can beat me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}ところでさ、マスター。ＧＭＤを三時間{br}以上続けると、脳細胞が１００万個{br}溶けるって。　知ってた？",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See!{br}Say, Master, if you play GMD for over three hours, a million of your brain cells melt! Did you know that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手の脳ミソ、もーグズグズ！{br}こんなヤツ、楽勝よん。{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Your opponent's brain is aaall mushy! This one'll be easy-peasy!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

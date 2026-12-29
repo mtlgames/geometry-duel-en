@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "やったー、勝ったー！{br}余裕の勝利！　やっぱり人間、何かひとつは{br}取り柄があるものね。",
-  "en": "",
-  "status": "todo",
+  "en": "Yay, you won! And with room to spare! I suppose everyone really does have at least one thing they're good at.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "予選程度で手こずるわけにはいかないんだ{br}よ。",
-  "en": "",
-  "status": "todo",
+  "en": "I can't afford to get hung up on some preliminary match.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "高飛車なメイ",
   "jp": "こんな変なヤツに負けるなんて……。{br}もう、くやしい！",
-  "en": "",
-  "status": "todo",
+  "en": "I can't believe I lost to a weirdo like this... Ooh, it's so infuriating!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "予選勝利、おめでとうございます。{br}では、次の予選までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on winning your preliminary match. Kindly wait for your next preliminary match.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "またアンタか。{br}僕の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "You again.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "また僕に負けに来たのかい？{br}まぁいいだろう。相手してやるよ。{br}僕の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "Come to lose to me again?{br}Oh, very well. I'll play you.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "あぁ良いだろう。{br}僕の賭けるＧＭはね…",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, very well.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  }
 ]

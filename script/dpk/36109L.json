@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "やっぱり、僕には勝てないでしょう？",
-  "en": "",
-  "status": "todo",
+  "en": "See? You can't beat me, can you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何をした！",
-  "en": "",
-  "status": "todo",
+  "en": "What did you do!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "回線を遮断したんだ。{br}もう外には出られないよ。",
-  "en": "",
-  "status": "todo",
+  "en": "I cut the connection. You can't get out anymore.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そんなことさせない！",
-  "en": "",
-  "status": "todo",
+  "en": "I won't let you do that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……無事だったのか。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie... You're all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "お願い……回線を開いて。{br}ティンティン社のこと、みんなに教えな{br}きゃ。{br}あなただって、ずっとこのままよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Please... open the connection. We have to tell everyone about Ting Ting. Otherwise, you'll be like this forever, too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "いやだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I don't want to.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "どうして……！",
-  "en": "",
-  "status": "todo",
+  "en": "Why not...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕、ずっと見てたんだよ……ネットワークの{br}端末から。ゲームしてる時はみんな楽しそう{br}なのに、僕と話すときは、みんなこわい顔す{br}るんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I've been watching, all this time... from the network terminals. Everyone looks happy playing games, but when they talk to me, they all make scary faces.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そ、そんな……！",
-  "en": "",
-  "status": "todo",
+  "en": "N-No...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "！？",
-  "en": "",
-  "status": "todo",
+  "en": "!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "これが……この子の本当の姿なのよ。{br}ティンティン社は、頭だけのクローンを作っ{br}てたんだわ……。",
-  "en": "",
-  "status": "todo",
+  "en": "This is... what he really looks like. Ting Ting was making clones that were nothing but heads...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんてこった……。",
-  "en": "",
-  "status": "todo",
+  "en": "What have they done...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "神",
   "jp": "僕は、誰も返さない。{br}誰も……",
-  "en": "",
-  "status": "todo",
+  "en": "I won't let anyone go home. Not anyone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "やめて！",
-  "en": "",
-  "status": "todo",
+  "en": "Stop it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "寂しいなら、{br}私がずっとここにいてあげる……{br}だから！",
-  "en": "",
-  "status": "todo",
+  "en": "If you're lonely, I'll stay here with you forever... So please!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ、マリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie, Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……気が付いた？",
-  "en": "",
-  "status": "todo",
+  "en": "...Are you awake?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエは……！",
-  "en": "",
-  "status": "todo",
+  "en": "Where's Marie...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうなってるンだよ、マリエ！{br}目を覚ませよ！",
-  "en": "",
-  "status": "todo",
+  "en": "What's going on, Marie! Wake up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ナビゲーションのデータが欠損しています。{br}インストールし直してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Navigation data is missing. Please reinstall the program.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……冗談じゃないぞ！おい！{br}そんなところに閉じこもってないでこっちに{br}戻ってこい！",
-  "en": "",
-  "status": "todo",
+  "en": "...This isn't funny! Hey! Quit hiding in there and come back over here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ナビゲーションのデータが欠損しています。{br}インストールし直してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Navigation data is missing. Please reinstall the program.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "親父さんが言ってた……。{br}回線を無理やり遮断したダメージだって。{br}マリエのこころは、もう……。",
-  "en": "",
-  "status": "todo",
+  "en": "Her dad told me... Cutting the connection by force did so much damage that Marie's mind might never...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……ウソだ！",
-  "en": "",
-  "status": "todo",
+  "en": "...That's a lie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ナビゲーションのデータが欠損しています。{br}インストールし直してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Navigation data is missing. Please reinstall the program.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "くそッ……何で戻ってこないンだよ！{br}俺じゃダメだっていうのか！{br}まだ……お前に言ってないことだってあるっ{br}て言うのに……！",
-  "en": "",
-  "status": "todo",
+  "en": "Damn it... Why won't you come back!?{br}Are you saying I'm not good enough!?{br}There's still something... I haven't even told you yet...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "インストールし直しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Do you wish to reinstall?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ナビゲーションのデータが欠損しています。{br}インストールし直してください。",
-  "en": "",
-  "status": "todo",
+  "en": "Navigation data is missing. Please reinstall the program.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "インストールし直しますか？",
-  "en": "",
-  "status": "todo",
+  "en": "Do you wish to reinstall?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "はい",
-  "en": "",
-  "status": "todo",
+  "en": "Yes",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "いいえ",
-  "en": "",
-  "status": "todo",
+  "en": "No",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ！マスター。はじめまして。{br}まず、私に好きな名前をつけてね。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Nice to meet you.{br}First, please give me a name you like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "マリエ",
-  "en": "",
-  "status": "todo",
+  "en": "Marie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "まりえ",
-  "en": "",
-  "status": "todo",
+  "en": "marie",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "ＭＡＲＩＥ",
-  "en": "",
-  "status": "todo",
+  "en": "MARIE",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "すてきな名前をどうもありがとう。{br}これからもよろしくね、マスター！",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for the lovely name. I look forward to being with you, Master!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……大丈夫……きっと大丈夫だよ。",
-  "en": "",
-  "status": "todo",
+  "en": "...It's okay... I'm sure it'll be okay.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "マリエ、なんだかんだ言って強いからさ。{br}時間が経って、心の整理が付いたら、照れ{br}くさそうに笑いながら戻ってくるよ。{br}だからさ…",
-  "en": "",
-  "status": "todo",
+  "en": "When it comes down to it, Marie's tough. Give her time to sort out her feelings, and she'll be back with a shy little smile. So...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "待っていよう、あたしたち。{br}マリエの心が、いつ戻ってきてもいいよう{br}に……。",
-  "en": "",
-  "status": "todo",
+  "en": "Let's wait for her, you and me. So that whenever Marie's mind comes back, we'll be right here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、そうだな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah... You're right.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……ありがとう、サラ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Thank you, Sara.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "弱すぎてつまんなーい！{br}もっと歯応えのあるヤツいないのー！？{br}うらうらッ、誰でもいいからかかって{br}こォーいッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Too weak! Booo-ring! Isn't there anybody with a little more bite!? C'mon, c'mon, I don't care who, bring it ooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "コワれ気味のジオ",
   "jp": "あれ？壊れてんじゃないの、この機械。{br}もしくは俺の頭。{br}あるいはあんたのインチキの可能性もなきに{br}しもあらずんば虎児を得ず。",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Is this machine broken? Or is it my{br}head? Then again, one can't rule out{br}that you cheated, nothing gained.",
+  "status": "done",
   "notes": ""
  }
 ]

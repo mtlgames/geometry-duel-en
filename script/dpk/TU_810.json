@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それでは基本ルールを説明しますね。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain the basic rules.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "{hero}さん、メニューを選んでください。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "{hero}-san, please choose from the menu.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・概要",
-  "en": "",
-  "status": "todo",
+  "en": "Overview",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・ルール",
-  "en": "",
-  "status": "todo",
+  "en": "Rules",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "・もどる",
-  "en": "",
-  "status": "todo",
+  "en": "Back",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それでは概要を説明いたします。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Let me start with an overview.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＥＯＭＥＴＲＹ・ＦＩＧＨＴＥＲは、{br}ＧＥＯＭＥＴＲＩＸ（以下ＧＭ）と呼ばれ{br}るコマを駆使して、相手と対戦（デュエル{br}）するゲームです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Geometry Duel is a game in which you duel an opponent using pieces called GEOMETRIX, or GMs for short.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "対戦は７×７マスのフィールドで行われま{br}す。最初にプレイヤーは『ファイター』と{br}呼ばれるＧＭを出現させます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Duels take place on a Field of 7x7 squares. First, each player brings out a GM called a 'Fighter'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ファイターとはプレイヤーの分身です。先{br}に相手のファイターのＨＰを０にしたプレ{br}イヤーが勝利します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The Fighter represents the player. The first player to bring the opponent's Fighter down to 0 HP wins.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ですが、ファイターそのものは相手を攻撃{br}する能力を持っていません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "However, the Fighter itself has no ability to attack the opponent.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手への攻撃はファイター以外の、攻撃機{br}能を持つＧＭによって行われます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You attack your opponent with GMs that have the Attack ability, not with your Fighter.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭには様々な種類があり、それぞれが固{br}有の『機能』を持っています。『攻撃』も{br}その『機能』のひとつです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "There are many kinds of GMs, and each has its own 'abilities'. 'Attack' is one of those 'abilities'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "１体では役に立たなそうなＧＭでも、他の{br}ＧＭと組み合わせて使うことで、思いもよ{br}らぬ戦い方を発見できるかもしれません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Even a GM that looks useless by itself may reveal a surprising way to fight when you combine it with other GMs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "対戦やショップでＧＭを集め、戦略と組み{br}合わせを考えることが、このゲームの醍醐{br}味と言えます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The fun of the game is collecting GMs from duels and shops, then coming up with strategies and combinations.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そして対戦時、プレイヤーが構成した、数{br}十個からなるＧＭのセットが『記憶』と呼{br}ばれる山札になります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "In a duel, the set of several dozen GMs that you have put together becomes your draw pile, called the 'deck'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "対戦時はこの『記憶』から引いてきたＧＭ{br}をフィールドに出し、それらの機能を発動{br}させて、自軍を勝利に導きます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "During the duel, you put GMs drawn from this 'deck' on the Field and use their abilities to lead your side to victory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "以上で概要の解説は終わりです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "That is the end of the overview.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ルール自体はプレイしてみれば簡単です。{br}いかに強いＧＭの組み合わせ『記憶』を作{br}るかが、頭のヒネリどころなんですね。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The rules are easy once you start playing. The real challenge is figuring out which GMs to combine into a powerful 'deck'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それではルールについて説明いたします。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Now I will explain the rules.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "対戦は図のように自分の番、相手の番と、{br}交互に回ってきます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "As the diagram shows, a duel alternates between your turn and your opponent's turn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "メインフェイズでは主に攻撃の指定、イン{br}ターセプトフェイズでは主に防御の指定、{br}といったように、フェイズによって行動内{br}容に制限があります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Each phase limits what you can do. The Main Phase is mainly for choosing attacks, and the Intercept Phase is mainly for choosing defenses.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そしてモーションフェイズに両プレイヤー{br}の指定が実行されます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Then, in the Motion Phase, both players' choices are carried out.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "プレイヤーは最初に記憶から引いてきたＧ{br}Ｍを『バッファ』にいれます。『バッファ{br}』とは自分の手札と思ってください。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "First, you put the GMs you draw from your deck into your 'Buffer'. Think of the 'Buffer' as your hand.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "プレイヤーは自分の番が回ってくる度に、{br}記憶からＧＭを１体、バッファに装填しま{br}す。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Each time your turn comes around, you load 1 GM from your deck into your Buffer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "バッファには最高３体までのＧＭを所持し{br}ておくことができます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You can keep up to 3 GMs in your Buffer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "４体目はオーバー分となり、４体所持した{br}状態で、自分の番を終えることはできませ{br}ん。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "A 4th GM puts you over the limit. You cannot end your turn while you are holding 4 GMs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "オーバーしている時は破棄、ないしはフィ{br}ールドに転送するなどで３体以下にしなけ{br}ればなりません。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "If you're over the limit, you must get down to 3 GMs or fewer by removing a GM from the duel, transferring one to the Field, or the like.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "そのターンに引いてきた４体目のみ、再び{br}記憶の中に戻すことができます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Only the 4th GM, the one you drew that turn, can be returned to the deck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "記憶内のＧＭがなくなると、それ以降の毎{br}ターンで、ファイターのＨＰが１ずつ減っ{br}ていきます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Once there are no GMs left in your deck, your Fighter loses 1 HP every turn from then on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "対戦中は、記憶内のＧＭ残数に注意してく{br}ださいね。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "During a duel, please keep an eye on how many GMs are left in your deck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "次に『フィールドへの転送』です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Next is 'transferring to the Field'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "フィールド転送とは、バッファからＧＭを{br}選んで、場に出すことです。ＧＭはフィー{br}ルドに出て始めて機能します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "This means choosing a GM from your Buffer and putting it into play. A GM does nothing until it is on the Field.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "フィールド転送を行うと、それぞれに定め{br}られた『エネルギーコスト』分のエネルギ{br}ーを消費します。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Transferring a GM to the Field uses up energy equal to that GM's 'energy cost'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭを転送するためのエネルギーは、『プ{br}ラント』と呼ばれるタイプのＧＭから放出{br}されます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The energy you need to transfer GMs is generated by a type of GM called a 'Plant'.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "プラントをフィールドに出すと、毎ターン{br}一定のエネルギーを放出し続けます。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Once you put a Plant on the Field, it generates a fixed amount of energy every turn.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "現在のエネルギー放出量はライフゲージの{br}下に表示されます。プラント以外のＧＭは{br}ここに溜まったエネルギーを消費して転送{br}されるわけです。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "The energy you now have is shown below the life gauge. Transferring any GM other than a Plant uses up the energy stored there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭとエネルギーには４種の属性がありま{br}す。ＧＭを転送する際、同じ属性のエネル{br}ギーが必要になります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "GMs and energy come in 4 elements. To transfer a GM, you need energy of the same element.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ＧＭをフィールドに転送した後は、それら{br}の機能を発動させることで、相手を攻撃し{br}たり、味方を防御したりします。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "After you transfer GMs to the Field, you use their abilities to attack your opponent, defend your own side, and so on.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それぞれのＧＭがどのような機能を持って{br}いるかはＧＭのステータスパネルで確認す{br}ることが可能です。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "You can check which abilities a GM has on its status panel.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "以上で、ルールについての説明を終わりま{br}す。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "That is the end of the rules.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "操作方法については対戦中にＳＥＬＥＣＴ{br}ボタン押してください。操作解説ウィンド{br}ウが表示されます{br}",
-  "en": "",
-  "status": "todo",
+  "en": "For the controls, please press the SELECT button during a duel. A window explaining the controls will appear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "メニューに戻ります。{br}",
-  "en": "",
-  "status": "todo",
+  "en": "Returning to the menu.",
+  "status": "done",
   "notes": ""
  }
 ]

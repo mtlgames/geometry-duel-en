@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、いらっしゃい……。{br}兄ちゃん、何かお探しかい？",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, welcome...{br}Looking for something, pal?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そんなところだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Something like that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、まあいい。何にする？{br}ウチは上モノのＧＭが揃ってるぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, fair enough. What'll it be? I've got a full line of top-shelf GMs here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』も置いてあるのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You carry the 'Spirit King,' too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "『精霊王』だあ！？{br}クックックッ、兄ちゃん、あれはやめておい{br}たほうがいいぜえ！",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King'!?{br}Heh heh heh. Trust me, pal,{br}you don't want that one!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あるのか？",
-  "en": "",
-  "status": "todo",
+  "en": "So you've got it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックック、盗まれちまったよ！{br}俺が、ちょいと目を離したスキだ。{br}……あの野郎、今度見つけたら海に叩きこん{br}でやるぜ。クックックッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, it got stolen! I took my eyes off it for one second. ...When I find that punk, it's straight into the sea. Heh heh heh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "盗んだのはどんなヤツだ？{br}頬に傷があるヤツか？",
-  "en": "",
-  "status": "todo",
+  "en": "Who stole it? What kind of guy?{br}Did he have a scar on his cheek?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "頬に傷だあ？そりゃあ誰から聞いた？",
-  "en": "",
-  "status": "todo",
+  "en": "A scar on his cheek!?{br}Who'd you hear that from?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "質問しているのは俺なんだけどな？",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the one asking the questions here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、頬に傷のある男か。{br}最近、脳の調子が悪くてよ。{br}ＧＭＤでもすれば、スカッとして思い出す{br}かも知れないけどなあ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, a man with a scar on his cheek, huh. My brain's been acting up lately. Maybe a round of GMD would clear it up and help me remember.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "チッ、こんな所でＧＭＤするとはな。",
-  "en": "",
-  "status": "todo",
+  "en": "Tch. Never thought I'd be playing GMD in a place like this.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}寂しくなかったあ？　なんでも言ってね。{br}私はあなたのなすがまま、思うがママ、{br}右手が恋人、左手は愛人……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See! Weren't you lonely? Just say the word! I'm yours to do with as you please. Right hand's your lover, left hand's your mistress...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ああっ、これってもしかして{br}モニター越しの、愛？{br}なんちゃってね、もー。{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, could this be... love, through a monitor? Just kidding, tee-hee!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

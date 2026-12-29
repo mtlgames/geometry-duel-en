@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "いらっしゃいませ。世界中と対戦可能！{br}アミューズメントクラブ・シックボーイへ{br}ようこそ！",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome! Duel the whole world!{br}Welcome to the amusement club{br}Sick Boy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう。来てる？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey. They here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "はい。お友達でしたら、先程からフロアで{br}お待ちになっております。",
-  "en": "",
-  "status": "todo",
+  "en": "Yes, sir. If you mean your friends, they have been waiting for you on the floor for some time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "今度、遊びにいこうよ？",
-  "en": "",
-  "status": "todo",
+  "en": "Wanna go out sometime?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "お断りします。",
-  "en": "",
-  "status": "todo",
+  "en": "I must decline.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……はっきり言うね。",
-  "en": "",
-  "status": "todo",
+  "en": "...You don't mince words.",
+  "status": "done",
   "notes": ""
  }
 ]

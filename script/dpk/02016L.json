@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "マスター、なんで負けちゃったのよーッ！{br}もー、だからけちけちしないでＧＭ買い足{br}しておけば良かったのにーッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Master, why'd you have to go and looose!? Jeez, you should've quit being so stingy and bought some more GMs!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ちっ、しくじった。",
-  "en": "",
-  "status": "todo",
+  "en": "Tch. I blew it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "ま、こんなもんかな。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's about what I expected.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "ほらな、ムカつくだろ？偉そうなこと言った{br}割りには、大したことねェな、お前も。",
-  "en": "",
-  "status": "todo",
+  "en": "See? Pisses you off, right? After all that big talk, you're not so hot yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "悲しいぜ……。{br}おれもキーベと同じレベルってことかよ。",
-  "en": "",
-  "status": "todo",
+  "en": "That's just sad...{br}So I'm on the same level as Keebe.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "なにぃっ！そーゆーこと言うか、お前！",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? You're really gonna go there!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "怒った？",
-  "en": "",
-  "status": "todo",
+  "en": "You mad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "見てろ！今度、強ェエＧＭ買ってきて、叩き{br}のめしてやるからよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Just you watch! Next time I'm gonna buy some damn strong GMs and beat you flat!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, you're so strong! You know, it's only when you're playing GMD that you seem dependable. You looked cool out there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "育ちの良いマルコ",
   "jp": "いや、まいりました。あなたなかなかやる{br}じゃありませんか。",
-  "en": "",
-  "status": "todo",
+  "en": "My, I am beaten. You are really rather good, are you not?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ところで、イズルってデュエリスト知らない{br}か？",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, you know a duelist named Izuru?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "育ちの良いマルコ",
   "jp": "知ってる訳ないじゃありませんか。",
-  "en": "",
-  "status": "todo",
+  "en": "How could I possibly know him, I ask you?",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "誰だ？",
-  "en": "",
-  "status": "todo",
+  "en": "Who is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "ハッハーッ！　やっぱりそこにいたか。{br}『精霊王』への手がかりが見つかった。{br}今からメールを送るからチェックしてくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "HA-HAAA! Knew I'd find you there! Got you a lead on the 'Spirit King.' I'm sending you mail right now, so check it, YO!",
+  "status": "done",
   "notes": ""
  }
 ]

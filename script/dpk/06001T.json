@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……ＩＤは大丈夫だ。{br}これで安心して家に帰って来られるな。",
-  "en": "",
-  "status": "todo",
+  "en": "...The ID works fine.{br}Now I can come home without worrying.",
+  "status": "done",
   "notes": ""
  }
 ]

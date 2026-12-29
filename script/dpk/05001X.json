@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "　",
   "jp": "このバージョンのＣＤＲＯＭで遊べるのは{br}ここまでです。",
-  "en": "",
-  "status": "todo",
+  "en": "This is as far as you can play in this version of the CD-ROM.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
   "jp": "ソフトリセットでタイトル画面に戻ります。{br}Ｌ、Ｒボタン４つ全てと、セレクトボタン・{br}スタートボタンを同時に押して下さい。",
-  "en": "",
-  "status": "todo",
+  "en": "A soft reset will return you to the title screen. Press all four L and R buttons, SELECT and START at the same time.",
+  "status": "done",
   "notes": ""
  }
 ]

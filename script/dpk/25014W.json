@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "やったね！　でも、勝ったからって舞い{br}上がっちゃダメよ。{br}『勝って兜の緒を締めよ』って言うでしょ。{br}次もこの調子で行こうね。",
-  "en": "",
-  "status": "todo",
+  "en": "You did it! But don't let it go to your head. 'Never rest on your laurels,' as they say. Let's keep this up next time, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス！　思い知らせてくれるんじゃ{br}なかったの？",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Weren't you gonna make me regret it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "ぬうっ！　無念だ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Nngh! Curses...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "決勝リーグ勝利、おめでとうございます。{br}では、次の試合までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on your victory in the final league. Please wait until your next match.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "見事な戦いぶりだったな……。",
-  "en": "",
-  "status": "todo",
+  "en": "An impressive fight...",
+  "status": "done",
   "notes": ""
  }
 ]

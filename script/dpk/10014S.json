@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "強気のゾーグ",
   "jp": "君かい？{br}『精霊王』使いを捜しているって言うのは？",
-  "en": "",
-  "status": "todo",
+  "en": "So it's you, is it? The fellow looking for someone who uses a 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "まさか、『精霊王』を持っているのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Don't tell me you've got a 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "強気のゾーグ",
   "jp": "ハハハ、まさかもなにも……。{br}まあ、私の『精霊王』をぜひ見たいと言うの{br}なら、見せてあげないこともないがね。",
-  "en": "",
-  "status": "todo",
+  "en": "Ha ha ha! Why so surprised, my good man? Well, if you simply must see my 'Spirit King,' I might be persuaded to show you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺と勝負してみないか。{br}アンタの『精霊王』を賭けて。",
-  "en": "",
-  "status": "todo",
+  "en": "How about a match with me?{br}With your 'Spirit King' on the line.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "強気のゾーグ",
   "jp": "ハハハ、君は何を賭けると言うんだい。{br}私の『精霊王』と張り合おうというんだ。{br}クズなＧＭだったら願い下げだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Ha ha ha! And what will you stake?{br}It has to rival my 'Spirit King.'{br}I won't stoop to playing for junk.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺が賭けるのは『精霊王』だ。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm staking a 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "強気のゾーグ",
   "jp": "なにいっ！{br}ホントに本物の『精霊王』なんだろうな！？{br}バッタモンだったりしたら承知しない{br}からな！",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? It had better be a real, genuine 'Spirit King'! If it's some knockoff, I shall not stand for it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}寂しくなかったあ？　なんでも言ってね。{br}私はあなたのなすがまま、思うがママ、{br}右手が恋人、左手は愛人……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See! Weren't you lonely? Just say the word! I'm yours to do with as you please. Right hand's your lover, left hand's your mistress...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ああっ、これってもしかして{br}モニター越しの、愛？{br}なんちゃってね、もー。{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, could this be... love, through a monitor? Just kidding, tee-hee!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "さっすが、マスター！{br}このタコッ、おととい来やがれっ！{br}て感じよねえー。{br}やる！　やるー！",
-  "en": "",
-  "status": "todo",
+  "en": "That's my Master!{br}It's like, 'Get lost, blockhead, and don't come back!' Right? You're good! Sooo good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "いいだろう。負けは負けだ。",
-  "en": "",
-  "status": "todo",
+  "en": "All right. A loss is a loss.",
+  "status": "done",
   "notes": ""
  }
 ]

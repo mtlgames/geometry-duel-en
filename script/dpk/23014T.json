@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "ああ、また逢いに来てくれたのかい！",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, so you have come to see me once more!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ダメだこいつ……",
-  "en": "",
-  "status": "todo",
+  "en": "This guy's hopeless...",
+  "status": "done",
   "notes": ""
  }
 ]

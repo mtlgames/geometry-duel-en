@@ -6,8 +6,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ５",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 5",
+  "status": "done",
   "notes": "",
   "ptr": [
    301164
@@ -20,8 +20,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ４",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 4",
+  "status": "done",
   "notes": "",
   "ptr": [
    301160
@@ -34,8 +34,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ３",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 3",
+  "status": "done",
   "notes": "",
   "ptr": [
    301156
@@ -48,8 +48,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ２",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 2",
+  "status": "done",
   "notes": "",
   "ptr": [
    301152
@@ -62,8 +62,8 @@
   "box": "deck_default",
   "speaker": "",
   "jp": "デッキ１",
-  "en": "",
-  "status": "todo",
+  "en": "Deck 1",
+  "status": "done",
   "notes": "",
   "ptr": [
    301148
@@ -2747,8 +2747,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "２Ｐマスター",
-  "en": "",
-  "status": "todo",
+  "en": "2P Master",
+  "status": "done",
   "notes": "",
   "ptr": [
    382512
@@ -2761,8 +2761,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "神童",
-  "en": "",
-  "status": "todo",
+  "en": "Godchild",
+  "status": "done",
   "notes": "",
   "ptr": [
    382508
@@ -2775,8 +2775,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "真精霊王",
-  "en": "",
-  "status": "todo",
+  "en": "True Spirit King",
+  "status": "done",
   "notes": "",
   "ptr": [
    382504
@@ -2789,8 +2789,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "フライイーター",
-  "en": "",
-  "status": "todo",
+  "en": "Fly Eater",
+  "status": "done",
   "notes": "",
   "ptr": [
    382500
@@ -2803,8 +2803,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "バスターローズ",
-  "en": "",
-  "status": "todo",
+  "en": "Buster Rose",
+  "status": "done",
   "notes": "",
   "ptr": [
    382496
@@ -2817,8 +2817,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ホイールフラワー",
-  "en": "",
-  "status": "todo",
+  "en": "Wheel Flower",
+  "status": "done",
   "notes": "",
   "ptr": [
    382492
@@ -2831,8 +2831,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "サンダーブラッサム",
-  "en": "",
-  "status": "todo",
+  "en": "Thunder Blossom",
+  "status": "done",
   "notes": "",
   "ptr": [
    382488
@@ -2845,8 +2845,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "エネルギーブースター",
-  "en": "",
-  "status": "todo",
+  "en": "Energy Booster",
+  "status": "done",
   "notes": "",
   "ptr": [
    382484
@@ -2859,8 +2859,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザースポアー",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Spore",
+  "status": "done",
   "notes": "",
   "ptr": [
    382480
@@ -2873,8 +2873,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ダンシンググランド",
-  "en": "",
-  "status": "todo",
+  "en": "Dancing Ground",
+  "status": "done",
   "notes": "",
   "ptr": [
    382476
@@ -2887,8 +2887,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ワイプアウトフラワー",
-  "en": "",
-  "status": "todo",
+  "en": "Wipeout Flower",
+  "status": "done",
   "notes": "",
   "ptr": [
    382472
@@ -2901,8 +2901,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウェーブフラワー",
-  "en": "",
-  "status": "todo",
+  "en": "Wave Flower",
+  "status": "done",
   "notes": "",
   "ptr": [
    382468
@@ -2915,8 +2915,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マグマジャグジー",
-  "en": "",
-  "status": "todo",
+  "en": "Magma Jacuzzi",
+  "status": "done",
   "notes": "",
   "ptr": [
    382464
@@ -2929,8 +2929,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "オプションアーム",
-  "en": "",
-  "status": "todo",
+  "en": "Option Arm",
+  "status": "done",
   "notes": "",
   "ptr": [
    382460
@@ -2943,8 +2943,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ファイアーシード",
-  "en": "",
-  "status": "todo",
+  "en": "Fire Seed",
+  "status": "done",
   "notes": "",
   "ptr": [
    382456
@@ -2957,8 +2957,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザーハーブ",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Herb",
+  "status": "done",
   "notes": "",
   "ptr": [
    382452
@@ -2971,8 +2971,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スーパーノヴァ",
-  "en": "",
-  "status": "todo",
+  "en": "Supernova",
+  "status": "done",
   "notes": "",
   "ptr": [
    382448
@@ -2985,8 +2985,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アブストラクター",
-  "en": "",
-  "status": "todo",
+  "en": "Abstractor",
+  "status": "done",
   "notes": "",
   "ptr": [
    382444
@@ -2999,8 +2999,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "精霊王・レーザー",
-  "en": "",
-  "status": "todo",
+  "en": "Spirit King: Laser",
+  "status": "done",
   "notes": "",
   "ptr": [
    382440
@@ -3013,8 +3013,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ダミーターゲット",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy Target",
+  "status": "done",
   "notes": "",
   "ptr": [
    382436
@@ -3027,8 +3027,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アトミックシード",
-  "en": "",
-  "status": "todo",
+  "en": "Atomic Seed",
+  "status": "done",
   "notes": "",
   "ptr": [
    382432
@@ -3041,8 +3041,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ビクトリーピーコック",
-  "en": "",
-  "status": "todo",
+  "en": "Victory Peacock",
+  "status": "done",
   "notes": "",
   "ptr": [
    382428
@@ -3055,8 +3055,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "カースクック",
-  "en": "",
-  "status": "todo",
+  "en": "Curse Cook",
+  "status": "done",
   "notes": "",
   "ptr": [
    382424
@@ -3069,8 +3069,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "パワーカプセルＡ",
-  "en": "",
-  "status": "todo",
+  "en": "Power Capsule A",
+  "status": "done",
   "notes": "",
   "ptr": [
    382420
@@ -3083,8 +3083,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "バッドアムレット",
-  "en": "",
-  "status": "todo",
+  "en": "Bad Amulet",
+  "status": "done",
   "notes": "",
   "ptr": [
    382416
@@ -3097,8 +3097,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "バスターカメレオン",
-  "en": "",
-  "status": "todo",
+  "en": "Buster Chameleon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382412
@@ -3111,8 +3111,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ダミーリザード",
-  "en": "",
-  "status": "todo",
+  "en": "Dummy Lizard",
+  "status": "done",
   "notes": "",
   "ptr": [
    382408
@@ -3125,8 +3125,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マンティス",
-  "en": "",
-  "status": "todo",
+  "en": "Mantis",
+  "status": "done",
   "notes": "",
   "ptr": [
    382404
@@ -3139,8 +3139,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "フィッシュヘッド",
-  "en": "",
-  "status": "todo",
+  "en": "Fishhead",
+  "status": "done",
   "notes": "",
   "ptr": [
    382400
@@ -3153,8 +3153,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "パワーカプセルＢ",
-  "en": "",
-  "status": "todo",
+  "en": "Power Capsule B",
+  "status": "done",
   "notes": "",
   "ptr": [
    382396
@@ -3167,8 +3167,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザープラント",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Plant",
+  "status": "done",
   "notes": "",
   "ptr": [
    382392
@@ -3181,8 +3181,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "パワーカプセルＣ",
-  "en": "",
-  "status": "todo",
+  "en": "Power Capsule C",
+  "status": "done",
   "notes": "",
   "ptr": [
    382388
@@ -3195,8 +3195,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ホーンギガント",
-  "en": "",
-  "status": "todo",
+  "en": "Horn Gigant",
+  "status": "done",
   "notes": "",
   "ptr": [
    382384
@@ -3209,8 +3209,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ライトセイバー",
-  "en": "",
-  "status": "todo",
+  "en": "Light Saber",
+  "status": "done",
   "notes": "",
   "ptr": [
    382380
@@ -3223,8 +3223,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "メテオストライカー",
-  "en": "",
-  "status": "todo",
+  "en": "Meteor Striker",
+  "status": "done",
   "notes": "",
   "ptr": [
    382376
@@ -3237,8 +3237,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マッドリザード",
-  "en": "",
-  "status": "todo",
+  "en": "Mad Lizard",
+  "status": "done",
   "notes": "",
   "ptr": [
    382372
@@ -3251,8 +3251,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ビーストグレネード",
-  "en": "",
-  "status": "todo",
+  "en": "Beast Grenade",
+  "status": "done",
   "notes": "",
   "ptr": [
    382368
@@ -3265,8 +3265,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "カオスバブル",
-  "en": "",
-  "status": "todo",
+  "en": "Chaos Bubble",
+  "status": "done",
   "notes": "",
   "ptr": [
    382364
@@ -3279,8 +3279,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グランドウィップ",
-  "en": "",
-  "status": "todo",
+  "en": "Ground Whip",
+  "status": "done",
   "notes": "",
   "ptr": [
    382360
@@ -3293,8 +3293,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マンタレイ",
-  "en": "",
-  "status": "todo",
+  "en": "Manta Ray",
+  "status": "done",
   "notes": "",
   "ptr": [
    382356
@@ -3307,8 +3307,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザーキング",
-  "en": "",
-  "status": "todo",
+  "en": "Laser King",
+  "status": "done",
   "notes": "",
   "ptr": [
    382352
@@ -3321,8 +3321,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ツインヘッドパルサー",
-  "en": "",
-  "status": "todo",
+  "en": "Twin-Head Pulsar",
+  "status": "done",
   "notes": "",
   "ptr": [
    382348
@@ -3335,8 +3335,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マッドスコーピオン",
-  "en": "",
-  "status": "todo",
+  "en": "Mad Scorpion",
+  "status": "done",
   "notes": "",
   "ptr": [
    382344
@@ -3349,8 +3349,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ヒュージタートル",
-  "en": "",
-  "status": "todo",
+  "en": "Huge Turtle",
+  "status": "done",
   "notes": "",
   "ptr": [
    382340
@@ -3363,8 +3363,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "高慢の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Pride",
+  "status": "done",
   "notes": "",
   "ptr": [
    382336
@@ -3377,8 +3377,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ドラゴンマスター",
-  "en": "",
-  "status": "todo",
+  "en": "Dragon Master",
+  "status": "done",
   "notes": "",
   "ptr": [
    382332
@@ -3391,8 +3391,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グランドディバイダー",
-  "en": "",
-  "status": "todo",
+  "en": "Ground Divider",
+  "status": "done",
   "notes": "",
   "ptr": [
    382328
@@ -3405,8 +3405,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "大食の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Gluttony",
+  "status": "done",
   "notes": "",
   "ptr": [
    382324
@@ -3419,8 +3419,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザードラゴン",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Dragon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382320
@@ -3433,8 +3433,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マグマビートル",
-  "en": "",
-  "status": "todo",
+  "en": "Magma Beetle",
+  "status": "done",
   "notes": "",
   "ptr": [
    382316
@@ -3447,8 +3447,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザースプレッド",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Spread",
+  "status": "done",
   "notes": "",
   "ptr": [
    382312
@@ -3461,8 +3461,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "エレクトリックマウス",
-  "en": "",
-  "status": "todo",
+  "en": "Electric Mouse",
+  "status": "done",
   "notes": "",
   "ptr": [
    382308
@@ -3475,8 +3475,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ガンナービートル",
-  "en": "",
-  "status": "todo",
+  "en": "Gunner Beetle",
+  "status": "done",
   "notes": "",
   "ptr": [
    382304
@@ -3489,8 +3489,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ポーションストーム",
-  "en": "",
-  "status": "todo",
+  "en": "Potion Storm",
+  "status": "done",
   "notes": "",
   "ptr": [
    382300
@@ -3503,8 +3503,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "オーガニックレーザー",
-  "en": "",
-  "status": "todo",
+  "en": "Organic Laser",
+  "status": "done",
   "notes": "",
   "ptr": [
    382296
@@ -3517,8 +3517,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グリード",
-  "en": "",
-  "status": "todo",
+  "en": "Greed",
+  "status": "done",
   "notes": "",
   "ptr": [
    382292
@@ -3531,8 +3531,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザーストーム",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Storm",
+  "status": "done",
   "notes": "",
   "ptr": [
    382288
@@ -3545,8 +3545,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "リビングガトリング",
-  "en": "",
-  "status": "todo",
+  "en": "Living Gatling",
+  "status": "done",
   "notes": "",
   "ptr": [
    382284
@@ -3559,8 +3559,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "オーガニックサンダー",
-  "en": "",
-  "status": "todo",
+  "en": "Organic Thunder",
+  "status": "done",
   "notes": "",
   "ptr": [
    382280
@@ -3573,8 +3573,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "コンバートレーザー",
-  "en": "",
-  "status": "todo",
+  "en": "Convert Laser",
+  "status": "done",
   "notes": "",
   "ptr": [
    382276
@@ -3587,8 +3587,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "カオスアトラクター",
-  "en": "",
-  "status": "todo",
+  "en": "Chaos Attractor",
+  "status": "done",
   "notes": "",
   "ptr": [
    382272
@@ -3601,8 +3601,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ブラッドレイン",
-  "en": "",
-  "status": "todo",
+  "en": "Blood Rain",
+  "status": "done",
   "notes": "",
   "ptr": [
    382268
@@ -3615,8 +3615,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "溶解液",
-  "en": "",
-  "status": "todo",
+  "en": "Solvent",
+  "status": "done",
   "notes": "",
   "ptr": [
    382264
@@ -3629,8 +3629,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アドバンスポーション",
-  "en": "",
-  "status": "todo",
+  "en": "Advanced Potion",
+  "status": "done",
   "notes": "",
   "ptr": [
    382260
@@ -3643,8 +3643,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ポーション",
-  "en": "",
-  "status": "todo",
+  "en": "Potion",
+  "status": "done",
   "notes": "",
   "ptr": [
    382256
@@ -3657,8 +3657,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "エリクサーストーム",
-  "en": "",
-  "status": "todo",
+  "en": "Elixir Storm",
+  "status": "done",
   "notes": "",
   "ptr": [
    382252
@@ -3671,8 +3671,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "プロテクションネオン",
-  "en": "",
-  "status": "todo",
+  "en": "Protection Neon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382248
@@ -3685,8 +3685,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "腐食増進機",
-  "en": "",
-  "status": "todo",
+  "en": "Corrosion Booster",
+  "status": "done",
   "notes": "",
   "ptr": [
    382244
@@ -3699,8 +3699,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "精霊王・ドラッグ",
-  "en": "",
-  "status": "todo",
+  "en": "Spirit King: Drug",
+  "status": "done",
   "notes": "",
   "ptr": [
    382240
@@ -3713,8 +3713,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "プリーストアイ",
-  "en": "",
-  "status": "todo",
+  "en": "Priest Eye",
+  "status": "done",
   "notes": "",
   "ptr": [
    382236
@@ -3727,8 +3727,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ディバインプロテクト",
-  "en": "",
-  "status": "todo",
+  "en": "Divine Protection",
+  "status": "done",
   "notes": "",
   "ptr": [
    382232
@@ -3741,8 +3741,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "プラントアタッカー",
-  "en": "",
-  "status": "todo",
+  "en": "Plant Attacker",
+  "status": "done",
   "notes": "",
   "ptr": [
    382228
@@ -3755,8 +3755,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "リカバリーミート",
-  "en": "",
-  "status": "todo",
+  "en": "Recovery Meat",
+  "status": "done",
   "notes": "",
   "ptr": [
    382224
@@ -3769,8 +3769,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "バッドディスティニー",
-  "en": "",
-  "status": "todo",
+  "en": "Bad Destiny",
+  "status": "done",
   "notes": "",
   "ptr": [
    382220
@@ -3783,8 +3783,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ストロング",
-  "en": "",
-  "status": "todo",
+  "en": "Strong",
+  "status": "done",
   "notes": "",
   "ptr": [
    382216
@@ -3797,8 +3797,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "パワーエッグ",
-  "en": "",
-  "status": "todo",
+  "en": "Power Egg",
+  "status": "done",
   "notes": "",
   "ptr": [
    382212
@@ -3811,8 +3811,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ポイズンバルブ",
-  "en": "",
-  "status": "todo",
+  "en": "Poison Bulb",
+  "status": "done",
   "notes": "",
   "ptr": [
    382208
@@ -3825,8 +3825,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "パワーミート",
-  "en": "",
-  "status": "todo",
+  "en": "Power Meat",
+  "status": "done",
   "notes": "",
   "ptr": [
    382204
@@ -3839,8 +3839,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ドーピング",
-  "en": "",
-  "status": "todo",
+  "en": "Doping",
+  "status": "done",
   "notes": "",
   "ptr": [
    382200
@@ -3853,8 +3853,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ポイズンフィッシュ",
-  "en": "",
-  "status": "todo",
+  "en": "Poison Fish",
+  "status": "done",
   "notes": "",
   "ptr": [
    382196
@@ -3867,8 +3867,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ドラッグプラント",
-  "en": "",
-  "status": "todo",
+  "en": "Drug Plant",
+  "status": "done",
   "notes": "",
   "ptr": [
    382192
@@ -3881,8 +3881,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "バイオタンク",
-  "en": "",
-  "status": "todo",
+  "en": "Bio Tank",
+  "status": "done",
   "notes": "",
   "ptr": [
    382188
@@ -3895,8 +3895,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ライトニングロッド",
-  "en": "",
-  "status": "todo",
+  "en": "Lightning Rod",
+  "status": "done",
   "notes": "",
   "ptr": [
    382184
@@ -3909,8 +3909,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "嫉妬の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Envy",
+  "status": "done",
   "notes": "",
   "ptr": [
    382180
@@ -3923,8 +3923,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "サーキットゾンビ",
-  "en": "",
-  "status": "todo",
+  "en": "Circuit Zombie",
+  "status": "done",
   "notes": "",
   "ptr": [
    382176
@@ -3937,8 +3937,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ブルースウィング",
-  "en": "",
-  "status": "todo",
+  "en": "Blue Swing",
+  "status": "done",
   "notes": "",
   "ptr": [
    382172
@@ -3951,8 +3951,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ホッパー",
-  "en": "",
-  "status": "todo",
+  "en": "Hopper",
+  "status": "done",
   "notes": "",
   "ptr": [
    382168
@@ -3965,8 +3965,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "フライ",
-  "en": "",
-  "status": "todo",
+  "en": "Fly",
+  "status": "done",
   "notes": "",
   "ptr": [
    382164
@@ -3979,8 +3979,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ローズ",
-  "en": "",
-  "status": "todo",
+  "en": "Rose",
+  "status": "done",
   "notes": "",
   "ptr": [
    382160
@@ -3993,8 +3993,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ロードオブドラッグ",
-  "en": "",
-  "status": "todo",
+  "en": "Lord of Drug",
+  "status": "done",
   "notes": "",
   "ptr": [
    382156
@@ -4007,8 +4007,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "憤怒の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Wrath",
+  "status": "done",
   "notes": "",
   "ptr": [
    382152
@@ -4021,8 +4021,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ホラーフロムビヨンド",
-  "en": "",
-  "status": "todo",
+  "en": "Horror from Beyond",
+  "status": "done",
   "notes": "",
   "ptr": [
    382148
@@ -4035,8 +4035,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ドラッグデーモン",
-  "en": "",
-  "status": "todo",
+  "en": "Drug Demon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382144
@@ -4049,8 +4049,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マッドラバー",
-  "en": "",
-  "status": "todo",
+  "en": "Mad Lover",
+  "status": "done",
   "notes": "",
   "ptr": [
    382140
@@ -4063,8 +4063,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "バケットドッグ",
-  "en": "",
-  "status": "todo",
+  "en": "Bucket Dog",
+  "status": "done",
   "notes": "",
   "ptr": [
    382136
@@ -4077,8 +4077,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ユニコーンデコイ",
-  "en": "",
-  "status": "todo",
+  "en": "Unicorn Decoy",
+  "status": "done",
   "notes": "",
   "ptr": [
    382132
@@ -4091,8 +4091,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スイングスラッグ",
-  "en": "",
-  "status": "todo",
+  "en": "Swing Slug",
+  "status": "done",
   "notes": "",
   "ptr": [
    382128
@@ -4105,8 +4105,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "オーガニックボート",
-  "en": "",
-  "status": "todo",
+  "en": "Organic Boat",
+  "status": "done",
   "notes": "",
   "ptr": [
    382124
@@ -4119,8 +4119,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アビス・イグジスト",
-  "en": "",
-  "status": "todo",
+  "en": "Abyss Exist",
+  "status": "done",
   "notes": "",
   "ptr": [
    382120
@@ -4133,8 +4133,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セイレーンスプレッド",
-  "en": "",
-  "status": "todo",
+  "en": "Siren Spread",
+  "status": "done",
   "notes": "",
   "ptr": [
    382116
@@ -4147,8 +4147,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "オーガニックデコイ",
-  "en": "",
-  "status": "todo",
+  "en": "Organic Decoy",
+  "status": "done",
   "notes": "",
   "ptr": [
    382112
@@ -4161,8 +4161,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グロースサーペント",
-  "en": "",
-  "status": "todo",
+  "en": "Growth Serpent",
+  "status": "done",
   "notes": "",
   "ptr": [
    382108
@@ -4175,8 +4175,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "カースドウイング",
-  "en": "",
-  "status": "todo",
+  "en": "Cursed Wing",
+  "status": "done",
   "notes": "",
   "ptr": [
    382104
@@ -4189,8 +4189,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "対地ロケット",
-  "en": "",
-  "status": "todo",
+  "en": "Anti-Ground Rocket",
+  "status": "done",
   "notes": "",
   "ptr": [
    382100
@@ -4203,8 +4203,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "分解スプレー",
-  "en": "",
-  "status": "todo",
+  "en": "Dissolving Spray",
+  "status": "done",
   "notes": "",
   "ptr": [
    382096
@@ -4217,8 +4217,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミッククラッシュ",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Crush",
+  "status": "done",
   "notes": "",
   "ptr": [
    382092
@@ -4231,8 +4231,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "エナジーオイル",
-  "en": "",
-  "status": "todo",
+  "en": "Energy Oil",
+  "status": "done",
   "notes": "",
   "ptr": [
    382088
@@ -4245,8 +4245,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "サンダーキャノン",
-  "en": "",
-  "status": "todo",
+  "en": "Thunder Cannon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382084
@@ -4259,8 +4259,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "モスキート",
-  "en": "",
-  "status": "todo",
+  "en": "Mosquito",
+  "status": "done",
   "notes": "",
   "ptr": [
    382080
@@ -4273,8 +4273,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "エイティーリング",
-  "en": "",
-  "status": "todo",
+  "en": "Eighty Ring",
+  "status": "done",
   "notes": "",
   "ptr": [
    382076
@@ -4287,8 +4287,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スプリンクラー",
-  "en": "",
-  "status": "todo",
+  "en": "Sprinkler",
+  "status": "done",
   "notes": "",
   "ptr": [
    382072
@@ -4301,8 +4301,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "対ＣＰミサイル",
-  "en": "",
-  "status": "todo",
+  "en": "Anti-CP Missile",
+  "status": "done",
   "notes": "",
   "ptr": [
    382068
@@ -4315,8 +4315,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "プラズマキャノン",
-  "en": "",
-  "status": "todo",
+  "en": "Plasma Cannon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382064
@@ -4329,8 +4329,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ジェノサイドミサイル",
-  "en": "",
-  "status": "todo",
+  "en": "Genocide Missile",
+  "status": "done",
   "notes": "",
   "ptr": [
    382060
@@ -4343,8 +4343,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "細胞分解砲",
-  "en": "",
-  "status": "todo",
+  "en": "Cell Disruptor",
+  "status": "done",
   "notes": "",
   "ptr": [
    382056
@@ -4357,8 +4357,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ラピットシュート",
-  "en": "",
-  "status": "todo",
+  "en": "Rapid Shoot",
+  "status": "done",
   "notes": "",
   "ptr": [
    382052
@@ -4371,8 +4371,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ＡＴＴチューナーｖ２",
-  "en": "",
-  "status": "todo",
+  "en": "ATT Tuner v2",
+  "status": "done",
   "notes": "",
   "ptr": [
    382048
@@ -4385,8 +4385,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザー支援装置",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Support Unit",
+  "status": "done",
   "notes": "",
   "ptr": [
    382044
@@ -4399,8 +4399,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "精霊王・ウイルス",
-  "en": "",
-  "status": "todo",
+  "en": "Spirit King: Virus",
+  "status": "done",
   "notes": "",
   "ptr": [
    382040
@@ -4413,8 +4413,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウイルスプラント",
-  "en": "",
-  "status": "todo",
+  "en": "Virus Plant",
+  "status": "done",
   "notes": "",
   "ptr": [
    382036
@@ -4427,8 +4427,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スーパーバグ",
-  "en": "",
-  "status": "todo",
+  "en": "Super Bug",
+  "status": "done",
   "notes": "",
   "ptr": [
    382032
@@ -4441,8 +4441,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウェイト",
-  "en": "",
-  "status": "todo",
+  "en": "Weight",
+  "status": "done",
   "notes": "",
   "ptr": [
    382028
@@ -4455,8 +4455,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウイルスキャノン",
-  "en": "",
-  "status": "todo",
+  "en": "Virus Cannon",
+  "status": "done",
   "notes": "",
   "ptr": [
    382024
@@ -4469,8 +4469,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ＡＴＴバグ",
-  "en": "",
-  "status": "todo",
+  "en": "ATT Bug",
+  "status": "done",
   "notes": "",
   "ptr": [
    382020
@@ -4483,8 +4483,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ＡＴＴチューナー",
-  "en": "",
-  "status": "todo",
+  "en": "ATT Tuner",
+  "status": "done",
   "notes": "",
   "ptr": [
    382016
@@ -4497,8 +4497,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マルチバグ",
-  "en": "",
-  "status": "todo",
+  "en": "Multi-Bug",
+  "status": "done",
   "notes": "",
   "ptr": [
    382012
@@ -4511,8 +4511,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ＭＨＰチューナーｖ２",
-  "en": "",
-  "status": "todo",
+  "en": "MHP Tuner v2",
+  "status": "done",
   "notes": "",
   "ptr": [
    382008
@@ -4525,8 +4525,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ＭＨＰチューナー",
-  "en": "",
-  "status": "todo",
+  "en": "MHP Tuner",
+  "status": "done",
   "notes": "",
   "ptr": [
    382004
@@ -4539,8 +4539,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "マルチプラント",
-  "en": "",
-  "status": "todo",
+  "en": "Multi-Plant",
+  "status": "done",
   "notes": "",
   "ptr": [
    382000
@@ -4553,8 +4553,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ハイパーＡＴＴバグ",
-  "en": "",
-  "status": "todo",
+  "en": "Hyper ATT Bug",
+  "status": "done",
   "notes": "",
   "ptr": [
    381996
@@ -4567,8 +4567,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ドラッグイーター",
-  "en": "",
-  "status": "todo",
+  "en": "Drug Eater",
+  "status": "done",
   "notes": "",
   "ptr": [
    381992
@@ -4581,8 +4581,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウイルスパンター",
-  "en": "",
-  "status": "todo",
+  "en": "Virus Panther",
+  "status": "done",
   "notes": "",
   "ptr": [
    381988
@@ -4595,8 +4595,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アルティマベース",
-  "en": "",
-  "status": "todo",
+  "en": "Ultima Base",
+  "status": "done",
   "notes": "",
   "ptr": [
    381984
@@ -4609,8 +4609,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "サクリファイスガン",
-  "en": "",
-  "status": "todo",
+  "en": "Sacrifice Gun",
+  "status": "done",
   "notes": "",
   "ptr": [
    381980
@@ -4623,8 +4623,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "強欲の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Greed",
+  "status": "done",
   "notes": "",
   "ptr": [
    381976
@@ -4637,8 +4637,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "サーベルウイング",
-  "en": "",
-  "status": "todo",
+  "en": "Saber Wing",
+  "status": "done",
   "notes": "",
   "ptr": [
    381972
@@ -4651,8 +4651,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "フォトンバレル",
-  "en": "",
-  "status": "todo",
+  "en": "Photon Barrel",
+  "status": "done",
   "notes": "",
   "ptr": [
    381968
@@ -4665,8 +4665,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ツヴァイ・モトーリヒ",
-  "en": "",
-  "status": "todo",
+  "en": "Zweimotorig",
+  "status": "done",
   "notes": "",
   "ptr": [
    381964
@@ -4679,8 +4679,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "クランクウェブ",
-  "en": "",
-  "status": "todo",
+  "en": "Crank Web",
+  "status": "done",
   "notes": "",
   "ptr": [
    381960
@@ -4693,8 +4693,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ナハトイエーガー",
-  "en": "",
-  "status": "todo",
+  "en": "Nachtjaeger",
+  "status": "done",
   "notes": "",
   "ptr": [
    381956
@@ -4707,8 +4707,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウイルスマスター",
-  "en": "",
-  "status": "todo",
+  "en": "Virus Master",
+  "status": "done",
   "notes": "",
   "ptr": [
    381952
@@ -4721,8 +4721,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スカイシャーク６２",
-  "en": "",
-  "status": "todo",
+  "en": "Sky Shark 62",
+  "status": "done",
   "notes": "",
   "ptr": [
    381948
@@ -4735,8 +4735,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウイルスタンク",
-  "en": "",
-  "status": "todo",
+  "en": "Virus Tank",
+  "status": "done",
   "notes": "",
   "ptr": [
    381944
@@ -4749,8 +4749,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ライトプレーン",
-  "en": "",
-  "status": "todo",
+  "en": "Light Plane",
+  "status": "done",
   "notes": "",
   "ptr": [
    381940
@@ -4763,8 +4763,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ヒュージプレーン",
-  "en": "",
-  "status": "todo",
+  "en": "Huge Plane",
+  "status": "done",
   "notes": "",
   "ptr": [
    381936
@@ -4777,8 +4777,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グラントタンク５８",
-  "en": "",
-  "status": "todo",
+  "en": "Grant Tank 58",
+  "status": "done",
   "notes": "",
   "ptr": [
    381932
@@ -4791,8 +4791,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グスタフ",
-  "en": "",
-  "status": "todo",
+  "en": "Gustav",
+  "status": "done",
   "notes": "",
   "ptr": [
    381928
@@ -4805,8 +4805,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ツインスライサー",
-  "en": "",
-  "status": "todo",
+  "en": "Twin Slicer",
+  "status": "done",
   "notes": "",
   "ptr": [
    381924
@@ -4819,8 +4819,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "シュタールザルク",
-  "en": "",
-  "status": "todo",
+  "en": "Stahlsarg",
+  "status": "done",
   "notes": "",
   "ptr": [
    381920
@@ -4833,8 +4833,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ウイルススナイパー",
-  "en": "",
-  "status": "todo",
+  "en": "Virus Sniper",
+  "status": "done",
   "notes": "",
   "ptr": [
    381916
@@ -4847,8 +4847,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "タイタニックキャノン",
-  "en": "",
-  "status": "todo",
+  "en": "Titanic Cannon",
+  "status": "done",
   "notes": "",
   "ptr": [
    381912
@@ -4861,8 +4861,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "肉欲の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Lust",
+  "status": "done",
   "notes": "",
   "ptr": [
    381908
@@ -4875,8 +4875,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ジャックポット",
-  "en": "",
-  "status": "todo",
+  "en": "Jackpot",
+  "status": "done",
   "notes": "",
   "ptr": [
    381904
@@ -4889,8 +4889,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レディオウェーブ",
-  "en": "",
-  "status": "todo",
+  "en": "Radio Wave",
+  "status": "done",
   "notes": "",
   "ptr": [
    381900
@@ -4903,8 +4903,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "リペアー",
-  "en": "",
-  "status": "todo",
+  "en": "Repair",
+  "status": "done",
   "notes": "",
   "ptr": [
    381896
@@ -4917,8 +4917,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スーパーリペアー",
-  "en": "",
-  "status": "todo",
+  "en": "Super Repair",
+  "status": "done",
   "notes": "",
   "ptr": [
    381892
@@ -4931,8 +4931,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "パワーウェーブ",
-  "en": "",
-  "status": "todo",
+  "en": "Power Wave",
+  "status": "done",
   "notes": "",
   "ptr": [
    381888
@@ -4945,8 +4945,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ツイスター",
-  "en": "",
-  "status": "todo",
+  "en": "Twister",
+  "status": "done",
   "notes": "",
   "ptr": [
    381884
@@ -4959,8 +4959,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ボルカノン",
-  "en": "",
-  "status": "todo",
+  "en": "Volcanon",
+  "status": "done",
   "notes": "",
   "ptr": [
    381880
@@ -4973,8 +4973,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックキャノン",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Cannon",
+  "status": "done",
   "notes": "",
   "ptr": [
    381876
@@ -4987,8 +4987,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "サークルダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "Circle Damage",
+  "status": "done",
   "notes": "",
   "ptr": [
    381872
@@ -5001,8 +5001,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ジャッジメント",
-  "en": "",
-  "status": "todo",
+  "en": "Judgment",
+  "status": "done",
   "notes": "",
   "ptr": [
    381868
@@ -5015,8 +5015,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アースクウェーク",
-  "en": "",
-  "status": "todo",
+  "en": "Earthquake",
+  "status": "done",
   "notes": "",
   "ptr": [
    381864
@@ -5029,8 +5029,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "対空砲",
-  "en": "",
-  "status": "todo",
+  "en": "Anti-Air Gun",
+  "status": "done",
   "notes": "",
   "ptr": [
    381860
@@ -5043,8 +5043,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "プラント分解砲",
-  "en": "",
-  "status": "todo",
+  "en": "Plant Disruptor",
+  "status": "done",
   "notes": "",
   "ptr": [
    381856
@@ -5057,8 +5057,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グレートディザスター",
-  "en": "",
-  "status": "todo",
+  "en": "Great Disaster",
+  "status": "done",
   "notes": "",
   "ptr": [
    381852
@@ -5071,8 +5071,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "レーザーアブソーバー",
-  "en": "",
-  "status": "todo",
+  "en": "Laser Absorber",
+  "status": "done",
   "notes": "",
   "ptr": [
    381848
@@ -5085,8 +5085,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックフォース",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Force",
+  "status": "done",
   "notes": "",
   "ptr": [
    381844
@@ -5099,8 +5099,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "精霊王・セラミック",
-  "en": "",
-  "status": "todo",
+  "en": "Spirit King: Ceramic",
+  "status": "done",
   "notes": "",
   "ptr": [
    381840
@@ -5113,8 +5113,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ピースアムレット",
-  "en": "",
-  "status": "todo",
+  "en": "Peace Amulet",
+  "status": "done",
   "notes": "",
   "ptr": [
    381836
@@ -5127,8 +5127,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックプラント",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Plant",
+  "status": "done",
   "notes": "",
   "ptr": [
    381832
@@ -5141,8 +5141,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックバリア",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Barrier",
+  "status": "done",
   "notes": "",
   "ptr": [
    381828
@@ -5155,8 +5155,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックシールドＡ",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Shield A",
+  "status": "done",
   "notes": "",
   "ptr": [
    381824
@@ -5169,8 +5169,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "カースアムレット",
-  "en": "",
-  "status": "todo",
+  "en": "Curse Amulet",
+  "status": "done",
   "notes": "",
   "ptr": [
    381820
@@ -5183,8 +5183,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ワクチンアムレット",
-  "en": "",
-  "status": "todo",
+  "en": "Vaccine Amulet",
+  "status": "done",
   "notes": "",
   "ptr": [
    381816
@@ -5197,8 +5197,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ディフェンサー",
-  "en": "",
-  "status": "todo",
+  "en": "Defender",
+  "status": "done",
   "notes": "",
   "ptr": [
    381812
@@ -5211,8 +5211,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックシールドＢ",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Shield B",
+  "status": "done",
   "notes": "",
   "ptr": [
    381808
@@ -5225,8 +5225,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "グランドクロス",
-  "en": "",
-  "status": "todo",
+  "en": "Grand Cross",
+  "status": "done",
   "notes": "",
   "ptr": [
    381804
@@ -5239,8 +5239,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ライト・ブレッシング",
-  "en": "",
-  "status": "todo",
+  "en": "Light Blessing",
+  "status": "done",
   "notes": "",
   "ptr": [
    381800
@@ -5253,8 +5253,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アルティマシールド",
-  "en": "",
-  "status": "todo",
+  "en": "Ultima Shield",
+  "status": "done",
   "notes": "",
   "ptr": [
    381796
@@ -5267,8 +5267,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アルティマフォース",
-  "en": "",
-  "status": "todo",
+  "en": "Ultima Force",
+  "status": "done",
   "notes": "",
   "ptr": [
    381792
@@ -5281,8 +5281,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アルティマバリア",
-  "en": "",
-  "status": "todo",
+  "en": "Ultima Barrier",
+  "status": "done",
   "notes": "",
   "ptr": [
    381788
@@ -5295,8 +5295,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "シュタールパンツァー",
-  "en": "",
-  "status": "todo",
+  "en": "Stahlpanzer",
+  "status": "done",
   "notes": "",
   "ptr": [
    381784
@@ -5309,8 +5309,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "怠惰の罪人",
-  "en": "",
-  "status": "todo",
+  "en": "Sinner of Sloth",
+  "status": "done",
   "notes": "",
   "ptr": [
    381780
@@ -5323,8 +5323,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ストーム",
-  "en": "",
-  "status": "todo",
+  "en": "Storm",
+  "status": "done",
   "notes": "",
   "ptr": [
    381776
@@ -5337,8 +5337,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ディフューズバレット",
-  "en": "",
-  "status": "todo",
+  "en": "Diffuse Bullet",
+  "status": "done",
   "notes": "",
   "ptr": [
    381772
@@ -5351,8 +5351,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ガードベースＣ",
-  "en": "",
-  "status": "todo",
+  "en": "Guard Base C",
+  "status": "done",
   "notes": "",
   "ptr": [
    381768
@@ -5365,8 +5365,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "精霊主・セラミック",
-  "en": "",
-  "status": "todo",
+  "en": "Spirit Lord: Ceramic",
+  "status": "done",
   "notes": "",
   "ptr": [
    381764
@@ -5379,8 +5379,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ガードベースＤ",
-  "en": "",
-  "status": "todo",
+  "en": "Guard Base D",
+  "status": "done",
   "notes": "",
   "ptr": [
    381760
@@ -5393,8 +5393,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "アタックベース",
-  "en": "",
-  "status": "todo",
+  "en": "Attack Base",
+  "status": "done",
   "notes": "",
   "ptr": [
    381756
@@ -5407,8 +5407,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックエンジェル",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Angel",
+  "status": "done",
   "notes": "",
   "ptr": [
    381752
@@ -5421,8 +5421,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ライトニングシミター",
-  "en": "",
-  "status": "todo",
+  "en": "Lightning Scimitar",
+  "status": "done",
   "notes": "",
   "ptr": [
    381748
@@ -5435,8 +5435,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックボール",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Ball",
+  "status": "done",
   "notes": "",
   "ptr": [
    381744
@@ -5449,8 +5449,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ガードベースＢ",
-  "en": "",
-  "status": "todo",
+  "en": "Guard Base B",
+  "status": "done",
   "notes": "",
   "ptr": [
    381740
@@ -5463,8 +5463,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スタンキャノン",
-  "en": "",
-  "status": "todo",
+  "en": "Stun Cannon",
+  "status": "done",
   "notes": "",
   "ptr": [
    381736
@@ -5477,8 +5477,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ガードベースＡ",
-  "en": "",
-  "status": "todo",
+  "en": "Guard Base A",
+  "status": "done",
   "notes": "",
   "ptr": [
    381732
@@ -5491,8 +5491,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セパレートミラージュ",
-  "en": "",
-  "status": "todo",
+  "en": "Separate Mirage",
+  "status": "done",
   "notes": "",
   "ptr": [
    381728
@@ -5505,8 +5505,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "スティールスクリュー",
-  "en": "",
-  "status": "todo",
+  "en": "Steel Screw",
+  "status": "done",
   "notes": "",
   "ptr": [
    381724
@@ -5519,8 +5519,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "テトラスフィアー",
-  "en": "",
-  "status": "todo",
+  "en": "Tetra Sphere",
+  "status": "done",
   "notes": "",
   "ptr": [
    381720
@@ -5533,8 +5533,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "クリスタルセプター",
-  "en": "",
-  "status": "todo",
+  "en": "Crystal Scepter",
+  "status": "done",
   "notes": "",
   "ptr": [
    381716
@@ -5547,8 +5547,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックガンナー",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Gunner",
+  "status": "done",
   "notes": "",
   "ptr": [
    381712
@@ -5561,8 +5561,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "セラミックナイト",
-  "en": "",
-  "status": "todo",
+  "en": "Ceramic Knight",
+  "status": "done",
   "notes": "",
   "ptr": [
    381708
@@ -5575,8 +5575,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "ノーブルジャッジ",
-  "en": "",
-  "status": "todo",
+  "en": "Noble Judge",
+  "status": "done",
   "notes": "",
   "ptr": [
    381704
@@ -5589,8 +5589,8 @@
   "box": "card_name",
   "speaker": "",
   "jp": "１Ｐマスター",
-  "en": "",
-  "status": "todo",
+  "en": "1P Master",
+  "status": "done",
   "notes": "",
   "ptr": [
    381700
@@ -5603,8 +5603,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブとプラントを破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys all Actives and Plants.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385812
@@ -5617,8 +5617,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "クリア－ボム",
-  "en": "",
-  "status": "todo",
+  "en": "Clear Bomb",
+  "status": "done",
   "notes": "",
   "ptr": [
    385808
@@ -5631,8 +5631,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全ての地上のアクティブに２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to all Actives on the Ground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385764
@@ -5645,8 +5645,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのレーザー属性アクティブのＨＰ＋４０",
-  "en": "",
-  "status": "todo",
+  "en": "All Laser Actives recover 40 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385752
@@ -5659,8 +5659,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに　　　　２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to 1 target and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385740
@@ -5673,8 +5673,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全ての地上のアクティブに４０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "40 damage to all Actives on the Ground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385728
@@ -5687,8 +5687,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "十字四方のアクティブに４０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "40 damage to Actives on all four sides.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385716
@@ -5701,8 +5701,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのレーザー属性アクティブのＨＰ＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "All Laser Actives recover 20 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385692
@@ -5715,8 +5715,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　毎ターン＋１０　　　ウイルス属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +10 every turn.{br}Attaches only to Virus GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385680
@@ -5729,8 +5729,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに　　　　８０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "80 damage to 1 target and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385668
@@ -5743,8 +5743,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するプラントを破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 target and all adjacent Plants.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385644
@@ -5757,8 +5757,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ－２０　　　　　　　セラミック属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP -20.{br}Attaches only to Ceramic GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385632
@@ -5771,8 +5771,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "３ターン後に付着対象の攻撃力＋６０",
-  "en": "",
-  "status": "todo",
+  "en": "After 3 turns, the target GM gets ATT +60.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385596
@@ -5785,8 +5785,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブの攻撃力　＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "ATT +10 for the target GM and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385584
@@ -5799,8 +5799,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ－１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP -10.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385548
@@ -5813,8 +5813,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の　攻撃力＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +20.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385464
@@ -5827,8 +5827,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "レーザーエネルギーを１放出",
-  "en": "",
-  "status": "todo",
+  "en": "Gives 1 Laser energy.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385452
@@ -5841,8 +5841,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の　攻撃力＋３０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +30.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385440
@@ -5855,8 +5855,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブのＨＰ　　＋４０",
-  "en": "",
-  "status": "todo",
+  "en": "1 target and all adjacent Actives recover 40 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385116
@@ -5869,8 +5869,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　４０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "40 damage to all Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385104,
@@ -5884,8 +5884,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのドラッグ属性以外のアクティブに　　２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to all Actives except Drug.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385056
@@ -5898,8 +5898,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385032,
@@ -5913,8 +5913,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全ての地上のアクティブのＨＰ＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "All Actives on the Ground recover 20 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385020
@@ -5927,8 +5927,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブを１体破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Active on the Ground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    385008
@@ -5941,8 +5941,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブの　ＨＰ＋４０",
-  "en": "",
-  "status": "todo",
+  "en": "All Actives recover 40 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384996
@@ -5955,8 +5955,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体の　　ＨＰ＋４０",
-  "en": "",
-  "status": "todo",
+  "en": "1 Active recovers 40 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384984
@@ -5969,8 +5969,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブのＨＰ　　＋８０",
-  "en": "",
-  "status": "todo",
+  "en": "1 target and all adjacent Actives recover 80 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384972
@@ -5983,8 +5983,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "相手側の全てのアクティブに３０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "30 damage to all enemy Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384924
@@ -5997,8 +5997,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "付加自己修復",
-  "en": "",
-  "status": "todo",
+  "en": "Added Self-Repair",
+  "status": "done",
   "notes": "",
   "ptr": [
    384908
@@ -6011,8 +6011,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＨＰ　　　毎ターン＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM recovers 10 HP every turn.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384876
@@ -6025,8 +6025,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象を２ターン後に破壊　　　　　　　ウイルス属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys the target GM after 2 turns.{br}Attaches only to Virus GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384864
@@ -6039,8 +6039,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　毎ターン＋２０　　　セラミック属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +20 every turn.{br}Attaches only to Ceramic GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384840
@@ -6053,8 +6053,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象に毎ターン　２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to the target GM every turn.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384828
@@ -6067,8 +6067,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "猛毒",
-  "en": "",
-  "status": "todo",
+  "en": "Deadly Poison",
+  "status": "done",
   "notes": "",
   "ptr": [
    384824
@@ -6081,8 +6081,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　毎ターン＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +10 every turn.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384816
@@ -6095,8 +6095,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ毎ターン＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +10 every turn.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384804
@@ -6109,8 +6109,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象に毎ターン　１０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "10 damage to the target GM every turn.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384792
@@ -6123,8 +6123,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "毒",
-  "en": "",
-  "status": "todo",
+  "en": "Poison",
+  "status": "done",
   "notes": "",
   "ptr": [
    384788
@@ -6137,8 +6137,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "ドラッグエネルギーを１放出",
-  "en": "",
-  "status": "todo",
+  "en": "Gives 1 Drug energy.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384780
@@ -6151,8 +6151,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのドラッグ属性アクティブに２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to all Drug Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384132
@@ -6165,8 +6165,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "セラミック属性アクティブ１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Ceramic Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384120
@@ -6179,8 +6179,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体のＨＰ　　＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "1 Active recovers 20 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384108
@@ -6193,8 +6193,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to 1 Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384096,
@@ -6209,8 +6209,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　１０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "10 damage to 1 Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384084
@@ -6223,8 +6223,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　８０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "80 damage to 1 Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384072
@@ -6237,8 +6237,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to all Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384060,
@@ -6252,8 +6252,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "セラミック属性プラント１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Ceramic Plant.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384048
@@ -6266,8 +6266,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体に　　４０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "40 damage to 1 Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384036,
@@ -6282,8 +6282,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　１００ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "100 damage to all Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384024
@@ -6296,8 +6296,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "ドラッグ属性アクティブ１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Drug Active.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384012
@@ -6310,8 +6310,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "空中のアクティブ１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Active in the Sky.",
+  "status": "done",
   "notes": "",
   "ptr": [
    384000,
@@ -6325,8 +6325,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +20.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383988,
@@ -6340,8 +6340,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ＋３０　　　　　　　レーザー属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +30.{br}Attaches only to Laser GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383976
@@ -6354,8 +6354,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブに　５０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "50 damage to all Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383952
@@ -6368,8 +6368,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "ウイルスエネルギーを１放出",
-  "en": "",
-  "status": "todo",
+  "en": "Gives 1 Virus energy.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383940
@@ -6382,8 +6382,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象を３ターン後に破壊　　　　　　　セラミック属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys the target GM after 3 turns.{br}Attaches only to Ceramic GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383928
@@ -6396,8 +6396,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象を２ターン後に破壊　　　　　　　空中のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys the target GM after 2 turns.{br}Attaches only to GMs in the Sky.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383916
@@ -6410,8 +6410,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブ１体に４０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "40 damage to 1 Active on the Ground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383904
@@ -6424,8 +6424,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +10.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383880,
@@ -6439,8 +6439,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブのＭＡＸ　ＨＰ－１０",
-  "en": "",
-  "status": "todo",
+  "en": "Max HP -10 for the target GM and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383868
@@ -6453,8 +6453,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +20.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383856,
@@ -6469,8 +6469,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +10.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383844,
@@ -6484,8 +6484,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "マルチエネルギーを１放出",
-  "en": "",
-  "status": "todo",
+  "en": "Gives 1 Multi energy.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383832
@@ -6498,8 +6498,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－２０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT -20.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383820
@@ -6512,8 +6512,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ－２０　　　　　　　ドラッグ属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP -20.{br}Attaches only to Drug GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383808
@@ -6526,8 +6526,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "ＭＨＰ低下",
-  "en": "",
-  "status": "todo",
+  "en": "Max HP Down",
+  "status": "done",
   "notes": "",
   "ptr": [
    383804,
@@ -6543,8 +6543,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブ全てに２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to all Actives on the Ground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383208
@@ -6557,8 +6557,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体の　　ＨＰ＋３０",
-  "en": "",
-  "status": "todo",
+  "en": "1 Active recovers 30 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383196
@@ -6571,8 +6571,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブの　　ＨＰ＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "All Actives recover 10 HP.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383184
@@ -6585,8 +6585,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "回復",
-  "en": "",
-  "status": "todo",
+  "en": "Recover",
+  "status": "done",
   "notes": "",
   "ptr": [
    383180,
@@ -6609,8 +6609,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "全てのアクティブの　攻撃力＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "All Actives get ATT +10.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383172
@@ -6623,8 +6623,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接する空中のアクティブに　８０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "80 damage to 1 target and all adjacent Actives in the Sky.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383160
@@ -6637,8 +6637,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to 1 target and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383148
@@ -6651,8 +6651,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地上のアクティブ１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Active on the Ground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383136,
@@ -6667,8 +6667,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに４０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "40 damage to 1 target and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383124,
@@ -6682,8 +6682,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "相手側のアクティブ全てに２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to all enemy Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383112
@@ -6696,8 +6696,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "地下のアクティブを全て破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys all Actives Underground.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383100
@@ -6710,8 +6710,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "空中のアクティブを１体破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Active in the Sky.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383088
@@ -6724,8 +6724,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "プラント１体を破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys 1 Plant.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383076,
@@ -6739,8 +6739,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "対象１体及び隣接するアクティブに８０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "80 damage to 1 target and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383064
@@ -6753,8 +6753,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－２０　　　　　　　レーザー属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT -20.{br}Attaches only to Laser GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383052
@@ -6767,8 +6767,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　＋１０　　　　　　　セラミック属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +10.{br}Attaches only to Ceramic GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383040
@@ -6781,8 +6781,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "味方の全てのアクティブのＭＡＸＨＰ＋３０",
-  "en": "",
-  "status": "todo",
+  "en": "All your Actives get Max HP +30.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383028
@@ -6795,8 +6795,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "偉大なる加護",
-  "en": "",
-  "status": "todo",
+  "en": "Great Blessing",
+  "status": "done",
   "notes": "",
   "ptr": [
    383024
@@ -6809,8 +6809,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT -10.",
+  "status": "done",
   "notes": "",
   "ptr": [
    383004,
@@ -6825,8 +6825,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "セラミックエネルギーを１放出",
-  "en": "",
-  "status": "todo",
+  "en": "Gives 1 Ceramic energy.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382992
@@ -6839,8 +6839,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "発電",
-  "en": "",
-  "status": "todo",
+  "en": "Generate",
+  "status": "done",
   "notes": "",
   "ptr": [
    382988,
@@ -6857,8 +6857,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブのＭＡＸ　ＨＰ＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Max HP +10 for the target GM and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382980
@@ -6871,8 +6871,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ　＋１０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +10.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382968
@@ -6885,8 +6885,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象を３ターン後に破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroys the target GM after 3 turns.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382956,
@@ -6900,8 +6900,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "破壊",
-  "en": "",
-  "status": "todo",
+  "en": "Destroy",
+  "status": "done",
   "notes": "",
   "ptr": [
    382952,
@@ -6934,8 +6934,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　　－２０　　　　　　　ウイルス属性のみ付着可能",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT -20.{br}Attaches only to Virus GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382944
@@ -6948,8 +6948,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "攻撃力低下",
-  "en": "",
-  "status": "todo",
+  "en": "ATT Down",
+  "status": "done",
   "notes": "",
   "ptr": [
    382940,
@@ -6967,8 +6967,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "付加防御機能",
-  "en": "",
-  "status": "todo",
+  "en": "Added Defend",
+  "status": "done",
   "notes": "",
   "ptr": [
    382928
@@ -6981,8 +6981,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ　＋２０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +20.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382920
@@ -6995,8 +6995,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "十字四方のアクティブに２０ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "20 damage to Actives on all four sides.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382908
@@ -7009,8 +7009,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "ダメージ",
-  "en": "",
-  "status": "todo",
+  "en": "Damage",
+  "status": "done",
   "notes": "",
   "ptr": [
    382904,
@@ -7053,8 +7053,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象のＭＡＸＨＰ　＋５０",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets Max HP +50.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382872
@@ -7067,8 +7067,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象の攻撃力　＋３０セラミック属性のみ付着可能。",
-  "en": "",
-  "status": "todo",
+  "en": "Target GM gets ATT +30.{br}Attaches only to Ceramic GMs.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382860
@@ -7081,8 +7081,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "攻撃力強化",
-  "en": "",
-  "status": "todo",
+  "en": "ATT Up",
+  "status": "done",
   "notes": "",
   "ptr": [
    382856,
@@ -7108,8 +7108,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "付着対象及び隣接するアクティブの　　　　ＭＡＸＨＰ＋３０",
-  "en": "",
-  "status": "todo",
+  "en": "Max HP +30 for the target GM and all adjacent Actives.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382848
@@ -7122,8 +7122,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "ＭＨＰ強化",
-  "en": "",
-  "status": "todo",
+  "en": "Max HP Up",
+  "status": "done",
   "notes": "",
   "ptr": [
    382844,
@@ -7147,8 +7147,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "「攻撃」の対象にされない",
-  "en": "",
-  "status": "todo",
+  "en": "Cannot be the target of \"Attack\".",
+  "status": "done",
   "notes": "",
   "ptr": [
    382836,
@@ -7184,8 +7184,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "ステルス",
-  "en": "",
-  "status": "todo",
+  "en": "Stealth",
+  "status": "done",
   "notes": "",
   "ptr": [
    382832,
@@ -7221,8 +7221,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "ターンの初めにＨＰがＭＡＸまで回復",
-  "en": "",
-  "status": "todo",
+  "en": "HP recovers to MAX at the start of the turn.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382812,
@@ -7260,8 +7260,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "自己修復",
-  "en": "",
-  "status": "todo",
+  "en": "Self-Repair",
+  "status": "done",
   "notes": "",
   "ptr": [
    382808,
@@ -7298,8 +7298,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "アクティブ１体かマスターを攻撃する　　　　　　　攻撃力　　",
-  "en": "",
-  "status": "todo",
+  "en": "Attacks 1 Active or the Master.{br}ATT",
+  "status": "done",
   "notes": "",
   "ptr": [
    382536,
@@ -7394,8 +7394,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "攻撃",
-  "en": "",
-  "status": "todo",
+  "en": "Attack",
+  "status": "done",
   "notes": "",
   "ptr": [
    382532,
@@ -7490,8 +7490,8 @@
   "box": "skill_effect",
   "speaker": "",
   "jp": "１体の攻撃を自身に向けさせる",
-  "en": "",
-  "status": "todo",
+  "en": "Draws 1 GM's attack to itself.",
+  "status": "done",
   "notes": "",
   "ptr": [
    382524,
@@ -7543,8 +7543,8 @@
   "box": "skill_name",
   "speaker": "",
   "jp": "防御",
-  "en": "",
-  "status": "todo",
+  "en": "Defend",
+  "status": "done",
   "notes": "",
   "ptr": [
    382520,
@@ -7595,8 +7595,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "×ボタン・・・・ステータスパネル閉じる",
-  "en": "",
-  "status": "todo",
+  "en": "X Button:   Close the status panel",
+  "status": "done",
   "notes": "",
   "ptr": [
    414724
@@ -7609,8 +7609,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "△ボタン・・・・３Ｄビューを開く",
-  "en": "",
-  "status": "todo",
+  "en": "/\\ Button:  Open the 3D view",
+  "status": "done",
   "notes": "",
   "ptr": [
    414720
@@ -7623,8 +7623,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "方向キー・・・・表示機能の切替",
-  "en": "",
-  "status": "todo",
+  "en": "D-pad:      Switch the ability shown",
+  "status": "done",
   "notes": "",
   "ptr": [
    414716
@@ -7637,8 +7637,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "×ボタン・・・・カーソルをストックに",
-  "en": "",
-  "status": "todo",
+  "en": "X Button:   Move cursor to the stock",
+  "status": "done",
   "notes": "",
   "ptr": [
    414692
@@ -7651,8 +7651,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "○ボタン・・・・決定、指定",
-  "en": "",
-  "status": "todo",
+  "en": "O Button:   Confirm, choose",
+  "status": "done",
   "notes": "",
   "ptr": [
    414688
@@ -7665,8 +7665,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "×ボタン・・・・上記のメニューを閉じる",
-  "en": "",
-  "status": "todo",
+  "en": "X Button:   Close the menu above",
+  "status": "done",
   "notes": "",
   "ptr": [
    414676
@@ -7679,8 +7679,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "終了・・・・・・フェイズ終了",
-  "en": "",
-  "status": "todo",
+  "en": "End:        End the phase",
+  "status": "done",
   "notes": "",
   "ptr": [
    414672
@@ -7693,8 +7693,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "返送・・・・・・ＧＭをデッキに戻す",
-  "en": "",
-  "status": "todo",
+  "en": "Return:     Put a GM back in the deck",
+  "status": "done",
   "notes": "",
   "ptr": [
    414668
@@ -7707,8 +7707,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "除去・・・・・・ＧＭを消去",
-  "en": "",
-  "status": "todo",
+  "en": "Remove:     Remove a GM from the duel",
+  "status": "done",
   "notes": "",
   "ptr": [
    414664
@@ -7721,8 +7721,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "情報・・・・・・ステータスパネルを開く",
-  "en": "",
-  "status": "todo",
+  "en": "Info:       Open the status panel",
+  "status": "done",
   "notes": "",
   "ptr": [
    414660
@@ -7735,8 +7735,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "転送・・・・・・フィールド転送",
-  "en": "",
-  "status": "todo",
+  "en": "Transfer:   Transfer to the Field",
+  "status": "done",
   "notes": "",
   "ptr": [
    414656
@@ -7749,8 +7749,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "○ボタン・・・・下記のメニューを開く",
-  "en": "",
-  "status": "todo",
+  "en": "O Button:   Open the menu below",
+  "status": "done",
   "notes": "",
   "ptr": [
    414652
@@ -7786,8 +7786,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "ＳＴＡＲＴ・・・ＯＰＴＩＯＮ",
-  "en": "",
-  "status": "todo",
+  "en": "START:      OPTION",
+  "status": "done",
   "notes": "",
   "ptr": [
    414640,
@@ -7801,8 +7801,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "Ｌ１Ｒ１ボタン・トップビュー切替",
-  "en": "",
-  "status": "todo",
+  "en": "L1/R1:      Switch the top view",
+  "status": "done",
   "notes": "",
   "ptr": [
    414636,
@@ -7816,8 +7816,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "△ボタン・・・・ステータスパネルを開く",
-  "en": "",
-  "status": "todo",
+  "en": "/\\ Button:  Open the status panel",
+  "status": "done",
   "notes": "",
   "ptr": [
    414632,
@@ -7831,8 +7831,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "×ボタン・・・・カーソルをフィールドへ",
-  "en": "",
-  "status": "todo",
+  "en": "X Button:   Move cursor to the Field",
+  "status": "done",
   "notes": "",
   "ptr": [
    414628
@@ -7845,8 +7845,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "○ボタン・・・・メニューを開く",
-  "en": "",
-  "status": "todo",
+  "en": "O Button:   Open the menu",
+  "status": "done",
   "notes": "",
   "ptr": [
    414624
@@ -7859,8 +7859,8 @@
   "box": "controls",
   "speaker": "",
   "jp": "方向キー・・・・カーソル移動",
-  "en": "",
-  "status": "todo",
+  "en": "D-pad:      Move the cursor",
+  "status": "done",
   "notes": "",
   "ptr": [
    414620,
@@ -7874,8 +7874,8 @@
   "box": "battle_type",
   "speaker": "",
   "jp": "空中タイプ",
-  "en": "",
-  "status": "todo",
+  "en": "Sky",
+  "status": "done",
   "notes": "",
   "ptr": [
    414756
@@ -7888,8 +7888,8 @@
   "box": "battle_type",
   "speaker": "",
   "jp": "地上タイプ",
-  "en": "",
-  "status": "todo",
+  "en": "Ground",
+  "status": "done",
   "notes": "",
   "ptr": [
    414752
@@ -7902,8 +7902,8 @@
   "box": "battle_type",
   "speaker": "",
   "jp": "地下タイプ",
-  "en": "",
-  "status": "todo",
+  "en": "Under",
+  "status": "done",
   "notes": "",
   "ptr": [
    414748
@@ -7916,8 +7916,8 @@
   "box": "battle_type",
   "speaker": "",
   "jp": "■",
-  "en": "",
-  "status": "todo",
+  "en": "#",
+  "status": "done",
   "notes": "",
   "ptr": [
    414760
@@ -7958,8 +7958,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "フェイズ　終了",
-  "en": "",
-  "status": "todo",
+  "en": "END PHASE",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7969,8 +7969,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "ＢＧＭ",
-  "en": "",
-  "status": "todo",
+  "en": "MUSIC",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7980,8 +7980,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "振　動",
-  "en": "",
-  "status": "todo",
+  "en": "VIBRATION",
+  "status": "done",
   "notes": ""
  },
  {
@@ -7991,8 +7991,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "苦悩",
-  "en": "",
-  "status": "todo",
+  "en": "Agony",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8002,8 +8002,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "魅了",
-  "en": "",
-  "status": "todo",
+  "en": "Charm",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8013,8 +8013,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "溶解",
-  "en": "",
-  "status": "todo",
+  "en": "Dissolution",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8024,8 +8024,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "異次元",
-  "en": "",
-  "status": "todo",
+  "en": "Other Dimension",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8035,8 +8035,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "欲求不満",
-  "en": "",
-  "status": "todo",
+  "en": "Frustration",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8046,8 +8046,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "疲労",
-  "en": "",
-  "status": "todo",
+  "en": "Fatigue",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8057,8 +8057,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "暴走",
-  "en": "",
-  "status": "todo",
+  "en": "Berserk",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8068,8 +8068,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "ＰＬＡＹＥＲ１",
-  "en": "",
-  "status": "todo",
+  "en": "PLAYER 1",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8079,8 +8079,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "ＰＬＡＹＥＲ２",
-  "en": "",
-  "status": "todo",
+  "en": "PLAYER 2",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8090,8 +8090,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "ＧＩＶＥ　ＵＰ？",
-  "en": "",
-  "status": "todo",
+  "en": "GIVE UP?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8101,8 +8101,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "　ＹＥＳ／ＮＯ",
-  "en": "",
-  "status": "todo",
+  "en": "YES{br}NO",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8112,8 +8112,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "使用不可",
-  "en": "",
-  "status": "todo",
+  "en": "Unusable",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8123,8 +8123,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "使用可",
-  "en": "",
-  "status": "todo",
+  "en": "Usable",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8134,8 +8134,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "消滅しました",
-  "en": "",
-  "status": "todo",
+  "en": "was erased",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8156,8 +8156,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "ダメージを受けました",
-  "en": "",
-  "status": "todo",
+  "en": "took damage",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8167,8 +8167,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "ＭＯＴＩＯＮ",
-  "en": "",
-  "status": "todo",
+  "en": "MOTION",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8178,8 +8178,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "　ＯＦＦ／ＯＮ",
-  "en": "",
-  "status": "todo",
+  "en": "OFF{br}ON",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8189,8 +8189,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　転　送　",
-  "en": "",
-  "status": "todo",
+  "en": "Transfer",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8200,8 +8200,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　情　報　",
-  "en": "",
-  "status": "todo",
+  "en": "Info",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8211,8 +8211,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　除　去　",
-  "en": "",
-  "status": "todo",
+  "en": "Remove",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8222,8 +8222,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　終　了　",
-  "en": "",
-  "status": "todo",
+  "en": "End",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8233,8 +8233,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　除　去　",
-  "en": "",
-  "status": "todo",
+  "en": "Remove",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8244,8 +8244,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　返　送　",
-  "en": "",
-  "status": "todo",
+  "en": "Return",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8255,8 +8255,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "使用可",
-  "en": "",
-  "status": "todo",
+  "en": "Usable",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8266,8 +8266,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "無視",
-  "en": "",
-  "status": "todo",
+  "en": "Ignore",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8277,8 +8277,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　　　　　ＧＭ選択",
-  "en": "",
-  "status": "todo",
+  "en": "Choose a GM",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8288,8 +8288,8 @@
   "box": "battle_menu",
   "speaker": "",
   "jp": "　　　　　攻撃目標選択",
-  "en": "",
-  "status": "todo",
+  "en": "Choose a target",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8299,8 +8299,8 @@
   "box": "battle_command",
   "speaker": "",
   "jp": "攻撃",
-  "en": "",
-  "status": "todo",
+  "en": "Attack",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8310,8 +8310,8 @@
   "box": "battle_command",
   "speaker": "",
   "jp": "防御",
-  "en": "",
-  "status": "todo",
+  "en": "Defend",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8321,8 +8321,8 @@
   "box": "battle_command",
   "speaker": "",
   "jp": "自爆",
-  "en": "",
-  "status": "todo",
+  "en": "Explode",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8332,8 +8332,8 @@
   "box": "battle_command",
   "speaker": "",
   "jp": "自己修復",
-  "en": "",
-  "status": "todo",
+  "en": "Repair",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8343,8 +8343,8 @@
   "box": "battle_command",
   "speaker": "",
   "jp": "回復",
-  "en": "",
-  "status": "todo",
+  "en": "Recover",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8354,8 +8354,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "使用不可",
-  "en": "",
-  "status": "todo",
+  "en": "Unusable",
+  "status": "done",
   "notes": ""
  },
  {
@@ -8365,8 +8365,8 @@
   "box": "battle_label",
   "speaker": "",
   "jp": "使用可",
-  "en": "",
-  "status": "todo",
+  "en": "Usable",
+  "status": "done",
   "notes": ""
  }
 ]

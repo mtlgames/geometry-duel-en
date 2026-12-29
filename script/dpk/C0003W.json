@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ＧＭマニアのコーキー",
   "jp": "何よこれ。まさかハッキングでもしてんじゃ{br}ないでしょうね？{br}納得行かないわ！",
-  "en": "",
-  "status": "todo",
+  "en": "What is this? You're not hacking or something, are you?{br}I do not accept this!",
+  "status": "done",
   "notes": ""
  }
 ]

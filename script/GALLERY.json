@@ -6,8 +6,8 @@
   "box": "gallery_exit",
   "speaker": "",
   "jp": "　終了してもよろしいですか？　　　　ＹＥＳ　　　　ＮＯ",
-  "en": "",
-  "status": "todo",
+  "en": "Do you want to leave?{br}YES{br}NO",
+  "status": "done",
   "notes": ""
  }
 ]

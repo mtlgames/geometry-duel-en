@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いいタイミングだな。",
-  "en": "",
-  "status": "todo",
+  "en": "Perfect timing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "最後の『精霊王』を手に入れたらしいな。",
-  "en": "",
-  "status": "todo",
+  "en": "I hear you have obtained the last 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前も『後は任せろ、俺に渡せ』か？",
-  "en": "",
-  "status": "todo",
+  "en": "So you're gonna say it too? 'Leave the rest to me. Hand them over'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "察しがいいな。",
-  "en": "",
-  "status": "todo",
+  "en": "You catch on quickly.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "渡せないよ。復讐のためじゃあね。",
-  "en": "",
-  "status": "todo",
+  "en": "No can do. Not if it's for revenge.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様に捨てられた者の悲しみは解るまい。",
-  "en": "",
-  "status": "todo",
+  "en": "You could never understand the sorrow of those who were thrown away.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、さっぱりわからん。{br}マリエは『神』を助けたいって言ってたぜ。{br}兄妹なのに大違いだ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Nope, not one bit. Marie said she wants to help 'God,' you know. For brother and sister, you two couldn't be more different...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "言うな！",
-  "en": "",
-  "status": "todo",
+  "en": "Do not say that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "確かにウダウダ言っててもしょうがないし。{br}決着つけるか？",
-  "en": "",
-  "status": "todo",
+  "en": "Well, standing around griping won't get us anywhere. Wanna settle this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……勝負の方法は？",
-  "en": "",
-  "status": "todo",
+  "en": "...And how do we decide it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＧＭＤ！",
-  "en": "",
-  "status": "todo",
+  "en": "GMD!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "覚えてるのか？貴様は以前、俺に負けてい{br}るんだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Have you forgotten? You have already lost to me once.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "昔の話だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Ancient history.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "そこから南に行った所に、さびれたホールが{br}ある。そこで逢おう。",
-  "en": "",
-  "status": "todo",
+  "en": "South of here, there is a derelict hall. I will meet you there.",
+  "status": "done",
   "notes": ""
  }
 ]

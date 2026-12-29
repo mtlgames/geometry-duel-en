@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "気にしない、気にしない。{br}運が悪かっただけだってば。自信なくした{br}りしちゃダメよ。{br}次は頑張ってね。",
-  "en": "",
-  "status": "todo",
+  "en": "Never mind, never mind. You only had bad luck, that's all. You mustn't go losing your confidence. Do your best next time, all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クソッ、こんなはずでは……。",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, it wasn't supposed to go like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "ワハハハッ！{br}どうだ？　思い知ったか！",
-  "en": "",
-  "status": "todo",
+  "en": "WAHAHAHA! Well? Regret it now!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "おつかれさまでした。{br}では、次の試合までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for playing. Please wait until your next match.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "そんな調子で大丈夫なのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Will you be all right, playing like that?",
+  "status": "done",
   "notes": ""
  }
 ]

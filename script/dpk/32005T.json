@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ……。{br}何度やったところで結果は同じだがな。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh... It'll end the same way no matter how many times you try.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "もう一度挑戦する",
-  "en": "",
-  "status": "todo",
+  "en": "Challenge again",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "choice",
   "speaker": "",
   "jp": "今は挑戦しない",
-  "en": "",
-  "status": "todo",
+  "en": "Not right now",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "返り討ちにしてやるぜ！",
-  "en": "",
-  "status": "todo",
+  "en": "This time you're going down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "今はまだ早い。準備を整えよう……",
-  "en": "",
-  "status": "todo",
+  "en": "It's too soon. I'd better get ready first...",
+  "status": "done",
   "notes": ""
  }
 ]

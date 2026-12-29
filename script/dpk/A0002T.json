@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "またお前か。全くイヤミな野郎だ。{br}俺の賭けるＧＭはな…",
-  "en": "",
-  "status": "todo",
+  "en": "You again. You really get on my nerves.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "また俺に負けに来たのか？{br}全く懲りねぇ野郎だ。{br}俺の賭けるＧＭはな…",
-  "en": "",
-  "status": "todo",
+  "en": "Back to lose to me again?{br}You just never learn, do you?{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "兄貴なボブ",
   "jp": "良いだろう。ちったぁ楽しませてくれよ。{br}俺の賭けるＧＭはな…",
-  "en": "",
-  "status": "todo",
+  "en": "All right. You'd better make this worth my while.{br}The GM I'm betting is...",
+  "status": "done",
   "notes": ""
  }
 ]

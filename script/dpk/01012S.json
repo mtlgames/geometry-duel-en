@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "いらっしゃい。",
-  "en": "",
-  "status": "todo",
+  "en": "Welcome.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どう、マスター。何か新しいＧＭＤの動き{br}あった？",
-  "en": "",
-  "status": "todo",
+  "en": "How's it going, barkeep? Anything new happening in GMD?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "お前、ハマッてるねー。{br}あんまりゲームばっかりやり過ぎてると、{br}ジャンキーになっちまうぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "You're really hooked, aren't you? Play too many games and you'll turn into a junkie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ご親切にどうも。で、ＧＭＤは？",
-  "en": "",
-  "status": "todo",
+  "en": "Thanks for your concern. So, about GMD?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "聞いているのか、人の話？{br}昨日の今日じゃ、何もないよ。相変わらずウ{br}チのランキング一位はお前だし、特にレアな{br}ＧＭ持っているヤツも見当たらないし。",
-  "en": "",
-  "status": "todo",
+  "en": "Do you ever listen to people? Nothing's changed since yesterday. You're still number one in our rankings, and I haven't seen anybody with a really rare GM.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』は？",
-  "en": "",
-  "status": "todo",
+  "en": "What about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "まだ諦めてないのか？{br}『精霊王』なんて幻のアイテムだぜ。{br}第一、そんな超レアなＧＭ持ってたら、{br}お前、人生変わっちまうよ。",
-  "en": "",
-  "status": "todo",
+  "en": "You still haven't given up? The 'Spirit King' is the stuff of legends. Besides, a GM that rare would change your whole life.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "変わりたいんだよ、俺は……。",
-  "en": "",
-  "status": "todo",
+  "en": "I want it to change...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "だからって親から貰った大切な体だ。脊髄に{br}パカパカとプラグの穴開けて、テクノドラッ{br}グキメちまうような大人にはなるなよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Your parents gave you that body. Take care of it! Don't grow up to get your spine drilled full of plug holes just to get high on techno-drugs!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうしたの？今日のマスター、{br}説教モード入ってるぜ？",
-  "en": "",
-  "status": "todo",
+  "en": "What's gotten into you, barkeep? You're in full lecture mode today.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "お前見てると説教したくなるンだよ。{br}ン、待てよ…昼間来た子が『精霊王』が{br}どうとか言ってたな。",
-  "en": "",
-  "status": "todo",
+  "en": "One look at you and I feel a lecture coming on. Hm, hold on... A girl who came in this afternoon said something about the 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "本当か？",
-  "en": "",
-  "status": "todo",
+  "en": "Seriously?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "よくウチに来る娘だけど……誰だっけ。",
-  "en": "",
-  "status": "todo",
+  "en": "She's in here a lot, but... who was she again?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "頼りないなあ……ボケるには早いぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "You're a big help... Bit early to be going senile, isn't it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "マスター",
   "jp": "……放っとけ！",
-  "en": "",
-  "status": "todo",
+  "en": "...Mind your own business!",
+  "status": "done",
   "notes": ""
  }
 ]

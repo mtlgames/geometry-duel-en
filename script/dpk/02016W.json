@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "さっすが、マスター！{br}このタコッ、おととい来やがれっ！{br}て感じよねえー。{br}やる！　やるー！",
-  "en": "",
-  "status": "todo",
+  "en": "That's my Master!{br}It's like, 'Get lost, blockhead, and don't come back!' Right? You're good! Sooo good!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "楽勝楽勝！",
-  "en": "",
-  "status": "todo",
+  "en": "Too easy! Way too easy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "彼の知り合いにしてはヤルね。",
-  "en": "",
-  "status": "todo",
+  "en": "Not bad, for a friend of his.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "おほーっ、相変わらずやるじゃねえか！{br}みててスーッとしたぜ……。{br}やっぱよう、お前強ェエよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa, you've still got it! Man, it felt good to watch that... Damn, you really are strong!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "キーベが弱いだけだろ？",
-  "en": "",
-  "status": "todo",
+  "en": "Or maybe you're just weak, Keebe?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "なにぃっ！そーゆーこと言うか、お前！",
-  "en": "",
-  "status": "todo",
+  "en": "Whaaat!? You're really gonna go there!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "怒った？",
-  "en": "",
-  "status": "todo",
+  "en": "You mad?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "キーベ",
   "jp": "見てろ！今度、強ェエＧＭ買ってきて、叩き{br}のめしてやるからよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Just you watch! Next time I'm gonna buy some damn strong GMs and beat you flat!",
+  "status": "done",
   "notes": ""
  }
 ]

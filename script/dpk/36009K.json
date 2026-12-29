@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "私も行く。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm going, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いいよ、俺一人で……。",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine, I can do this alone...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "一人じゃ危険よ！",
-  "en": "",
-  "status": "todo",
+  "en": "It's too dangerous alone!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺を信用できないって言うのか！",
-  "en": "",
-  "status": "todo",
+  "en": "What, you don't trust me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ティンティン社のトップシークレットのあり{br}か、あなたにわかる？{br}一度入ったら、データの海で遭難必至よ。",
-  "en": "",
-  "status": "todo",
+  "en": "Do you know where to find Ting Ting's top secrets? Once you go in there, you're bound to get lost in a sea of data.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前なあ！{br}……いけねえ、ついケンカになっちまう。",
-  "en": "",
-  "status": "todo",
+  "en": "Now listen, you! ...Damn, there I go picking a fight again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "……ごめんなさい。{br}私、サラに言われちゃった。{br}『臆病者！』って。",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm sorry. Sara gave me a talking-to. She called me a 'coward!'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "臆病？",
-  "en": "",
-  "status": "todo",
+  "en": "A coward?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "一人で意地張ってたら何も解決しない。{br}アンタは、もう一人じゃないんだからって。",
-  "en": "",
-  "status": "todo",
+  "en": "She said, 'You won't solve anything by insisting on doing it all yourself. You're not alone anymore.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラのヤツ……。",
-  "en": "",
-  "status": "todo",
+  "en": "That Sara...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "私、あの子を……『神』を助けたいの！{br}私たち、同じ『神童』計画から生まれた姉弟{br}だから……！",
-  "en": "",
-  "status": "todo",
+  "en": "I want to help that boy... I want to help 'God'! We're brother and sister, born from the same 'Godchild' project...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "お願い……私も連れてって！{br}一人じゃ無理だけど、あなたが一緒なら…。",
-  "en": "",
-  "status": "todo",
+  "en": "Please... take me with you! I can't do it alone, but if you're with me...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解った。アクセスしてくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "All right. Get us access.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あったわ……。{br}ティンティン社の、データバンク！{br}セキュリティープログラムにアクセス……{br}ＧＭＤに入るわ。",
-  "en": "",
-  "status": "todo",
+  "en": "I found it... Ting Ting's data bank! Accessing the security program... Entering GMD.",
+  "status": "done",
   "notes": ""
  }
 ]

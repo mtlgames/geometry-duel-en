@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "よく来てくれた……。",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you for coming...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエの親父さん……やっぱり、あなたが{br}ミサキ教授！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie's dad... So you really are Professor Misaki!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "マリエのことでだいぶ迷惑をかけたみたい{br}だね。",
-  "en": "",
-  "status": "todo",
+  "en": "I gather you have been put to a great deal of trouble over Marie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……マリエは！？",
-  "en": "",
-  "status": "todo",
+  "en": "Marie... Where's Marie!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "うむ……マリエは……",
-  "en": "",
-  "status": "todo",
+  "en": "Yes... Marie is...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "ぬぅぅぅぅぅッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Rrrrrrgh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様……よくも！",
-  "en": "",
-  "status": "todo",
+  "en": "You... How dare you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "な、なにしやがる！",
-  "en": "",
-  "status": "todo",
+  "en": "Wh-What the hell are you doing!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "黙れ！この男が、どんな非道な仕打ちをして{br}来たか、貴様に解るか！",
-  "en": "",
-  "status": "todo",
+  "en": "Silence! Do you have any idea what atrocities this man has committed!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに……！",
-  "en": "",
-  "status": "todo",
+  "en": "What...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "コイツは、俺にプラグの痕をつけやがった。{br}わけも解らない子供の頃にだ！",
-  "en": "",
-  "status": "todo",
+  "en": "He is the one who gave me these plug scars. When I was a child, too young to understand!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "それだけじゃない！{br}この男は…ミサキ教授は見捨てたんだ！{br}燃え盛るあの研究室で、何十人という子供{br}たちを見殺しにしたんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "And that is not all! This man... Professor Misaki abandoned them! He left dozens of children to die in that burning lab!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんのことだ！",
-  "en": "",
-  "status": "todo",
+  "en": "What are you talking about!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "俺はずっと復讐するために生きてきた……。{br}殺された仲間の恨みを……この俺の恨みを{br}晴らすために！",
-  "en": "",
-  "status": "todo",
+  "en": "I have lived for revenge, all this time... To avenge my murdered friends... and to settle my own grudge!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "殺せ、イズル。",
-  "en": "",
-  "status": "todo",
+  "en": "Kill me, Izuru.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "なにいッ！",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "それで、貴様の心が晴れるというのなら、{br}私を殺せ！不甲斐ない、この私を！",
-  "en": "",
-  "status": "todo",
+  "en": "If that will bring your heart peace, then kill me! Kill this worthless man!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……！",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "……どうして、俺がイズルだと。",
-  "en": "",
-  "status": "todo",
+  "en": "...How did you know that I am Izuru?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "目を見れば解る……私は、お前の父親だ。",
-  "en": "",
-  "status": "todo",
+  "en": "I can see it in your eyes... I am your father.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "だまれ、だまれだまれ！",
-  "en": "",
-  "status": "todo",
+  "en": "Shut up! Shut up, shut up!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "俺は、貴様を許さない……絶対に！",
-  "en": "",
-  "status": "todo",
+  "en": "I will not forgive you... Never!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "とんだ所を見せてしまったね……。",
-  "en": "",
-  "status": "todo",
+  "en": "I am sorry you had to see that...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、何がなんだかさっぱりだ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I've got no clue what's going on here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "何から話そう……君には言わねばならないこ{br}とがたくさんある。",
-  "en": "",
-  "status": "todo",
+  "en": "Where shall I begin...? There is a great deal that I must tell you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "私は、十年前まで、ティンティン社の人間{br}だった……。",
-  "en": "",
-  "status": "todo",
+  "en": "Until ten years ago, I worked for Ting Ting...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "当時、コンピューターウィルスの開発を目指{br}していた。あらゆるハッキング状況下にも対{br}応できる、万能の情報兵器だ……。",
-  "en": "",
-  "status": "todo",
+  "en": "At the time, we were trying to develop a computer virus. An all-purpose information weapon, able to handle any hacking situation...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "自社以外のデータも自由に操作できるなら{br}ば、大きな力を手にすることができる。{br}例えば、株の相場を操作することも、軍事衛{br}星を操ることも思うがままだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Imagine the power we would have if we could manipulate any data outside our company. We could rig stock prices or control military satellites at will.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "口で言うのは簡単だが、ウィルスに柔軟な思{br}考パターンを与えるのは並大抵のことではな{br}い。開発は困難を極めた。{br}そこで、我々は『神童』を造り出した。",
-  "en": "",
-  "status": "todo",
+  "en": "It is easily said, but giving a virus flexible thought patterns is no mean feat. Development was extremely difficult. And so, we created the 'Godchildren.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『神童』？",
-  "en": "",
-  "status": "todo",
+  "en": "'Godchildren'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "人間とコンピューターの融合を目指して秘密{br}裏に造られたクローン人間たちだ。{br}優秀な遺伝子の実験サンプルの中から、私が{br}生み出した……。",
-  "en": "",
-  "status": "todo",
+  "en": "Clones, made in secret in an attempt to fuse human and computer. I created them, from experimental samples of superior genes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クローンだと？",
-  "en": "",
-  "status": "todo",
+  "en": "Clones?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "我々はデータの収集を始めた。{br}クローンの子供たちの頭脳をコンピューター{br}に繋ぎ、優秀かつ柔軟な思考パターンを集め{br}ようとした。",
-  "en": "",
-  "status": "todo",
+  "en": "We began to collect data. We connected the cloned children's brains to computers, hoping to gather superior, flexible thought patterns.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "その一方で、一般から思考データを取る方法{br}も採用された。それは、ゲームという形を取{br}り広く世間に浸透している……。",
-  "en": "",
-  "status": "todo",
+  "en": "We also began collecting thought patterns from the general public. Our method took the form of a game that has since spread far and wide...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ゲーム……まさか！",
-  "en": "",
-  "status": "todo",
+  "en": "A game... No way!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "そう、ＧＭＤ……ジオメトリデュエルだ。{br}あのゲームの駒は、もともと電子空間内の{br}コンピューターウィルスとワクチンの攻防を{br}ビジュアル化したものだったんだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yes. GMD... Geometry Duel. The pieces in that game were originally a visualization of the battle between computer viruses and antivirus programs in cyberspace.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうだったのか……。",
-  "en": "",
-  "status": "todo",
+  "en": "So that's what it was...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "だが、ある日悲劇は起きた！",
-  "en": "",
-  "status": "todo",
+  "en": "But then one day, tragedy struck!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "実験中の事故で四人の子供たちの意識がコン{br}ピューターネットワークの中から戻れなく{br}なってしまったんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "An accident during an experiment left the minds of four children trapped inside the computer network.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "彼らの意識は電気信号となり、ネットの中を{br}さまよっていた。ティンティン社は、彼らの{br}意識を回収し、プログラムとして加工し直し{br}た。",
-  "en": "",
-  "status": "todo",
+  "en": "Their minds had become electric signals, drifting through the net. Ting Ting retrieved them and reprocessed them into programs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "……無敵の情報兵器『精霊王』として！",
-  "en": "",
-  "status": "todo",
+  "en": "...Into the invincible information weapon, the 'Spirit King'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "モノが完成してしまえば実験体は必要ない。{br}ティンティン社は、不要になったクローン{br}人間たちの廃棄を決定した。",
-  "en": "",
-  "status": "todo",
+  "en": "With the product complete, the test subjects were no longer needed. Ting Ting decided to dispose of the unwanted clones.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "廃棄って……クローンだって人間だろ！{br}ゴミやガラクタじゃないンだぜ！",
-  "en": "",
-  "status": "todo",
+  "en": "Disposed of...? Clones are people too! They're not trash! They're not scrap!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "ティンティン社にとっては同じものさ……。",
-  "en": "",
-  "status": "todo",
+  "en": "To Ting Ting, they are one and the same...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……！",
-  "en": "",
-  "status": "todo",
+  "en": "...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "私は、みんなを助けようとしたが、力が至ら{br}なかった。たった一人のクローンの子供を除{br}いてみな、殺されてしまった……。",
-  "en": "",
-  "status": "todo",
+  "en": "I tried to save them all, but I was powerless. All of the cloned children were killed, except for one...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "私は、その子を我が娘として育てた。",
-  "en": "",
-  "status": "todo",
+  "en": "I raised that child as my own daughter.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "まさか、マリエ……！",
-  "en": "",
-  "status": "todo",
+  "en": "You don't mean... Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "だが、廃棄処分となった子供たちのなかに{br}奇跡的に生き延びた子がいたのだ……{br}彼は『精霊王』をネットワークの中に解き{br}放った後、ティンティン社から逃亡した…。",
-  "en": "",
-  "status": "todo",
+  "en": "But among the children marked for disposal, one other miraculously survived... He released the 'Spirit Kings' into the network, then fled Ting Ting...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -545,8 +545,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "それがイズルだ。",
-  "en": "",
-  "status": "todo",
+  "en": "That was Izuru.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -556,8 +556,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "凄すぎて、何がなんだか、よく解らねえ。{br}……それで、マリエは！ここにいるのか。",
-  "en": "",
-  "status": "todo",
+  "en": "This is all so crazy I can hardly keep up. ...So what about Marie! Is she here?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -567,8 +567,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "……来たまえ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Come with me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -578,8 +578,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "これは……！",
-  "en": "",
-  "status": "todo",
+  "en": "Is this...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -589,8 +589,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ、マリエマリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie... Marie, Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -600,8 +600,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "マリエはここにはいない。{br}自分の出生の秘密を思い出したのが、よほど{br}ショックだったのだろうな……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie is not here. Remembering the secret of her birth must have come as a terrible shock to her...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -611,8 +611,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "マリエは今、コンピューターの世界で、固く{br}心を閉ざしている。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie is in cyberspace now. She has completely shut herself off from everyone.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -622,8 +622,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そんな……。",
-  "en": "",
-  "status": "todo",
+  "en": "No...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -633,8 +633,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "こんにちは、マスター。元気だった？",
-  "en": "",
-  "status": "todo",
+  "en": "Hello, Master. Have you been well?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,8 +644,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "俺の{navi}……いや違う、お前は……。",
-  "en": "",
-  "status": "todo",
+  "en": "My {navi}... No, wait, you're...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -655,8 +655,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ごめんなさい、こんな事になって{br}しまって……",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry. I'm so sorry it turned out like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -666,8 +666,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……マリエなんだな！",
-  "en": "",
-  "status": "todo",
+  "en": "Marie... It's you, isn't it, Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -677,8 +677,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "シックボーイでイズルの姿見たら、思い出し{br}ちゃったの…研究所のこと。ずっとずっと忘{br}れてたのに…。そしたらお父さんから連絡が{br}あって、クローンのこと、教えられたの…。",
-  "en": "",
-  "status": "todo",
+  "en": "When I saw Izuru at Sick Boy, I remembered... the lab. I'd forgotten it for so, so long... Then Father contacted me and told me about the clones...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -688,8 +688,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "私、ずっとあなたの側に居たかった。{br}だから、こうして{navi}のフリして、あなたに{br}近付いて……。",
-  "en": "",
-  "status": "todo",
+  "en": "I always wanted to be by your side. That's why I pretended to be {navi}, so I could be near you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -699,8 +699,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "だけど、ダメ。モニター越しにあなたを見て{br}ると、どんどん遠くに感じちゃうのよ。{br}私とあなたは別の世界の人間なんだって。",
-  "en": "",
-  "status": "todo",
+  "en": "But it's no good. When I watch you through a monitor, you feel farther and farther away. As if you and I belong to different worlds.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -710,8 +710,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "私、あなたの側には居られない。{br}だって私、人間じゃないもの！{br}コンピューターウィルスを作るために{br}生まれたクローンなんだもの！",
-  "en": "",
-  "status": "todo",
+  "en": "I can't stay by your side. I'm not even human! I'm just a clone, born to make a computer virus!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -721,8 +721,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いつまでそんな中に閉じこもってるつもり{br}だよ！{br}おまえ、いつからそんないくじなしになっち{br}まったんだ！！",
-  "en": "",
-  "status": "todo",
+  "en": "How long are you gonna stay shut up in there! Since when have you been so gutless!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -732,8 +732,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クローンだろうと、人間だろうと、関係ない{br}だろ！{br}俺は、お前を人間じゃないなんて感じた事、{br}一度もないぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Clone, human, what does it matter! I've never once felt like you weren't human.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -743,8 +743,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -754,8 +754,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "戻ってこい、こっちへ。俺たちの世界へ！",
-  "en": "",
-  "status": "todo",
+  "en": "Come back over here. Back to our world!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -765,8 +765,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "……ありがとう。{br}そういってもらえるだけで嬉しい……。",
-  "en": "",
-  "status": "todo",
+  "en": "...Thank you. Just hearing you say that makes me happy...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -776,8 +776,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……俺じゃ、ダメなのか！",
-  "en": "",
-  "status": "todo",
+  "en": "...Am I not enough for you!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,8 +787,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "違うの……イズルの対戦に割り込んだ、{br}『神』って子が居たでしょう。",
-  "en": "",
-  "status": "todo",
+  "en": "That's not it... Do you remember the boy who broke into Izuru's match? The one called 'God'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -798,8 +798,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "見てたのか。",
-  "en": "",
-  "status": "todo",
+  "en": "You were watching?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -809,8 +809,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "とても気になるの。あの子はたぶん、私や{br}イズルと同じ……『神童』の仲間……。",
-  "en": "",
-  "status": "todo",
+  "en": "He's been on my mind. I think that boy is the same as Izuru and me... one of the 'Godchildren'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -820,8 +820,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -831,8 +831,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "『神』は、私と同じなのよ。{br}ティンティン社に利用されているんだわ。{br}お願い、助けてあげて！",
-  "en": "",
-  "status": "todo",
+  "en": "'God' is just like me. Ting Ting is using him. Please, you have to help him!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -842,8 +842,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……ティンティン社を潰す、か。",
-  "en": "",
-  "status": "todo",
+  "en": "...Take down Ting Ting, huh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -853,8 +853,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "えっ！",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -864,8 +864,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クローン人間を実験の材料にしてたことが{br}バレれば、ティンティン社はおしまいだ。{br}ティンティン社に忍び込んで、重要なデータ{br}を奪い、流す！",
-  "en": "",
-  "status": "todo",
+  "en": "If it gets out that they used clones as lab rats, Ting Ting is finished. We sneak in, steal their most important data, and leak it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -875,8 +875,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "無理よ、そんなの！",
-  "en": "",
-  "status": "todo",
+  "en": "That's impossible!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -886,8 +886,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "『精霊王』があれば出来る。",
-  "en": "",
-  "status": "todo",
+  "en": "Not with the 'Spirit King,' it isn't.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -897,8 +897,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "あ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -908,8 +908,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "無敵の情報兵器なんだろ、親父さん。",
-  "en": "",
-  "status": "todo",
+  "en": "It's an invincible information weapon, right, sir?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -919,8 +919,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "四つの『精霊王』を集め、ティンティン社の{br}情報を盗むのか。",
-  "en": "",
-  "status": "todo",
+  "en": "You mean to gather all four 'Spirit Kings' and steal Ting Ting's data?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,8 +930,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "『精霊王』は、マリエがひとつ。イズルが{br}二つ持っているハズだ。{br}残りはひとつ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie has one 'Spirit King.' Izuru should have two. That leaves one more...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -941,8 +941,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "上等！{br}ただ……クローンのことが警察にバレたら、{br}親父さんだって、ただじゃ済まない。",
-  "en": "",
-  "status": "todo",
+  "en": "Bring it on! Only... if the police find out about the clones, you won't get off easy either, sir.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -952,8 +952,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "構わん……私の罪は償わなければならない{br}ものだ。{br}しかし、子供たちには何の罪もない……。",
-  "en": "",
-  "status": "todo",
+  "en": "I do not mind... I must atone for my crimes. But the children have done nothing wrong...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -963,8 +963,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "守るよ。マリエは必ず……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'll protect Marie. No matter what...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -974,8 +974,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "済まない……。{br}マリエが持ち去った『精霊王』を君に託そ{br}う。{br}君は、残りの一枚を探してくれたまえ。",
-  "en": "",
-  "status": "todo",
+  "en": "Thank you... I entrust to you the 'Spirit King' that Marie took away. I need you to find the last one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -985,8 +985,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "イズルのほうは、私が説得する。",
-  "en": "",
-  "status": "todo",
+  "en": "As for Izuru, I will persuade him.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -996,8 +996,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "大丈夫？",
-  "en": "",
-  "status": "todo",
+  "en": "You sure about that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1007,8 +1007,8 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "……父親の意地ってヤツだよ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Call it a father's pride.",
+  "status": "done",
   "notes": ""
  }
 ]

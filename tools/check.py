@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-STEPS = [["tools/check_rom.py"], ["-m", "pytest", "-q", "-rs", "tests"]]
+STEPS = [["tools/check_rom.py"], ["tools/batches.py", "lint"], ["-m", "pytest", "-q", "-rs", "tests"]]
 
 
 def main():

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ＧＭマニアのコーキー",
   "jp": "悪いけどそのＧＭ、頂くわ。{br}勝負！",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, but that GM is mine.{br}Let's duel!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ご無沙汰。元気してた？{br}いつも通りやれば絶対勝てるからね。{br}あなた、ＧＭＤの才能だけはあるんだから。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a while. Have you been well? Just play as you always do and you'll win. You do have a talent for GMD, if nothing else. Well then, good luck.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……ったく、うるっさいなあ、誰だ？",
-  "en": "",
-  "status": "todo",
+  "en": "...Jeez, that's loud. Who is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "あっ、やっぱりいた！まさか今まで寝てたん{br}じゃないでしょうね？",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, you ARE home! Don't tell me you've been asleep all this time?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ、マリエか…。別にかまわないだろ。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's you, Marie... So what if I was?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "あきれた！今日、終業式だったのよ。{br}シックボーイばっかり行ってないで、こうい{br}うときぐらい学校来なさいよね！",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly! Today was the last day of term! Stop spending all your time at Sick Boy. You could at least come to school on a day like this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "終業式？じゃあ明日からは学校休みか。",
-  "en": "",
-  "status": "todo",
+  "en": "Last day of term? So no school starting tomorrow.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "寝ぼけないで。休みなんかないわよ。{br}先生、補習受けないヤツは留年にするって{br}言ってたんだから。",
-  "en": "",
-  "status": "todo",
+  "en": "Wake up. There's no vacation for you. The teacher said anyone who skips the make-up classes will be held back a year.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "留年だあ？",
-  "en": "",
-  "status": "todo",
+  "en": "Held back!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "今日という今日は言わせてもらうからね！{br}これからそっち行くわ。{br}ちゃんと待ってるのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Today I am going to give you a piece of my mind! I'm coming over there now. You had better be waiting for me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（このまま『はい、そうですか』といられる{br}かよ。ここはバックレるに限るぜ）",
-  "en": "",
-  "status": "todo",
+  "en": "(Like I'm gonna sit here and say{br}'yes, ma'am'? Time to disappear.)",
+  "status": "done",
   "notes": ""
  }
 ]

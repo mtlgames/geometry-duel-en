@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ごくろうさま！{br}本当に強いのね。負ける気しないもん。{br}なんか、私まで誇らしい気分になるわ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well done! You really are strong. I can't even imagine you losing. Somehow, it makes me feel proud, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "手堅いザック",
   "jp": "なかなかやるね。{br}君ならいい線まで行くンじゃないかな。",
-  "en": "",
-  "status": "todo",
+  "en": "Not bad at all.{br}I'd say you could go pretty far.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いい線？どうせなら優勝するって言えよ。{br}ところで、『精霊王』って知らないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Pretty far? At least say I'll win it all.{br}By the way, you know anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "手堅いザック",
   "jp": "残念だけど、僕はよく知らない。{br}君、情報屋のＹＯＹＯは知ってる？{br}彼なら、何か教えてくれるかも知れない。",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry, I don't really know much about it. Do you know YOYO, the info broker? He might be able to tell you something.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＹＯＹＯか……サンキュー。",
-  "en": "",
-  "status": "todo",
+  "en": "YOYO, huh... Thanks.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "予選勝利、おめでとうございます。{br}では、次の予選までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on winning your preliminary match. Kindly wait for your next preliminary match.",
+  "status": "done",
   "notes": ""
  }
 ]

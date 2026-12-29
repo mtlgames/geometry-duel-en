@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "やる気のないエミ",
   "jp": "あら、負けちゃった。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh. I lost.",
+  "status": "done",
   "notes": ""
  }
 ]

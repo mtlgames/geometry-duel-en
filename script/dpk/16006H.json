@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "何よ……心配して様子見に来たの？",
-  "en": "",
-  "status": "todo",
+  "en": "What...? Got worried and came to check up on me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "自惚れンじゃねえよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't flatter yourself.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "二度と逢わないって言ったでしょう！",
-  "en": "",
-  "status": "todo",
+  "en": "I told you you'd never see me again!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "解ってる……けど俺は、何も解らないまま、{br}引き下がりたくない！{br}お前のことも、マリエのことも、『精霊王』{br}のことも……！",
-  "en": "",
-  "status": "todo",
+  "en": "I know... But I'm not backing off without understanding any of it! Not you, not Marie, not the 'Spirit King'...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "すまない……。{br}お前のおかげで、戻して貰ったＩＤだけど、{br}この目で最後まで見極めないとスッキリしな{br}いんだ……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry... I know I only got my ID back thanks to you. But I won't feel right till I see for myself how this all ends...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "全く……世話が焼けるなあ！{br}また共犯生活に逆戻りか！",
-  "en": "",
-  "status": "todo",
+  "en": "Jeez... You're such a handful!{br}So it's back to being partners in crime, huh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……いいのか。",
-  "en": "",
-  "status": "todo",
+  "en": "...You're okay with that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "当たり前でしょう。{br}今回は先走った私も悪いンだし。{br}仕方がない。最後まで付き合うわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, duh! It's my fault too, for jumping the gun this time. Oh, all right. I'm with you to the bitter end.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "仕方ないわよ。惚れた弱み……。",
-  "en": "",
-  "status": "todo",
+  "en": "What can you do?{br}That's what I get for falling for him...",
+  "status": "done",
   "notes": ""
  }
 ]

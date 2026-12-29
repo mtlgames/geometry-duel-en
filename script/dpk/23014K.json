@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ちょっとちょっと、ヤバいよ、来てる！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, hey, this is bad! He's here!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なにが？",
-  "en": "",
-  "status": "todo",
+  "en": "Who is?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ほら、イズルとかいう、アンタを倒した{br}男よ！{br}シックボーイに来てるのよ！",
-  "en": "",
-  "status": "todo",
+  "en": "You know, that Izuru guy, the one who beat you! He's here at Sick Boy!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何処だ？",
-  "en": "",
-  "status": "todo",
+  "en": "Where?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "今、バーの所に行った。",
-  "en": "",
-  "status": "todo",
+  "en": "He just went over to the bar.",
+  "status": "done",
   "notes": ""
  }
 ]

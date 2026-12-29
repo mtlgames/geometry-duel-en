@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "こんなところにいて、張り込みでも{br}されたら…",
-  "en": "",
-  "status": "todo",
+  "en": "If I hang around here and the cops stake the place out...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "どうすんのよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Then what are you gonna do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "とりあえず、ここは戦略的撤退だ……。",
-  "en": "",
-  "status": "todo",
+  "en": "For now, this calls for a strategic retreat...",
+  "status": "done",
   "notes": ""
  }
 ]

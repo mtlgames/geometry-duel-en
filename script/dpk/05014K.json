@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "どう？すんなりネットに入れたでしょ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well? You got onto the net no problem, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、上出来。警察も来ないみたいだしな。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, nice work. Doesn't look like the cops are coming, either.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "これで事実上の共犯者ってわけね。",
-  "en": "",
-  "status": "todo",
+  "en": "So that makes us partners in crime for real.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "言うな、共犯者って！",
-  "en": "",
-  "status": "todo",
+  "en": "Don't say 'partners in crime'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "この調子で、どんどん情報を集めてよ。{br}私は私で探りいれてみるから。",
-  "en": "",
-  "status": "todo",
+  "en": "Keep it up and get us lots more info. I'll do some snooping of my own.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ、頼むぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, I'm counting on you.",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "さて、目にモノ見せてやるぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Now then, allow me to teach you a lesson.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}寂しくなかったあ？　なんでも言ってね。{br}私はあなたのなすがまま、思うがママ、{br}右手が恋人、左手は愛人……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See! Weren't you lonely? Just say the word! I'm yours to do with as you please. Right hand's your lover, left hand's your mistress...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ああっ、これってもしかして{br}モニター越しの、愛？{br}なんちゃってね、もー。{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Ooh, could this be... love, through a monitor? Just kidding, tee-hee!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

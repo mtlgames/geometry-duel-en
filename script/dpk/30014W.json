@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "やったー、勝ったー！{br}余裕の勝利！　やっぱり人間、何かひとつは{br}取り柄があるものね。",
-  "en": "",
-  "status": "todo",
+  "en": "Yay, you won! And with room to spare! I suppose everyone really does have at least one thing they're good at.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "常連のブッチ",
   "jp": "さすがは{hero}だ。{br}話に聞くよりスゴイぜ……。",
-  "en": "",
-  "status": "todo",
+  "en": "That's {hero} for you. Even more amazing than they say...",
+  "status": "done",
   "notes": ""
  }
 ]

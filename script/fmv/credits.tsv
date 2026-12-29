@@ -1,0 +1,158 @@
+y	place	jp	en
+273	head	TAKARA STAFF	TAKARA STAFF
+342	role	Senior Executive Producer	Senior Executive Producer
+371	centre	佐藤博久	Hirohisa Sato
+399	role	Executive Producer	Executive Producer
+422	centre	森川雅博	Masahiro Morikawa
+448	role	Producer	Producer
+473	centre	小澤文彦	Fumihiko Ozawa
+498	role	Chief Marketer	Chief Marketer
+521	centre	森岡俊広	Toshihiro Morioka
+544	role	Marketing Staff	Marketing Staff
+565	left	岩崎正浩	Masahiro Iwasaki
+565	right	広瀬憲明	Noriaki Hirose
+581	left	鳥浜克也	Katsuya Torihama
+656	head	スタジオディーン Staff	STUDIO DEEN STAFF
+713	role	Character Design	Character Design
+725	role	Original Picture	Original Art
+746	centre	中島敦子	Atsuko Nakajima
+773	role	Scenario	Scenario
+795	centre	スタッフWHY	Staff WHY
+821	left	山口亮太	Ryota Yamaguchi
+821	right	外山マヤト	Mayato Toyama
+850	role	The Fine Arts	Art
+877	role	Art Establishment	Art Setting
+899	centre	青木智由紀	Tomoyuki Aoki
+925	role	Art Board	Art Boards
+947	centre	デザインオフィスメカマン	Design Office Mecaman
+971	centre	中村光毅	Mitsuki Nakamura
+1004	role	Background	Backgrounds
+1024	centre	デザインオフィスメカマン	Design Office Mecaman
+1046	left	永吉幸樹	Koki Nagayoshi
+1046	right	本多　敬	Takashi Honda
+1071	centre	手塚プロダクション	Tezuka Productions
+1094	left	岡田和夫	Kazuo Okada
+1094	right	斎藤雅己	Masami Saito
+1120	centre	デジタルワークス	Digital Works
+1144	left	相澤賢太郎	Kentaro Aizawa
+1144	right	五十嵐寛	Hiroshi Igarashi
+1160	left	山下正人	Masato Yamashita
+1160	right	手塚悦子	Etsuko Tezuka
+1176	left	吉野美雪	Miyuki Yoshino
+1202	role	Animation	Animation
+1223	centre	V-VOLT	V-VOLT
+1244	centre	吉田隆彦	Takahiko Yoshida
+1310	head	Openning Animation	Opening Animation
+1382	role	Story Board	Storyboard
+1403	centre	西村純二	Junji Nishimura
+1429	role	Director	Director
+1449	centre	守岡　博	Hiroshi Morioka
+1471	role	Animation Director	Animation Director
+1483	role	Original Picture	Key Animation
+1500	centre	室生ふみえ	Fumie Muroi
+1527	role	Background	Backgrounds
+1545	centre	デザインオフィスメカマン	Design Office Mecaman
+1568	left	永吉幸樹	Koki Nagayoshi
+1568	right	本多　敬	Takashi Honda
+1592	centre	手塚プロダクション	Tezuka Productions
+1615	left	岡田和夫	Kazuo Okada
+1615	right	斎藤雅己	Masami Saito
+1641	role	Animation	Animation
+1668	left	町田明彦	Akihiko Machida
+1668	right	土屋　圭	Kei Tsuchiya
+1684	left	佐久間治彦	Haruhiko Sakuma
+1714	centre	め組	Megumi
+1727	left	宮本逸雄	Itsuo Miyamoto
+1727	right	大山佳久	Yoshihisa Ohyama
+1741	left	近藤慎与	Shinyo Kondo
+1741	right	椎野隆介	Ryusuke Shiino
+1759	left	藤本将功	Masanori Fujimoto
+1759	right	内匠留美子	Rumiko Takumi
+1787	role	production Manager	Production Manager
+1807	centre	高橋康文	Yasufumi Takahashi
+1833	role	Animation Producer	Animation Producer
+1855	centre	野口和紀	Kazunori Noguchi
+1902	role	Animation Produce	Animation Production
+1933	centre	スタジオディーン	Studio Deen
+1973	role	Geometrix Design	Geometrix Design
+2006	centre	江面　久	Hisashi Ezura
+2047	role	Cooperation	Cooperation
+2079	centre	プロダクションＩＧ	Production I.G
+2108	centre	寺川英和（ＩＧ）	Hidekazu Terakawa (I.G)
+2174	role	Voice Performer	Voice Cast
+2201	centre	青二プロダクションスタッフ	Aoni Production Staff
+2236	cast	マリエ	Marie
+2236	actor	皆口裕子	Yuko Minaguchi
+2260	cast	サラ	Sara
+2260	actor	鉄砲塚葉子	Yoko Teppozuka
+2281	cast	ナビ・神	Navi / God
+2281	actor	浦和めぐみ	Megumi Urawa
+2303	cast	イズル	Izuru
+2303	actor	置鮎龍太郎	Ryotaro Okiayu
+2343	cast	ドーナン	Dornan
+2343	actor	曽我部和恭	Kazuyuki Sogabe
+2361	cast	マスター	Barkeep
+2361	actor	大場真人	Mahito Ohba
+2380	cast	ゾフィ	Zoffy
+2380	actor	野島健児	Kenji Nojima
+2399	cast	ミサキ・トニー	Misaki / Tony
+2399	actor	佐藤正治	Masaharu Sato
+2418	cast	ＹＯＹＯ	YOYO
+2418	actor	石川英朗	Hideo Ishikawa
+2437	cast	キーベ	Keebe
+2437	actor	田中一成	Kazunari Tanaka
+2456	cast	コンパニオン	Hostess
+2456	actor	宇和川恵美	Emi Uwagawa
+2475	cast	刑事	Detective
+2475	actor	風間信彦	Nobuhiko Kazama
+2547	role	Audio Director	Audio Director
+2571	centre	高寺　雄（TECHNO SOUND）	Takeshi Takadera (Techno Sound)
+2595	role	Mixer	Mixer
+2615	centre	浅利公治（AOI STUDIO）	Koji Asari (Aoi Studio)
+2638	role	Casting Coodinator	Casting Coordinator
+2659	centre	神川隆之（AONI PRODUCTION）	Takayuki Kamikawa (Aoni Production)
+2682	role	Schedule Coodinator	Schedule Coordinator
+2704	centre	篠原佐代子（AONI PRODUCTION）	Sayoko Shinohara (Aoni Production)
+2771	head	SEVEn STAFF	SEVEn STAFF
+2843	role	Producer	Producer
+2877	left	赤井　豊	Yutaka Akai
+2877	right	桜井広行	Hiroyuki Sakurai
+2911	role	Planning	Planning
+2936	centre	内藤京典	Kyosuke Naito
+2959	role	Direction	Direction
+2985	centre	首藤一城	Kazuki Shuto
+3012	role	Original	Original Concept
+3036	centre	石井健一郎	Kenichiro Ishii
+3061	role	Graphic Design	Graphic Design
+3081	role	Openning CG	Opening CG
+3107	left	牧野和典	Kazunori Makino
+3107	right	川崎咲枝	Sakie Kawasaki
+3138	role	Main Program	Main Program
+3157	centre	伊藤隆之	Takayuki Ito
+3182	role	Music&Sound Effect	Music & Sound Effects
+3202	centre	山本愛子	Aiko Yamamoto
+3256	role	Special Thanks	Special Thanks
+3297	left	多田敬一	Keiichi Tada
+3297	right	熊田　聡	Satoshi Kumada
+3313	left	田浦達也	Tatsuya Taura
+3313	right	山崎　弘	Hiroshi Yamazaki
+3329	left	中村睦美	Mutsumi Nakamura
+3329	right	飯田哲也	Tetsuya Iida
+3344	left	青木　優	Yu Aoki
+3344	right	佐藤孝夫	Takao Sato
+3360	left	大草俊一	Shunichi Okusa
+3360	right	庖力達也	Tatsuya Horiki
+3376	left	高田直幸	Naoyuki Takada
+3376	right	池上剛史	Takeshi Ikegami
+3392	left	池澤寿彦	Toshihiko Ikezawa
+3392	right	早坂憲洋	Norihiro Hayasaka
+3407	left	五十嵐毅	Takeshi Igarashi
+3407	right	笠川弘史	Hiroshi Kasagawa
+3423	left	田中　徹	Toru Tanaka
+3423	right	北川未来	Miki Kitagawa
+3437	left	原田　剛	Tsuyoshi Harada
+3437	right	柳原雅美	Masami Yanagihara
+3492	role	Presented by	Presented by
+3543	head	TAKARA	TAKARA
+3596	head	SEVEn	SEVEn
+3700	role	Thank you for playing・・・・	Thank you for playing...

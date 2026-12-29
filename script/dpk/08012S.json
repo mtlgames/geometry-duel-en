@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "わたっ、たっ、大変大変！",
-  "en": "",
-  "status": "todo",
+  "en": "I-I'm in trouble! Big trouble!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ？",
-  "en": "",
-  "status": "todo",
+  "en": "Sara?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "かくまって！",
-  "en": "",
-  "status": "todo",
+  "en": "Hide me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんで？",
-  "en": "",
-  "status": "todo",
+  "en": "Why?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "いいから！",
-  "en": "",
-  "status": "todo",
+  "en": "Just do it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ちょっ……おい！",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... Hey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "チンピラ",
   "jp": "……サラって女、知らねぇか？",
-  "en": "",
-  "status": "todo",
+  "en": "...You seen a girl named Sara?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "アンタ、誰？",
-  "en": "",
-  "status": "todo",
+  "en": "Who are you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "チンピラ",
   "jp": "……知らねぇか？",
-  "en": "",
-  "status": "todo",
+  "en": "...You seen her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ちっとも知らん。",
-  "en": "",
-  "status": "todo",
+  "en": "Never heard of her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "チンピラ",
   "jp": "邪魔したな。",
-  "en": "",
-  "status": "todo",
+  "en": "Sorry to bother you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ふう、助かった……。",
-  "en": "",
-  "status": "todo",
+  "en": "Phew, that was close...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……今の誰？",
-  "en": "",
-  "status": "todo",
+  "en": "...Who was that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "えっ、ああああ……あれ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Uh, uhhh... Him?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "前に付き合ってた彼氏とか？",
-  "en": "",
-  "status": "todo",
+  "en": "An ex-boyfriend or something?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "そそ、そうなのよ！ヨリ戻してくれって、{br}しつこいのなんのって……。",
-  "en": "",
-  "status": "todo",
+  "en": "Y-Yeah, that's it! He keeps begging me to take him back, and he just will not quit...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……お前って、結構ワルだよな。",
-  "en": "",
-  "status": "todo",
+  "en": "...You're kind of a bad girl, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "だから！{br}もう付き合ってないって言ってるでしょう！{br}関係ないよ、あんなヤツら……。",
-  "en": "",
-  "status": "todo",
+  "en": "Come on! I just told you we're not together anymore! I've got nothing to do with those guys...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうでもいいけど、{br}次は、もう少し男選んだほうがいいぞ。",
-  "en": "",
-  "status": "todo",
+  "en": "Whatever. Just pick your men a little better next time.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……サンキュー！",
-  "en": "",
-  "status": "todo",
+  "en": "...Thanks!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "セクシーなミカ",
   "jp": "見事な腕前。どこで鍛えたのかしら。",
-  "en": "",
-  "status": "todo",
+  "en": "Splendid. Wherever did you learn to play like that?",
+  "status": "done",
   "notes": ""
  }
 ]

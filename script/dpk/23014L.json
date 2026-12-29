@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ほら、ほら。{br}一回負けたくらいでくよくよしない。{br}次は絶対勝てるわ。元気だしてね。",
-  "en": "",
-  "status": "todo",
+  "en": "Now, now. Don't mope over losing just once. You'll win the next one for certain. Cheer up, all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "クソッ、こんなはずでは……。",
-  "en": "",
-  "status": "todo",
+  "en": "Damn, it wasn't supposed to go like this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "あぁ、次の対戦者が呼んでいる！",
-  "en": "",
-  "status": "todo",
+  "en": "Ah, my next opponent calls to me!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "これで予選は終了です。{br}決勝大会開始までしばらくお待ちください。",
-  "en": "",
-  "status": "todo",
+  "en": "This concludes the preliminaries.{br}Kindly wait for the final league to begin.",
+  "status": "done",
   "notes": ""
  }
 ]

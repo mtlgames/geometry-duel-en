@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "よう、俺と一戦やらないか？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how about a match with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "貴様、できるな……。俺にはわかる。{br}眼を見ればそれぐらいわかる。",
-  "en": "",
-  "status": "todo",
+  "en": "You... You are good. I can tell.{br}One look in your eyes tells me that much.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何かヘンなのに声かけちまったな。",
-  "en": "",
-  "status": "todo",
+  "en": "Great, I picked a weirdo.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "さあ、始めよう！{br}俺の熱いハートが冷めないうちに！",
-  "en": "",
-  "status": "todo",
+  "en": "Come, let us begin!{br}Before my burning heart grows cold!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}ところでさ、マスター。ＧＭＤを三時間{br}以上続けると、脳細胞が１００万個{br}溶けるって。　知ってた？",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See!{br}Say, Master, if you play GMD for over three hours, a million of your brain cells melt! Did you know that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "相手の脳ミソ、もーグズグズ！{br}こんなヤツ、楽勝よん。{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "Your opponent's brain is aaall mushy! This one'll be easy-peasy!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]

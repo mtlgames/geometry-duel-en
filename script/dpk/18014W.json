@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "やったね！　でも、勝ったからって舞い{br}上がっちゃダメよ。{br}『勝って兜の緒を締めよ』って言うでしょ。{br}次もこの調子で行こうね。",
-  "en": "",
-  "status": "todo",
+  "en": "You did it! But don't let it go to your head. 'Never rest on your laurels,' as they say. Let's keep this up next time, too.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "マルチ戦術のワン",
   "jp": "……負けちゃった。",
-  "en": "",
-  "status": "todo",
+  "en": "...I lost.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "予選勝利、おめでとうございます。{br}では、次の予選までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on winning your preliminary match. Kindly wait for your next preliminary match.",
+  "status": "done",
   "notes": ""
  }
 ]

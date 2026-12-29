@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ご無沙汰。元気してた？{br}いつも通りやれば絶対勝てるからね。{br}あなた、ＧＭＤの才能だけはあるんだから。{br}じゃ、がんばってね。",
-  "en": "",
-  "status": "todo",
+  "en": "It's been a while. Have you been well? Just play as you always do and you'll win. You do have a talent for GMD, if nothing else. Well then, good luck.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ザコに用はねえんだ。さっさと始めようぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "I've got no time for small fry.{br}Let's get this over with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "もうザコとは呼ばせない！",
-  "en": "",
-  "status": "todo",
+  "en": "Never again shall you call me small fry!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます",
-  "en": "",
-  "status": "todo",
+  "en": "It is now time for a preliminary match of the World GMD Championship.",
+  "status": "done",
   "notes": ""
  }
 ]

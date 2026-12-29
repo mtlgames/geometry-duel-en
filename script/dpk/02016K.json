@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "アイツの場合、持ってるＧＭうんぬんという{br}より、むしろ腕の問題だと思うけどな……。",
-  "en": "",
-  "status": "todo",
+  "en": "With him, I'd say the problem isn't so much his GMs as his skills...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "おっ、いたいた！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, there you are!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……？",
-  "en": "",
-  "status": "todo",
+  "en": "...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "久しぶり。元気してた？",
-  "en": "",
-  "status": "todo",
+  "en": "Long time no see. How've you been?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ、サラか……。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's just you, Sara...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あら、ご挨拶ねー。{br}人が折角いいモノ持ってきてあげてるのに。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's a nice hello. And here I went and brought you something good.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……なに？",
-  "en": "",
-  "status": "todo",
+  "en": "...What?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……知りたい？",
-  "en": "",
-  "status": "todo",
+  "en": "...Wanna know?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……だから、なに？",
-  "en": "",
-  "status": "todo",
+  "en": "...I said, what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ジャーン！これ、なんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "Ta-daa! What's this?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ＧＭのカートリッジじゃないか。",
-  "en": "",
-  "status": "todo",
+  "en": "It's a GM cartridge.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "鈍いな君！これに入ってンのよ！{br}数あるＧＭの中で滅多と手に入らない、{br}幻の超レアＧＭ！！",
-  "en": "",
-  "status": "todo",
+  "en": "You're so slow! It's what's IN it! The one GM almost nobody can get their hands on! The legendary, ultra-rare GM!!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "まさか……『精霊王』！？",
-  "en": "",
-  "status": "todo",
+  "en": "No way... The 'Spirit King'!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "当たり！",
-  "en": "",
-  "status": "todo",
+  "en": "Bingo!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ウソ！いつ、どこで！",
-  "en": "",
-  "status": "todo",
+  "en": "You're kidding! When? Where!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ナイショ！{br}どう？私としてみたい？{br}",
-  "en": "",
-  "status": "todo",
+  "en": "That's a secret!{br}So? Wanna do it with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……いいのか？",
-  "en": "",
-  "status": "todo",
+  "en": "...You sure?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "言っとくけど、覚悟キメたほうがいいよ。{br}この『精霊王』ってマジで凄いんだから。{br}アンタも少し強めのＧＭ、買い足しておいた{br}ほうがいいんじゃない？",
-  "en": "",
-  "status": "todo",
+  "en": "Just so you know, you'd better brace yourself. This 'Spirit King' is seriously amazing! Maybe you should buy some stronger GMs first, huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "生半可なＧＭじゃ一撃粉砕だからね。",
-  "en": "",
-  "status": "todo",
+  "en": "Any half-baked GM will get smashed to bits in one hit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "じゃ、その気になったら声をかけて。",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, just say the word when you're in the mood.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ヘッ……試してやろうじゃないの！{br}『精霊王』の力ってヤツを！",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... Fine, let's put it to the test! The power of the 'Spirit King'!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "見つけたわよ！",
-  "en": "",
-  "status": "todo",
+  "en": "I found you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "あれ、マリエ？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh? Marie?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "いつまでゲームやってるつもり？",
-  "en": "",
-  "status": "todo",
+  "en": "Just how long do you intend to keep playing games?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いいだろ、別に……。",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong with it...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "……今の子、誰？",
-  "en": "",
-  "status": "todo",
+  "en": "...Who was that girl?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "え……サラのことか？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh...? You mean Sara?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "誰なの！？",
-  "en": "",
-  "status": "todo",
+  "en": "Who is she!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いつも、一緒にゲームやってる仲間だよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Just a friend I always play games with.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ずいぶん、楽しそうじゃない……。",
-  "en": "",
-  "status": "todo",
+  "en": "You certainly seemed to be enjoying yourself...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前には関係ないだろ！",
-  "en": "",
-  "status": "todo",
+  "en": "That's got nothing to do with you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "……！何よ、人が心配しているのに！",
-  "en": "",
-  "status": "todo",
+  "en": "...! Honestly! And here I was, worried about you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何怒ってるンだよ！変だぞ、お前。",
-  "en": "",
-  "status": "todo",
+  "en": "What are you so mad about!? You're acting weird.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "……知らないッ！",
-  "en": "",
-  "status": "todo",
+  "en": "...See if I care!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだよ、マリエのヤツ……。",
-  "en": "",
-  "status": "todo",
+  "en": "What's eating Marie...?",
+  "status": "done",
   "notes": ""
  }
 ]

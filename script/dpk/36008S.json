@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "まちなよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hold it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ！どうしてここに……。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara! What are you doing here...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "どうしてじゃないわよ！{br}アンタたち、今どうなってるの？",
-  "en": "",
-  "status": "todo",
+  "en": "Don't you 'what are you doing here' me! What's going on with you two?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何のことだ。",
-  "en": "",
-  "status": "todo",
+  "en": "What do you mean?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "マリエ！{br}ずっとイッたきりなんだって？",
-  "en": "",
-  "status": "todo",
+  "en": "Marie! I heard she went in and never came back out. Is that true?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "逢ったのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You saw her?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "電話。かかって来たの。{br}ビックリよ、マリエかと思ったら、出たの{br}{navi}なんだもの……{br}で、来て見りゃあ、何よあれ！",
-  "en": "",
-  "status": "todo",
+  "en": "I got a call. I thought it was Marie, but it was {navi}! Talk about a shock! Then I get here and see Marie like THAT!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "見たのか。",
-  "en": "",
-  "status": "todo",
+  "en": "So you saw.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あんなの見たことないよ！{br}どういうこと？ネットの中にイッたきりなん{br}て！殻に閉じこもっちゃって！",
-  "en": "",
-  "status": "todo",
+  "en": "I've never seen anything like it! What's going on? She goes into the net and never comes out? All shut up in her shell!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "アンタ、マリエのことどう思ってるわけ？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how do you feel about Marie?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだよ、急に！",
-  "en": "",
-  "status": "todo",
+  "en": "Where's this coming from!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "はっきり言って！",
-  "en": "",
-  "status": "todo",
+  "en": "Just say it straight!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……好きだ。",
-  "en": "",
-  "status": "todo",
+  "en": "...I love her.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……は{br}……なんだ。{br}言えるじゃない。{br}言えるじゃない、ハッキリと！",
-  "en": "",
-  "status": "todo",
+  "en": "...Ha.{br}...See?{br}You can say it.{br}You can say it straight out!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "バカみたい。やってらんない……。",
-  "en": "",
-  "status": "todo",
+  "en": "I feel so stupid. I can't deal with this...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "言ってやれよ、アンタの口から！",
-  "en": "",
-  "status": "todo",
+  "en": "So go tell her! She needs to hear it from you!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ……！",
-  "en": "",
-  "status": "todo",
+  "en": "Sara...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あれ、変だな……私、なんで涙なんか……。",
-  "en": "",
-  "status": "todo",
+  "en": "Huh, that's weird... Why am I crying...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ごめん……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry...",
+  "status": "done",
   "notes": ""
  }
 ]

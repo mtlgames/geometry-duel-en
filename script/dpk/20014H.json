@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "それじゃあ、予選に参加するわね。",
-  "en": "",
-  "status": "todo",
+  "en": "All right, I'll enter you in the preliminary match now.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "頑張ってね。{br}アンタ、ゲームだけは才能あるンだから。",
-  "en": "",
-  "status": "todo",
+  "en": "Good luck. Games are the one thing you do have a talent for, after all.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "生意気なヤツ……デリートするぞ、この！",
-  "en": "",
-  "status": "todo",
+  "en": "You little smart mouth... I'll delete you for that!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "高飛車なメイ",
   "jp": "何をブツブツ言ってるの？{br}アブないわよ、アンタ。",
-  "en": "",
-  "status": "todo",
+  "en": "What are you mumbling about over there? You're creepy, you know that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます。",
-  "en": "",
-  "status": "todo",
+  "en": "It is now time for a preliminary match of the World GMD Championship.",
+  "status": "done",
   "notes": ""
  }
 ]

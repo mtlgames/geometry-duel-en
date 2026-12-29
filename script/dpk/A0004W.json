@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "アハハハハハッ！{br}まだまだマスターに挑戦するには百億光年{br}早いってのよねー。{br}……百億光年……あれっ？",
-  "en": "",
-  "status": "todo",
+  "en": "Ahahahaha! You're ten billion light-years too early to challenge my Master!{br}...Ten billion light-years...{br}Wait, what?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "プロ気取りのアル",
   "jp": "マグレで勝ったくらいで、いい気にならな{br}いことだね。",
-  "en": "",
-  "status": "todo",
+  "en": "Don't let one lucky win{br}go to your head.",
+  "status": "done",
   "notes": ""
  }
 ]

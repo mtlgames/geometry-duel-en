@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "最近サラ、来てないけど、どうしたんだ？{br}あいつも追われてるんじゃないのか。",
-  "en": "",
-  "status": "todo",
+  "en": "Sara hasn't been around lately. What's up with her? Isn't she on the run too?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "知らねえ。アイツのことだから、どっかで{br}うまくやってンじゃねえの？",
-  "en": "",
-  "status": "todo",
+  "en": "Beats me. Knowing her, she's doing just fine for herself somewhere.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ゾフィ",
   "jp": "ずいぶんつきはなしてンな。何か{br}あったのか？",
-  "en": "",
-  "status": "todo",
+  "en": "That's pretty cold.{br}Something happen between you two?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "別にそんなんじゃねえよ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Nah, it's nothing like that...",
+  "status": "done",
   "notes": ""
  }
 ]

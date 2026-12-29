@@ -6,8 +6,8 @@
   "box": "event_title",
   "speaker": "",
   "jp": "お楽しみはこれからだ",
-  "en": "",
-  "status": "todo",
+  "en": "The Fun Starts Here",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "俺だ。ＹＯＹＯだ。{br}とうとうクリアしたらしいな。",
-  "en": "",
-  "status": "todo",
+  "en": "It's me. YOYO.{br}So you finally cleared the game.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "２周目以降は、１周目にはないお楽しみが{br}用意してある。",
-  "en": "",
-  "status": "todo",
+  "en": "From the second playthrough on, there's fun in store that you didn't get the first time around.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "まず、ＧＭとデュエリストポイントは前の周{br}から引き継ぐ。引き続きＧＭ集めに精を出し{br}てくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "First off, your GMs and Duelist Points carry over from the last playthrough. So keep on collecting those GMs.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "２周目以降にしか出ないＧＭってのもある。{br}賭けで手に入れたり、店で買うことが出来{br}る。",
-  "en": "",
-  "status": "todo",
+  "en": "Some GMs only show up from the second playthrough on. You can win them in bets or buy them in shops.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "１周目でほとんど出てこなかった対戦者が、{br}戦いを挑んで来ることがある。勝てばいいこ{br}とがあるかもしれん。",
-  "en": "",
-  "status": "todo",
+  "en": "Duelists you hardly saw the first time may come and challenge you. Beat them, and something good might happen.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "あーそれから、『精霊王』はエンディングの{br}時点で消されている。{br}コイツを持ったままいられると、いろいろ面{br}倒でな。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, and the 'Spirit King' got deleted when you hit the ending. Letting you hang on to that thing would cause all kinds of hassles.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "そのかわり、面白えＧＭをプレゼントするぜ。{br}あとで、カートリッジを見といてくんな。{br}使い方はあんた次第だ。",
-  "en": "",
-  "status": "todo",
+  "en": "To make up for it, I've got a wild GM for you. Check your cartridge later. How you use it is up to you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ＹＯＹＯ",
   "jp": "じゃ、健闘を祈る。",
-  "en": "",
-  "status": "todo",
+  "en": "All right, good luck out there.",
+  "status": "done",
   "notes": ""
  }
 ]

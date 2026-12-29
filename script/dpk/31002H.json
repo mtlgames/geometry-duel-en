@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "……よう、また逢ったな。",
-  "en": "",
-  "status": "todo",
+  "en": "...Well, well. We meet again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "てめえ、マリエの部屋でなにやってる！",
-  "en": "",
-  "status": "todo",
+  "en": "You! What the hell are you doing in Marie's room!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "仕事だよ。{br}また色々とかぎ回ってるらしいじゃねぇか。{br}今度はティンティン社だって？",
-  "en": "",
-  "status": "todo",
+  "en": "My job. I hear you've been sniffing around again. Ting Ting this time, is it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……？",
-  "en": "",
-  "status": "todo",
+  "en": "...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "……全く、若いってのは困ったもんだ。{br}立ち向かう相手の大きさなんてまるっきり{br}考えてねぇんだからな、ケガするぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Sheesh. Kids these days. You never stop to think how big the other guy is. You'll get hurt, kid.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "余計なお世話だ。",
-  "en": "",
-  "status": "todo",
+  "en": "Mind your own business.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "大人の忠告だ。{br}……クローンの女、何処にいる？",
-  "en": "",
-  "status": "todo",
+  "en": "Just some grown-up advice. ...So where's the clone girl?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "テメェ……！",
-  "en": "",
-  "status": "todo",
+  "en": "Why, you...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "おっと！俺を殴ったら、三年は臭いメシを{br}食うことになるぜ？",
-  "en": "",
-  "status": "todo",
+  "en": "Whoa there! Hit me and you'll be eating prison slop for at least three years.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "アイツはクローンなんかじゃない、人間だ。{br}テメェらが何と言おうとな。",
-  "en": "",
-  "status": "todo",
+  "en": "She's no clone, she's human. I don't care what you people say.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "フッ……ったく、若いってえのは……。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh... Sheesh. Kids these days...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "そういえば、ジャンク屋のトニーってヤツ、{br}新しい『精霊王』を手に入れたとか言ってた{br}な。",
-  "en": "",
-  "status": "todo",
+  "en": "Come to think of it, that junk dealer, Tony... Word is he got his hands on a new 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どういうつもりだ……テメエの言うこと、信{br}用するとでも思ってるのか？",
-  "en": "",
-  "status": "todo",
+  "en": "What are you up to...? You really think I'm gonna trust anything you say?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "ドーナン",
   "jp": "んん？今のは独言だ。{br}年を取ると多くなるんだよ……。{br}お前も気をつけな。",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? Just talking to myself. Happens a lot when you get old... Watch out for it, kid.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ねえ、どうだったの。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, how'd it go?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ドーナンが教えてくれたよ。{br}最後の『精霊王』はジャンク屋のトニーが{br}持ってるってな。",
-  "en": "",
-  "status": "todo",
+  "en": "Dornan told me something. The last 'Spirit King' is with Tony, the junk dealer.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "トニー！？{br}で、もしかしてこれから行こうっての？",
-  "en": "",
-  "status": "todo",
+  "en": "Tony!? Hey, don't tell me you're going there now?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ああ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……本気？",
-  "en": "",
-  "status": "todo",
+  "en": "...You serious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "行くしかないだろ。",
-  "en": "",
-  "status": "todo",
+  "en": "What else can I do?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "あーっ、全くもう！{br}だったら、私も行くよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Aaagh, honestly! Then I'm coming too!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "お前、やばいんじゃないのか。{br}トニーのヤツ、お前のこと、まだ恨んでるか{br}も……。",
-  "en": "",
-  "status": "todo",
+  "en": "Isn't that dangerous for you? Tony might still have it in for you...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "いいの。{br}ケリつけなきゃいけないって思ってたし。{br}行くって言ったら行く！{br}ほら、早く！",
-  "en": "",
-  "status": "todo",
+  "en": "It's fine. I've been thinking I had to settle things anyway. I said I'm going, so I'm going! Come on, hurry up!",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、何処の誰かと思えば……{br}久しぶりだな、サラ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh. Well, look who we have here... It's been a while, Sara.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "用があるのは、俺だ。{br}精霊王を譲ってくれ！",
-  "en": "",
-  "status": "todo",
+  "en": "I'm the one who's got business with you. Let me have the Spirit King!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "『精霊王』だあ？{br}クックックッ……お前にはいつも驚かされる{br}な。",
-  "en": "",
-  "status": "todo",
+  "en": "The 'Spirit King,' huh? Heh heh heh... You never fail to surprise me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうしても必要なんだ。",
-  "en": "",
-  "status": "todo",
+  "en": "I need it, no matter what.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "金積まれてもダメだ。{br}コイツは非売品だからな。クックックッ。",
-  "en": "",
-  "status": "todo",
+  "en": "Not even for a pile of cash. This baby's not for sale. Heh heh heh.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "じゃあ、私を賭けるっていうのはどう？",
-  "en": "",
-  "status": "todo",
+  "en": "Okay, then how about we put me on the line?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "サラ！？",
-  "en": "",
-  "status": "todo",
+  "en": "Sara!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "私らが勝ったら、アンタの『精霊王』を貰{br}う。{br}アンタが勝ったら……、私のこと好きにすれ{br}ばいいわ。",
-  "en": "",
-  "status": "todo",
+  "en": "If we win, we get your 'Spirit King.' If you win... you can do whatever you want with me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "止せよ、サラ！{br}そんなことしても、何の得にもならねえぞ。",
-  "en": "",
-  "status": "todo",
+  "en": "Cut it out, Sara! You've got nothing to gain from that.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "損得で動いてんじゃないの！",
-  "en": "",
-  "status": "todo",
+  "en": "This isn't about what I get out of it!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "……アンタのこと、信じてるから。",
-  "en": "",
-  "status": "todo",
+  "en": "...It's because I believe in you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "プレッシャー……。",
-  "en": "",
-  "status": "todo",
+  "en": "No pressure...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、いいだろう。{br}ただし、俺が勝ったらお前の持ってる{br}『精霊王』も全部貰うぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, you're on. But if I win, I also get every last 'Spirit King' you've got.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ちょっ……条件厳しくないか！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey... aren't those terms kinda harsh!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、あれはもともと、ウチのお宝{br}だからな！",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh. That thing was my treasure to begin with!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "じゃあもうひとつ……俺が勝ったら、サラが{br}足を洗うのを認めるってのはどうだ。",
-  "en": "",
-  "status": "todo",
+  "en": "Then one more thing... If I win, you let Sara go straight. How about it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、いいだろう。{br}きっちり落とし前つけて貰うぜ、サラ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, you're on. You're gonna pay up for what you did, Sara, in full.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "ちょっと、そこまでしろって言ってないよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, I never said you had to go that far.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "信じてるンだろ、俺のこと。",
-  "en": "",
-  "status": "todo",
+  "en": "You believe in me, don't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "カッコつけてンじゃないよ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Quit trying to act so cool...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ちょっと、本気なの？",
-  "en": "",
-  "status": "todo",
+  "en": "Wait, are you serious?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "聞いてた？",
-  "en": "",
-  "status": "todo",
+  "en": "You heard that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "女の子を賭けの道具に使うなんて！",
-  "en": "",
-  "status": "todo",
+  "en": "How could you put a girl on the line like that!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "負けられないってことでしょ。",
-  "en": "",
-  "status": "todo",
+  "en": "Just means I can't lose, right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "負けたら、承知しないから！",
-  "en": "",
-  "status": "todo",
+  "en": "If you lose, I will never forgive you!",
+  "status": "done",
   "notes": ""
  }
 ]

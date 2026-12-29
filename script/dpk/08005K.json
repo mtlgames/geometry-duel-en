@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "ん、このＩＤ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hm? This ID...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（マズい……偽造だってバレたか？）",
-  "en": "",
-  "status": "todo",
+  "en": "(Damn... Did he figure out it's fake?)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "クックックッ、いいナンバーだ。{br}ＳＲ３１１……往年の名車だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Heh heh heh, nice number.{br}SR311... Now that was a classic car.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "（……驚かすなよ！）",
-  "en": "",
-  "status": "todo",
+  "en": "(...Don't scare me like that!)",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "で……何か思い出したか？",
-  "en": "",
-  "status": "todo",
+  "en": "So... Remember anything?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "確かに頬に傷がある男だ。名前はホセ。{br}頭にプラグ穴開けて、ドラッグ直接流し込ん{br}でるイカレた野郎さ。{br}クックックッ……。",
-  "en": "",
-  "status": "todo",
+  "en": "It was a man with a scar on his cheek, all right. Name's Jose. A nutcase with a plug hole in his head who pumps drugs straight in. Heh heh heh...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうか、サラはそいつから『精霊王』を貰っ{br}たんだ……。",
-  "en": "",
-  "status": "todo",
+  "en": "So he's the one who gave Sara the 'Spirit King'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "ホセは港のほうに出入りしてるって話だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Word is, Jose hangs around the harbor.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "港？",
-  "en": "",
-  "status": "todo",
+  "en": "The harbor?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "トニー",
   "jp": "本当さ、クックックッ……！",
-  "en": "",
-  "status": "todo",
+  "en": "It's the truth, heh heh heh...!",
+  "status": "done",
   "notes": ""
  }
 ]

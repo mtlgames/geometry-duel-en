@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "まさか……{br}おまえも『精霊王』を持っていたなんて！",
-  "en": "",
-  "status": "todo",
+  "en": "No way...{br}You had a 'Spirit King' too!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "勝ったのは実力の差だ。{br}『精霊王』の力ではない……。",
-  "en": "",
-  "status": "todo",
+  "en": "I won because I am better than you.{br}Not because of the 'Spirit King'...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "こんなの認めねえッ！もう一度勝負だ！",
-  "en": "",
-  "status": "todo",
+  "en": "Like hell I'm accepting that!{br}I want a rematch!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "生憎だがそれは出来ない。",
-  "en": "",
-  "status": "todo",
+  "en": "Unfortunately, that is not possible.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なにっ！",
-  "en": "",
-  "status": "todo",
+  "en": "What!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "気付かないのか？{br}『精霊王』を堂々と賭けているのに、何故{br}ネット警察が動かないのか……。",
-  "en": "",
-  "status": "todo",
+  "en": "Have you not noticed? We staked 'Spirit Kings' out in the open. Why have the Net Police not made a move...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そ、そういえば……！",
-  "en": "",
-  "status": "todo",
+  "en": "N-now that you mention it...!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "俺が監視プログラムを遮断するスクリーンを{br}張っているんだ。{br}だが、そろそろタイムリミットだ。{br}それに、何度戦っても、結果は同じ。",
-  "en": "",
-  "status": "todo",
+  "en": "I put up a screen that blocks their surveillance program. But time is almost up. And no matter how often we duel, the result will be the same.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "貴様は、俺には勝てん。",
-  "en": "",
-  "status": "todo",
+  "en": "You cannot beat me.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "そうか……前に一度聞いたことがあるぞ。{br}凶悪な強さのＧＭデュエリストがいるってな。{br}お前は、『神』か？",
-  "en": "",
-  "status": "todo",
+  "en": "Wait... I've heard about a GM duelist who's an absolute monster... Are you 'God'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "『神』？知らんな。俺の名はイズル。{br}縁があったら、また会おう。",
-  "en": "",
-  "status": "todo",
+  "en": "'God'? Never heard of him.{br}My name is Izuru.{br}If fate allows, we will meet again.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "待て！",
-  "en": "",
-  "status": "todo",
+  "en": "Wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "なんなの、アイツ……『精霊王』持ってた{br}みたいだけど。",
-  "en": "",
-  "status": "todo",
+  "en": "What's that guy's deal...?{br}Looked like he had a 'Spirit King.'",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "人がせっかく苦労して捜し当てた『精霊王』{br}横取りしやがって……許せねえッ！",
-  "en": "",
-  "status": "todo",
+  "en": "I go through hell to track down a 'Spirit King' and he just swipes it... He's not getting away with this!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "でも、負けちゃったじゃない。",
-  "en": "",
-  "status": "todo",
+  "en": "But hey, you did lose.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "まだだ！{br}まだ、俺の『精霊王』は１つ残っている…！{br}サラ、イズルってハンドルネームを{br}そっちで洗い出してくれないか。",
-  "en": "",
-  "status": "todo",
+  "en": "It's not over! I've still got one 'Spirit King' left...! Sara, can you dig up whatever you can on the handle 'Izuru'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "サラ",
   "jp": "オッケー。",
-  "en": "",
-  "status": "todo",
+  "en": "You got it.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "マリエ、お前のＩＤを使って、マジでネット{br}に障害が出来ていたかどうか確認してくれ。",
-  "en": "",
-  "status": "todo",
+  "en": "Marie, use your ID and check if there really was some kind of trouble on the net.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "どうした、マリエ……マリエ！",
-  "en": "",
-  "status": "todo",
+  "en": "What's wrong, Marie...? Marie!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ううん、なんでもないの、なんでも……。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, no, it's nothing. Nothing at all...",
+  "status": "done",
   "notes": ""
  }
 ]

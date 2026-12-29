@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "弱すぎてつまんなーい！{br}もっと歯応えのあるヤツいないのー！？{br}うらうらッ、誰でもいいからかかって{br}こォーいッ！",
-  "en": "",
-  "status": "todo",
+  "en": "Too weak! Booo-ring! Isn't there anybody with a little more bite!? C'mon, c'mon, I don't care who, bring it ooon!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "イエッス、楽勝だぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yesss! Too easy.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "フフフッ、やはりな……。{br}……思った通り手も足もでなかった……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hmhmhm, just as I thought...{br}...As I foresaw, I was utterly powerless...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ところで『精霊王』って知らないか？",
-  "en": "",
-  "status": "todo",
+  "en": "By the way, you know anything about the 'Spirit King'?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "ＧＭか？そういうアングラな情報は、ジャン{br}ク屋のトニーが詳しいぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "A GM, is it? For underground secrets like that, Tony the junk dealer is your man.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "キメてるウォレス",
   "jp": "でも、ヤツら不許可でプラグ穴開けたり、ウ{br}ラでテクノドラッグ売ってたり、危ないこと{br}してるらしいから、気をつけた方がいいかも{br}な。",
-  "en": "",
-  "status": "todo",
+  "en": "But beware! They say his crew drills plug holes without a license, sells techno-drugs under the counter and does all manner of other shady things.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ジャンク屋か……。",
-  "en": "",
-  "status": "todo",
+  "en": "A junk dealer, huh...",
+  "status": "done",
   "notes": ""
  }
 ]

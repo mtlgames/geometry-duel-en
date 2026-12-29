@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Wow, you're so strong! You know, it's only when you're playing GMD that you seem dependable. You looked cool out there.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ま、ざっとこんなもんさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, that's how it's done.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "初心者のジョウ",
   "jp": "初心者相手に本気出すなんてナシだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, no fair going all out on a rookie.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "コンパニオン",
   "jp": "決勝リーグ勝利、おめでとうございます。{br}では、次の試合までしばらくお待ちくださ{br}い。",
-  "en": "",
-  "status": "todo",
+  "en": "Congratulations on your victory in the final league. Please wait until your next match.",
+  "status": "done",
   "notes": ""
  }
 ]

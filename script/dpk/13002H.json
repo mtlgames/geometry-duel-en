@@ -6,8 +6,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おい、マリエ？",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, Marie?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -17,8 +17,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "いないのか？",
-  "en": "",
-  "status": "todo",
+  "en": "You home?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -28,8 +28,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なんだ、いるじゃないか。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, so you are here.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -39,8 +39,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "あ……ごめんなさい。ボーッとしてて……。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh... I'm sorry. My mind was somewhere else...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -50,8 +50,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "メールやってたのか？",
-  "en": "",
-  "status": "todo",
+  "en": "Were you checking your e-mail?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -61,8 +61,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ええ……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yes...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,8 +72,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "男か？",
-  "en": "",
-  "status": "todo",
+  "en": "From a guy?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -83,8 +83,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "違うわ。",
-  "en": "",
-  "status": "todo",
+  "en": "It is not.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -94,8 +94,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……冗談だよ。{br}お前、ホント昔から変わらないよなあ。{br}そういうカタイとこ。",
-  "en": "",
-  "status": "todo",
+  "en": "...I'm kidding. Man, you really haven't changed a bit. Always so serious.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -105,8 +105,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ごめんなさい……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -116,8 +116,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "何謝ってるンだよ。{br}あ、そうそう。サラから預かってるんだ。{br}これ……。",
-  "en": "",
-  "status": "todo",
+  "en": "What are you apologizing for?{br}Oh, right. Sara gave me something for you. Here...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -127,8 +127,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "それ、何処で？",
-  "en": "",
-  "status": "todo",
+  "en": "Where did you find that?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -138,8 +138,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ポケットの中に紛れてたンだって。{br}返しそびれてたみたいだぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "She said she found it in one of the pockets. Guess she never got a chance to give it back.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -149,8 +149,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "あ、ありがとう。",
-  "en": "",
-  "status": "todo",
+  "en": "Th-thank you.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -160,8 +160,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……親父さん、元気か？",
-  "en": "",
-  "status": "todo",
+  "en": "...How's your dad doing?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -171,8 +171,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "相変わらず。仕事が忙しいらしくて、滅多に{br}帰ってこないわ。",
-  "en": "",
-  "status": "todo",
+  "en": "The same as ever. He seems to be busy with work, and he hardly ever comes home.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -182,8 +182,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "大変なんだな、研究所勤めって。",
-  "en": "",
-  "status": "todo",
+  "en": "Must be rough, working at a laboratory.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -193,8 +193,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "そうね。",
-  "en": "",
-  "status": "todo",
+  "en": "I suppose so.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -204,8 +204,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "じゃあ、邪魔したな。{br}預かり物は確かに届けたから。",
-  "en": "",
-  "status": "todo",
+  "en": "Well, I'll get out of your hair. That's one delivery, signed and sealed.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,8 +215,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "待って！",
-  "en": "",
-  "status": "todo",
+  "en": "Wait!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -226,8 +226,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "なに、まだ何か用？",
-  "en": "",
-  "status": "todo",
+  "en": "What, is there something else?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -237,8 +237,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "……付き合ってくれない？",
-  "en": "",
-  "status": "todo",
+  "en": "...Would you go out with me?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -248,8 +248,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "は？",
-  "en": "",
-  "status": "todo",
+  "en": "Huh?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -259,8 +259,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "遊園地……明日一日でいいの。{br}なんか、最近疲れることばっかりだし。{br}たまにはそういう息抜きも必要かなって。{br}……ダメかな。",
-  "en": "",
-  "status": "todo",
+  "en": "To the amusement park... Just for the day, tomorrow. It's been so exhausting lately, and I thought we could use a break. ...Would that be all right?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -270,8 +270,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "それって、デートってヤツ？",
-  "en": "",
-  "status": "todo",
+  "en": "Is this what they call a date?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -281,8 +281,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "…………。",
-  "en": "",
-  "status": "todo",
+  "en": "......",
+  "status": "done",
   "notes": ""
  },
  {
@@ -292,8 +292,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……何時に迎えにくればいいんだ？",
-  "en": "",
-  "status": "todo",
+  "en": "...So what time do I pick you up?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -303,8 +303,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "いいの？",
-  "en": "",
-  "status": "todo",
+  "en": "Do you mean it?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -314,8 +314,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "十時に、遊園地の正門で待ち合わせ。",
-  "en": "",
-  "status": "todo",
+  "en": "Let's meet at ten o'clock, at the main gate of the amusement park.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -325,8 +325,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "はいはい……。",
-  "en": "",
-  "status": "todo",
+  "en": "Yeah, yeah...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -336,8 +336,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ごめんなさい、遅くなっちゃって……。",
-  "en": "",
-  "status": "todo",
+  "en": "I'm sorry I'm so late...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -347,8 +347,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……お前、なんか気合い入ってない？",
-  "en": "",
-  "status": "todo",
+  "en": "...Didn't you go kind of all out?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,8 +358,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "そんなことないわよ。",
-  "en": "",
-  "status": "todo",
+  "en": "I did no such thing.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -369,8 +369,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ね、あれ乗りましょ。",
-  "en": "",
-  "status": "todo",
+  "en": "Come on, let's go on that one.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -380,8 +380,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "……いや、俺はいい。{br}見てるから、乗ってこいよ。",
-  "en": "",
-  "status": "todo",
+  "en": "...Nah, I'm good.{br}You go ahead. I'll watch.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -391,8 +391,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "何で嫌がるのよ？あ、もしかして……？",
-  "en": "",
-  "status": "todo",
+  "en": "Why don't you want to? Oh, could it be that you're...?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -402,8 +402,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "うるさいな！高いのは苦手なんだよ！",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, shut up! I can't stand heights, okay!?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -413,8 +413,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "やっぱり！{br}でも、あなたバイク乗ってるんでしょう？",
-  "en": "",
-  "status": "todo",
+  "en": "I knew it!{br}But you ride a motorcycle, don't you?",
+  "status": "done",
   "notes": ""
  },
  {
@@ -424,8 +424,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "速いのはいいけど、高いのはダメなの！",
-  "en": "",
-  "status": "todo",
+  "en": "Fast is fine! High is not!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -435,8 +435,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "ウフフフ、いいこと聞いちゃった。{br}さ、乗るわよ。ダメと聞くとますます……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hee hee, now that is good to know. Come on, we're getting on. When you tell me no, it only makes me want to...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -446,8 +446,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おい、やめろよ、おい！",
-  "en": "",
-  "status": "todo",
+  "en": "Hey, cut it out! Hey!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -457,8 +457,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "おっ、ＧＭＤの対戦台があるじゃねえか。{br}マリエ、ちょっと寄っていこうぜ。",
-  "en": "",
-  "status": "todo",
+  "en": "Oh hey, they've got a GMD duel station! Marie, let's stop there for a bit.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -468,8 +468,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "こんなところまで来てＧＭＤしなくてもいい{br}じゃない……。",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly, we came all this way. You don't have to play GMD here, too...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -479,8 +479,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "ワンゲームだけだからさ。",
-  "en": "",
-  "status": "todo",
+  "en": "Just one game, I swear.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -490,8 +490,8 @@
   "box": "dialogue",
   "speaker": "マリエ",
   "jp": "もう……。",
-  "en": "",
-  "status": "todo",
+  "en": "Honestly...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,8 +501,8 @@
   "box": "dialogue",
   "speaker": "クールなバズ",
   "jp": "よう、暇なんだ。俺とＧＭＤやろうぜ。{br}女の前で恥をかきたくないんだったら、断っ{br}てもいいんだけどよ。",
-  "en": "",
-  "status": "todo",
+  "en": "Yo, I'm bored. Let's play some GMD. 'Course, if you don't wanna look bad in front of your girl, feel free to say no.",
+  "status": "done",
   "notes": ""
  },
  {
@@ -512,8 +512,8 @@
   "box": "dialogue",
   "speaker": "主人公",
   "jp": "やってやろうじゃねえか、返り討ちだぜ！",
-  "en": "",
-  "status": "todo",
+  "en": "Oh, it's on. You're the one who's going down!",
+  "status": "done",
   "notes": ""
  },
  {
@@ -523,8 +523,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}ああっ、返事じでぐれない！{br}でも、言われるままに操作しなきゃ{br}いけないの……。",
-  "en": "",
-  "status": "todo",
+  "en": "Hiii, Master! Long. Time. No. See!{br}Waaah! You won't even answer me! And yet I must do exactly as I'm told...",
+  "status": "done",
   "notes": ""
  },
  {
@@ -534,8 +534,8 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "だって、私はしがないナビゲーター{br}なんですもの……ウルウル……。{br}なんちって。{br}じゃっ、がんばってねーッ！！",
-  "en": "",
-  "status": "todo",
+  "en": "For I am but a lowly navigator...{br}Sniffle, sniffle... Just kidding!{br}Okay, go get 'em!!",
+  "status": "done",
   "notes": ""
  }
 ]
