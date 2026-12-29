@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started (phase 7 passed 2026-12-30).
+- **Phase:** 9. Release passed (2026-12-30): `release/Geometry_Duel_EN_v1.0.zip` built and verified.
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -35,20 +35,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
     typed name, shop, map, pre-duel, battle HUD / card detail / pause / help, deck editor and prompts, save, load,
     trade and versus messages, gallery (grid, status, one art sheet, exit prompt), the tutorial movie (1,264 frames
     matched the reference, no Japanese) and the whole credits scroll.
-- **Next:** Phase 8 (visual QA). The tour must reach, and has not yet seen:
-  - attack and motion phase banners, deck and trade ability icons at zoom, the F icon (GFX-07), the attack effect
-    with its number (EXE_800198E0), endings, chapter cards, character profiles, concept-art pages with notes;
-  - stress saves: a 12-letter name, a Japanese-era save (names stay Japanese, drawn fullwidth), renamed decks.
-  - Look at: the deck delete prompts keep the original's wide gap after a short deck name; deleting a letter from
-    a default deck name on the rename screen removes two ASCII letters at once.
-  - `tools/debug/measure.py --rom build/geometry_duel_en.cue --out work/qa/...` runs the phase 5 scenes on the build.
-- **Phase 7 review (2026-12-30):** the 4 Important findings are fixed: mixed names keep two-byte glyphs on a pair,
-  a marker inside a name stays text, and the disc check covers graphics, pointers and a log of every write
-  (`docs/re/insertion.md`). Name cases are in `tests/test_names.py`; hero `Ａあ` seen in the game.
-- **Open bugs** (the review's 2 Minor findings, not fixed):
-  - a default deck name ("Deck 5") is six ASCII bytes, and one deletion on the rename screen removes two letters;
-  - `tools/check.py` does not run the English box export, a Japanese scan of the built files, a branch-target check
-    or a MIPS `lui`/`addiu` scan for moved strings.
+  - Phase 8 (2026-12-30) passed (`d39d6f9`): full screen/script/menu/stress-save tour (`tools/tour.py`, 460 sheets
+    paired with JP twins, `work/qa/manifest.tsv`), all 2,755/2,755 strings shown (`textcover.py`, 0 waived), `boxes.py`
+    0 problems, `tools/leftover.py` clean, all 460 visual-QA sheets and 13 story-pass chapters passed by Codex, and the
+    remaining Phase 7 review Minor items (letter-by-letter deck rename in `tools/deck.asm`, moved-string/reference
+    checks in `tests/test_references.py`, real-width name wrapping) fixed in `58409fd`/`f3dc22a`/`d39d6f9`.
+  - Phase 9 (2026-12-30) passed: `python -X utf8 tools/release.py --version 1.0 --force` exited 0.
+    - Agent playtests covered cold boot + title/gallery/name entry + all 35 chapters (`c00`..`c34`), final boss, ending
+      and full credits scroll (`work/play/rc_coldboot`, `rc_c02_08`, `rc_c09_15`, `rc_c16_22`, `rc_c23_28`,
+      `rc_c29_34b`). All 6 flagged items were verified against the original Japanese disc as original behavior and
+      recorded in `docs/bugs.md`.
+    - 4 page screenshots committed in `docs/screenshots/01-title.png`..`04-menu.png`; `qa_gate.py scope` reports 0
+      scenes to re-tour; `docs/polish.md` and `docs/bugs.md` all ticked.
+    - Built & verified `build/geometry_duel_en.bin` (512,891,232 bytes, CRC32 `81C81272`, SHA-1
+      `6eb332825916a0b77a63ae4cf7daa394fbd50ea1`), `release/Geometry_Duel_EN_v1.0.xdelta` (3,307,494 bytes, SHA-1
+      `d7622b9b1f71715d1a194d93e2d57cd991856b29`, re-applied and verified byte-for-byte, `patchaudit.py` clean), and
+      `release/Geometry_Duel_EN_v1.0.zip` (3,310,036 bytes, SHA-1 `0b45e530fad0d7fe6726ee5f3d3f2d01312605d9`).
+- **Next:** Ready for user playtest and publishing (`gh release create`) when the user chooses.
+- **Open bugs:** none (both Phase 7 review Minor findings were fixed in `58409fd`).
 - **Waiting on the user:** (not blocking) a few staff names have no published English spelling and use the most common reading (D14).
   Also not blocking: keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,
