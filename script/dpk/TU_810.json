@@ -391,7 +391,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "現在のエネルギー放出量はライフゲージの{br}下に表示されます。プラント以外のＧＭは{br}ここに溜まったエネルギーを消費して転送{br}されるわけです。{br}",
-  "en": "The energy you now have is shown below the life gauge. Transferring any GM other than a Plant uses up the energy stored there.",
+  "en": "The display below the life gauge shows how much energy your Plants generate. You spend this energy to transfer GMs other than Plants.",
   "status": "done",
   "notes": ""
  },

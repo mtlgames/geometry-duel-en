@@ -1771,7 +1771,7 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "１単位につきデッキ容量が　　　　　　　　　一つ増えるぜ　　　　　　　　　　　　　　　最大は９９だ。",
-  "en": "Adds 1 to your deck capacity per unit.{br}Maximum is 99.",
+  "en": "One extra deck slot per unit, pal.{br}99's the limit.",
   "status": "done",
   "notes": ""
  },
@@ -1991,7 +1991,7 @@
   "box": "pack_description",
   "speaker": "",
   "jp": "１単位につきデッキ容量が　　　　　　　　　一つ増えるぜ　　　　　　　　　　　　　　　最大は９９だ。",
-  "en": "Adds 1 to your deck capacity per unit.{br}Maximum is 99.",
+  "en": "One extra deck slot per unit, pal.{br}99's the limit.",
   "status": "done",
   "notes": ""
  },

@@ -7,9 +7,11 @@ final message.
 
 ## Inputs (below, in this prompt)
 - Chapter: every line in story order, `>> id | speaker | JP` / `EN`, to the last line `## END - N entries`. The id
-  DPK_<script>_<line> names the scene. Scripts of one number are alternatives, not a sequence: H/S/T/K scripts run
-  before a duel or outside it, W is the hero winning, L losing, G a bet. Don't read a W and an L script as
-  contradicting each other. A chapter of menus and card text has no story: judge its terms, tone and clarity.
+  DPK_<script>_<line> names the scene, and a `## script - part` line opens each script. Setup comes first, then the
+  branches, then what follows them. Scripts marked BRANCH or ENDING under one number are alternatives, not a sequence:
+  read each as following the setup above it, and don't read a win and a loss as contradicting each other. A follow-up
+  after both branches must fit after either. "Revisit or retry" lines are heard when the player comes back to a place,
+  or tries again after a loss. A chapter of menus and card text has no story: judge its terms, tone and clarity.
 - Synopsis (plot, who is who, late reveals), style reference (voice per character), glossary (rulings at the top).
 
 ## Judge, across the whole chapter

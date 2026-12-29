@@ -1,9 +1,22 @@
-"""The movie text in script/fmv/: complete, printable, readable and in time."""
+"""The movie text in script/fmv/: complete, printable, readable, in time, and in place on the real frames."""
 import csv
+import sys
 from pathlib import Path
 
-FMV = Path(__file__).resolve().parents[1] / "script/fmv"
-FPS, FRAMES = 15, 3525  # TUTO.STR
+import numpy as np
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import fmv  # noqa: E402
+
+FMV = ROOT / "script/fmv"
+CAPTIONS = """title ch1 ch2 ch3 ch4 ch5 ch6 plant_type stock transfer energy attack_phase x_button dpad1 o_button1 o_button2 dpad2
+    triangle_button flow_attack flow_defense flow_motion flow_switch attack defend deck editor owned editor_deck
+    energy_plants actives""".split()
+SCREENS = """badge_l badge_r badge_chart badge_box ticker ticker_chart plant1 plant2 menu_send menu_rest mouse beetle cmd_attack
+    ability st_name st_skill st_text st_power fight_name deck_name selected list1a list1c list2a list2b list2c list3a
+    list3b list3c list4a list4b list4c list5a list5c list6a list6b""".split()
 
 
 def rows(name):
@@ -22,21 +35,65 @@ def test_subtitles():
     for r in rows("tutorial_subs.tsv"):
         start, end = float(r["start"]), float(r["end"])
         lines = r["en"].split("{br}")
-        assert last <= start < end <= FRAMES / FPS, r
+        assert r["speaker"] == "Narrator", r  # one unseen voice; the credits name no part for it
+        assert last <= start < end <= fmv.FRAMES / fmv.FPS, r
         assert end - start >= 1, r
         assert len(lines) <= 2 and max(map(len, lines)) <= 38, r
         assert sum(map(len, lines)) / (end - start) <= 20, r
         last = end
 
 
-def test_captions():
-    names = set()
-    for r in rows("tutorial_captions.tsv"):
-        assert 0 <= int(r["first"]) < int(r["last"]) < FRAMES, r
-        x, y, w, h = (int(r[k]) for k in "xywh")
-        assert x >= 0 and y >= 0 and x + w <= 320 and y + h <= 240, r
-        names.add(r["name"])
-    assert len(names) == 30
+def test_every_label_is_listed():
+    kinds = {r["name"].split(":")[0]: r["kind"] for r in fmv.rows()}
+    assert sorted(n for n, k in kinds.items() if k == "caption") == sorted(CAPTIONS)
+    assert sorted(n for n, k in kinds.items() if k != "caption") == sorted(SCREENS)
+
+
+def test_labels_fit_and_never_collide():
+    assert fmv.static_faults(fmv.rows()) == []
+
+
+def edited(name, **changes):
+    table = fmv.rows()
+    next(r for r in table if r["name"] == name).update(changes)
+    return table
+
+
+def test_a_collision_is_caught():
+    """The first version of the sheet showed the X button's label and the D-pad's together."""
+    assert any("x_button and dpad1" in f for f in fmv.static_faults(edited("x_button", off=1694, last=1690)))
+
+
+@pytest.fixture(scope="module")
+def movie():
+    if not fmv.RAW.exists() and not fmv.STR.exists():
+        pytest.skip("no unpacked disc")
+    return fmv.movie()
+
+
+def test_no_japanese_is_left(movie):
+    assert len(movie) == fmv.FRAMES
+    assert fmv.picture_faults(movie, fmv.rows()) == []
+
+
+@pytest.mark.parametrize("name, changes, fault", [
+    ("flow_defense", {"cover": "84,109,42,24"}, "ink outside the cover"),  # only the coloured word covered
+    ("editor_deck", {"cover": "176,196,58,8"}, "ink outside the cover"),  # starts halfway down the letters
+    ("attack_phase", {"off": 1560, "last": 1560}, "Japanese uncovered"),
+    ("flow_switch", {"off": 2579, "last": 2579}, "English shows without its Japanese"),  # the chart is long gone
+])
+def test_the_picture_check_sees_a_bad_row(movie, name, changes, fault):
+    table = [r for r in edited(name, **changes) if r["name"] == name]
+    assert any(fault in f for f in fmv.picture_faults(movie, table))
+
+
+def test_paint_leaves_the_rest_alone(movie):
+    """Outside its covers, a painted frame is the original: arrows, rings and PLAYER A/B survive."""
+    table = fmv.rows()
+    for n in (650, 750, 1500, 1680, 2160, 2500, 2660, 3260, 3360, 3450):
+        cover = np.any([fmv.covered(r) | fmv.text_area(r) for r in table if r["on"] <= n <= r["off"]], 0)
+        same = (fmv.paint(movie[n], n, table) == movie[n]).all(-1)
+        assert same[~cover].mean() > .995, n
 
 
 def test_credits():

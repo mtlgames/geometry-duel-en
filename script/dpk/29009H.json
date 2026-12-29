@@ -501,7 +501,7 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "私は、みんなを助けようとしたが、力が至ら{br}なかった。たった一人のクローンの子供を除{br}いてみな、殺されてしまった……。",
-  "en": "I tried to save them all, but I was powerless. All of the cloned children were killed, except for one...",
+  "en": "I tried to save them all, but I was powerless. I believed they had killed all but one of the cloned children...",
   "status": "done",
   "notes": ""
  },
@@ -611,7 +611,7 @@
   "box": "dialogue",
   "speaker": "ミサキ",
   "jp": "マリエは今、コンピューターの世界で、固く{br}心を閉ざしている。",
-  "en": "Marie is in cyberspace now. She has completely shut herself off from everyone.",
+  "en": "Marie has retreated into cyberspace and closed her heart to the outside world.",
   "status": "done",
   "notes": ""
  },

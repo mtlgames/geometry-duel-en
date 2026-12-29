@@ -83,7 +83,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 情報兵器 | information weapon | | | |
 | ハッキングツール | hacking tool | | | |
 | クローン | clone | | | |
-| バッファ | Buffer | | HUD | |
+| バッファ / ストック | Buffer | | HUD; the tutorial movie and the button help call it ストック | Stock |
 | フィールド | Field | | HUD | |
 | ファイター | Fighter | | slide | |
 | プラント | Plant | | slide; energy source | |

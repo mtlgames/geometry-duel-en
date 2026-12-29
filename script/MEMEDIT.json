@@ -300,7 +300,7 @@
   "box": "deck_message",
   "speaker": "",
   "jp": "プラント以外のＧＭの最大組み込み数は",
-  "en": "The most copies of a non-Plant GM",
+  "en": "The copy limit for each non-Plant GM",
   "status": "done",
   "notes": "",
   "ptr": [

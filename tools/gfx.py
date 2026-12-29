@@ -3,7 +3,7 @@
     python -X utf8 tools/gfx.py               work/gfx/out/<row>.png (English) and work/gfx/jp/<row>.png
     python -X utf8 tools/gfx.py disc OUT      the original disc with only these redraws, for emulator shots
 
-apply(tree) edits an unpacked disc in place. Sizes, palettes and headers never change. Only fonts in fonts/ are used.
+The concept-art notes (GFX-13) are in genga.py. apply(tree) puts both into an unpacked disc. Sizes, palettes and headers never change. Only fonts in fonts/ are used.
 """
 import sys
 from pathlib import Path
@@ -14,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 import build
 import check_rom
+import genga
 import tim
 
 ROOT = build.ROOT
@@ -324,8 +325,14 @@ def fat(tree, table):
     return out
 
 
-def apply(tree, report=None):
-    """Redraw everything in an unpacked disc. report(row, [(before, after, rects)]) sees each image."""
+def apply(tree):
+    """Every redraw, into an unpacked disc."""
+    redraw(tree)
+    genga.apply(tree)
+
+
+def redraw(tree, report=None):
+    """GFX-01..12. report(row, before, after, rects) sees each image."""
     tree = Path(tree)
     files = {}
 
@@ -396,7 +403,7 @@ def export(tree):
         if diff.any():
             bad.append(f"{row}: {diff.sum()} pixels changed outside the rectangles")
 
-    apply(tree, report)
+    redraw(tree, report)
     return bad
 
 

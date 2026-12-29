@@ -237,7 +237,7 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "フンッ、趣味か。そんなものはない。{br}復讐こそが俺の全て。{br}復讐こそが俺の生き甲斐だった。",
-  "en": "Hmph. Hobbies. I have none. Revenge was everything to me. Revenge was what I lived for.",
+  "en": "Hmph. Hobbies. I have none. Revenge is everything to me. Revenge... was what I lived for.",
   "status": "done",
   "notes": ""
  },
@@ -259,7 +259,7 @@
   "box": "dialogue",
   "speaker": "イズル",
   "jp": "あのとき確かに俺はヤツに、後は任せたと言{br}った。だから、そのことについて文句を言う{br}つもりはない。だがな、復讐だけが俺の心の{br}支えだったんだ。",
-  "en": "It is true that I left the rest to him back then. So I do not intend to complain about that. But revenge was all that held me together.",
+  "en": "I did tell him, 'I leave the rest to you.' So I have no right to complain. But revenge was all that held me together.",
   "status": "done",
   "notes": ""
  },
@@ -402,7 +402,7 @@
   "box": "dialogue",
   "speaker": "ナビ",
   "jp": "趣味なんてないわ。だってあたしはマスター{br}一筋につくすンだもの。{br}将来の夢？っていうより希望とかお願いな{br}らあるわよ。",
-  "en": "Hobbies? None! I live for my Master and nobody else!{br}Dreams for the future? More like hopes and wishes, and I do have those.",
+  "en": "Hobbies? None! I live for my Master and nobody else!{br}My dream for the future? Well, I do have one little favor to ask...",
   "status": "done",
   "notes": ""
  },

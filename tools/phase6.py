@@ -3,8 +3,9 @@
     python -X utf8 tools/phase6.py
 
 - batches.py lint: every Japanese line has English that passes the text checks
-- the movie sheets in script/fmv/ (tests/test_fmv.py)
+- the movie sheets in script/fmv/ (tests/test_fmv.py), and the tutorial's labels on its decoded frames (fmv.py check)
 - gfx.py: every graphics-text row redraws inside its own rectangles
+- genga.py: every concept-art sheet has its notes in English, or is listed as having none
 - the story pass: chapters regenerated from script/, each with a current ok/fixed verdict
 
 Exit 1 if any part fails.
@@ -20,8 +21,9 @@ ROOT = Path(__file__).resolve().parents[1]
 STORY = "work/qa/story"
 PARTS = {
     "text": [["tools/batches.py", "lint"]],
-    "movies": [["-m", "pytest", "-q", "tests/test_fmv.py"]],
+    "movies": [["tools/fmv.py", "check"], ["-m", "pytest", "-q", "tests/test_fmv.py"]],
     "graphics": [["tools/gfx.py"]],
+    "concept art": [["tools/genga.py", "check"]],
     "story pass": [["tools/batches.py", "chapters"],
                    [str(Path(SKILL) / "scripts/qa_gate.py"), "check", f"{STORY}/manifest.tsv", f"{STORY}/verdicts"]],
 }

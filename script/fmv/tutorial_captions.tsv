@@ -1,31 +1,146 @@
-name	first	last	x	y	w	h	jp	en
-title	11	49	88	86	145	48	デュエルモード{br}チュートリアル	Duel Mode{br}Tutorial
-ch1	146	184	95	100	120	24	1・勝利条件	1. How to Win
-ch2	566	604	26	104	272	24	2・エネルギープラントを出す	2. Playing Energy Plants
-plant_type	624	726	10	118	140	24	プラントタイプ	Plant type
-stock	624	726	125	186	80	22	ストック	Stock
-transfer	730	809	108	116	46	24	転送	Transfer
-energy	819	862	86	70	98	24	エネルギー	Energy
-ch3	956	994	45	100	235	28	3・転送できるＧＭを出す	3. Playing GMs You Can Transfer
-ch4	1361	1399	94	102	136	26	4・機能を使う	4. Using Abilities
-attack_phase	1436	1581	14	80	158	26	攻撃指定フェイズ	Attack Phase
-x_button	1584	1694	102	146	62	24	ボタン	Button
-dpad1	1620	1716	64	142	82	24	方向キー	D-pad
-o_button1	1719	1822	146	132	62	24	ボタン	Button
-o_button2	1824	1903	62	112	62	24	ボタン	Button
-dpad2	1907	1971	155	128	80	22	方向キー	D-pad
-triangle_button	2093	2227	146	57	62	24	ボタン	Button
-ch5	2321	2359	74	104	178	26	5・デュエルの流れ	5. The Flow of a Duel
-flow_attack	2378	2530	80	58	42	22	攻撃指定フェイズ	Attack Phase
-flow_defense	2424	2526	80	110	42	22	防御指定フェイズ	Defense Phase
-flow_motion	2470	2526	98	158	42	22	実行フェイズ	Motion Phase
-flow_switch	2471	2579	240	148	66	20	AB交代	A and B switch
-attack	2530	2616	152	100	42	24	攻撃	Attack
-defend	2619	2706	78	88	42	26	防御	Defend
-ch6	2906	2944	112	104	100	26	6・デッキ	6. Your Deck
-deck	2972	3089	124	144	62	24	デッキ	Deck
-editor	3198	3328	94	18	140	22	デッキ編集画面	Deck Editor
-owned	3197	3329	38	184	120	22	持っているＧＭ	Your GMs
-editor_deck	3197	3327	176	196	56	10	デッキ	Deck
-energy_plants	3332	3388	46	152	172	24	エネルギープラント	Energy Plants
-actives	3399	3497	52	172	104	22	アクティブ	Actives
+name	kind	on	off	first	last	cover	fill	hole	font	ink	at	key	ref	jp	en
+title	caption	1	59	5	55	84,84,152,52	000000	-	title	E8E8E8	c160,89	white	40	デュエルモード{br}チュートリアル	Duel Mode{br}Tutorial
+ch1	caption	137	193	141	189	88,98,146,32	000000	-	title	FFFFFF	c160,106	white	165	1・勝利条件	1. How to Win
+ch2	caption	557	613	561	609	20,100,284,34	000000	-	title	FFFFFF	c160,108	white	585	2・エネルギープラントを出す	2. Playing Energy Plants
+plant_type	caption	616	729	620	725	10,117,137,25	000000	64,159,18,18,7	label	20F020	c76,122	green	650	プラントタイプ	Plant type
+stock	caption	616	734	620	730	125,185,77,24	000000	-	label	4060FF	c163,190	blue	650	ストック	Buffer
+transfer	caption	725	775	729	771	108,115,66,24	000000	81,128,27,14,7	label	FF1010	c141,120	red	750	転送	Transfer
+energy	caption	811	869	815	865	86,69,97,24	000000	-	label	FF1010	c134,74	red	840	エネルギー	Energy
+ch3	caption	947	1003	951	999	20,98,284,32	000000	-	title	FFFFFF	c160,106	white	975	3・転送できるＧＭを出す	3. Playing GMs You Can Transfer
+ch4	caption	1352	1408	1356	1404	78,98,164,33	000000	-	title	FFFFFF	c160,106	white	1385	4・機能を使う	4. Using Abilities
+attack_phase	caption	1414	1589	1418	1585	14,75,155,30	000000	72,58,22,22,6	label	FF1010	c91,82	red	1500	攻撃指定フェイズ	Attack Phase
+x_button	caption	1577	1648	1581	1643	102,147,60,24	000000	-	label	FF1010	c132,152	red	1610	ボタン	Button
+dpad1	caption	1640	1719	1644	1713	65,139,79,26	000000	-	label	FF1010	c104,145	red	1680	方向キー	D-pad
+o_button1	caption	1711	1829	1716	1825	145,132,62,24	000000	-	label	FF1010	c176,137	red	1770	ボタン	Button
+o_button2	caption	1817	1916	1821	1908	63,109,65,26	000000	43,82,65,27	label	FF1010	c95,115	red	1860	ボタン	Button
+dpad2	caption	1893	1979	1909	1975	152,124,80,24	000000	150,105,45,19	label	FF1010	c192,129	red	1940	方向キー	D-pad
+triangle_button	caption	2087	2234	2091	2230	145,56,60,24	000000	-	label	FF1010	c175,61	red	2160	ボタン	Button
+ch5	caption	2312	2368	2316	2364	66,100,188,32	000000	-	title	FFFFFF	c160,106	white	2345	5・デュエルの流れ	5. The Flow of a Duel
+flow_attack	caption	2371	2534	2375	2524	80,58,156,25	000000	-	label	FF1010+FFFFFF	c158,61	white	2450	攻撃指定フェイズ	Attack Phase
+flow_defense	caption	2416	2534	2420	2524	80,109,156,25	000000	-	label	4080FF+FFFFFF	c158,113	white	2450	防御指定フェイズ	Defense Phase
+flow_motion	caption	2461	2533	2465	2524	98,156,120,27	000000	-	label	FF40FF+FFFFFF	c158,161	white	2500	実行フェイズ	Motion Phase
+flow_switch	caption	2461	2533	2465	2524	238,146,69,22	000000	-	narrow	FFFFFF	c273,150	white	2500	AB交代	A and B switch
+attack	caption	2524	2623	2529	2619	151,99,51,24	000000	130,60,21,80	label	FF1010	c176,103	red	2570	攻撃	Attack
+defend	caption	2612	2714	2616	2710	74,89,54,25	000000	-	label	4060FF	c100,94	blue	2660	防御	Defend
+ch6	caption	2897	2953	2901	2949	98,100,126,33	000000	-	title	FFFFFF	c160,106	white	2925	6・デッキ	6. Your Deck
+deck	caption	2958	3056	2962	3052	125,143,60,25	000000	-	label	FF1010	c155,148	red	3010	デッキ	Deck
+editor	caption	3182	3342	3186	3338	94,19,139,24	000000	-	label	FF1010	c163,23	red	3260	デッキ編集画面	Deck Editor
+owned	caption	3182	3342	3186	3330	36,180,122,24	000000	51,160,7,20;149,160,7,20	label	FF1010	c97,185	red	3260	持っているＧＭ	Your GMs
+editor_deck	caption	3182	3342	3186	3330	176,181,58,23	000000	160,170,16,40;234,170,14,40	label	FF1010	c205,186	red	3260	デッキ	Deck
+energy_plants	caption	3324	3400	3332	3391	45,149,172,23;148,172,69,4	000000	51,130,105,19	label	20F020	c131,154	green	3360	エネルギープラント	Energy Plants
+actives	caption	3389	3511	3395	3507	49,167,111,27	000000	51,150,105,17	label	E08020	c104,173	orange	3450	アクティブ	Active GMs
+menu_send	ui	724	777	728	773	65,123,33,12	0C0C38	81,128,27,14,7	small	E8E8E8	c81,125	white	750	転送	Transfer
+menu_rest	ui	724	777	729	773	64,139,36,21	30344C	81,128,27,14,7	ui	A0A8B0	64,141	-	750	除去{br}終了	Remove{br}End
+plant2	ui	767	868	772	864	113,114,70,13	181828	-	ui	E8E8E8	115,117	white	830	レーザープラント	Laser Plant
+beetle	ui	1637	1915	1641	1911	112,94,80,13	181828	-	ui	E8E8E8	113,97	white	1670	ガンナービートル	Gunner Beetle
+ability	ui	1711	1919	1715	1915	112,167,95,31	0C1414	-	ui	E8E8E8	112,169	white	1860	攻撃{br}アクティブ１体かマスターを攻撃する	Attack{br}Attacks 1 Active{br}or the Master.
+cmd_attack	ui	1713	1911	1717	1907	53,89,42,11	101068	-	ui	E8E8E8	55,91	white	1770	攻撃	Attack
+st_skill	ui	2087	2234	2091	2230	115,118,40,12	080808	-	ui	E8E8E8	116,120	white	2160	攻撃	Attack
+st_name	ui	2088	2233	2092	2229	125,80,82,13	9898C0	-	ui	101018	127,83	dark	2160	ガンナービートル	Gunner Beetle
+st_text	ui	2088	2234	2092	2230	113,132,95,20	080808	-	ui	E8E8E8	113,134	white	2160	アクティブ１体かマスターを攻撃する	Attacks 1 Active{br}or the Master.
+st_power	ui	2088	2234	2092	2230	152,152,32,12	080808	-	ui	E8E8E8	160,154	white	2160	攻撃力	ATT
+ticker_chart	wipe	2377	2524	2377	2524	213,155,50,12	040606	-	-	-	-	-	2440	使う、または調べるＧＭを選択中	-
+badge_chart	wipe	2377	2524	2377	2524	67,58,13,7	080A0A	-	-	-	-	-	2440	攻	-
+fight_name	ui	2707	2849	2712	2842	60,52,98,14	101050	-	ui	E8E8E8	61,55	white	2760	ツインヘッドパルサー	Twin-Head Pulsar
+badge_box	wipe	3061	3190	3061	3190	67,53,13,11	060808	50,40,180,13	-	-	-	-	3100	攻	-
+list1a	ui	3184	3404	3192	3391	60,51,87,12	201C38	-	narrow	E8E8E8	62,52	white	3260	レーザープラント	Laser Plant
+list2a	ui	3184	3345	3192	3330	60,75,87,12	201C38	-	narrow	E8E8E8	62,76	white	3260	ツインヘッドパルサー	Twin-Head Pulsar
+list3a	ui	3184	3345	3192	3330	60,98,87,12	201C38	-	narrow	E8E8E8	62,99	white	3260	ヒュージタートル	Huge Turtle
+list4a	ui	3184	3345	3192	3330	60,121,87,12	201C38	-	narrow	E8E8E8	62,122	white	3260	マッドスコーピオン	Mad Scorpion
+list5a	ui	3184	3345	3192	3330	60,144,87,12	201C38	-	narrow	E8E8E8	62,145	white	3260	ガンナービートル	Gunner Beetle
+list6a	ui	3184	3345	3192	3330	60,168,87,12	201C38	-	narrow	E8E8E8	62,169	white	3260	エレクトリックマウス	Electric Mouse
+deck_name	ui	3184	3509	3207	3505	174,44,48,12	2C3834	-	ui	60E070	175,46	green	3260	1-デッキ1	1-Deck 1
+selected	ui	3184	3509	3207	3505	177,55,84,12	201C38	-	narrow	E8E8E8	179,56	white	3260	レーザープラント	Laser Plant
+list2b	ui	3315	3408	3331	3391	60,75,87,12	201C38	-	narrow	E8E8E8	62,76	white	3360	ドラッグプラント	Drug Plant
+list3b	ui	3315	3408	3331	3391	60,98,87,12	201C38	-	narrow	E8E8E8	62,99	white	3360	ウイルスプラント	Virus Plant
+list4b	ui	3315	3408	3331	3391	60,121,87,12	201C38	54,130,19,19	narrow	E8E8E8	74,122	white	3360	セラミックプラント	Ceramic Plant
+list6b	ui	3315	3408	3331	3391	60,172,87,10	201C38	-	narrow	E8E8E8	62,172	white	3360	ヒュージタートル	Huge Turtle
+list2c	ui	3324	3509	3392	3505	60,75,87,12	201C38	-	narrow	E8E8E8	62,76	white	3450	ヒュージタートル	Huge Turtle
+list1c	ui	3377	3509	3392	3505	60,51,87,12	201C38	-	narrow	E8E8E8	62,52	white	3450	ツインヘッドパルサー	Twin-Head Pulsar
+list3c	ui	3377	3509	3392	3505	60,98,87,12	201C38	-	narrow	E8E8E8	62,99	white	3450	マッドスコーピオン	Mad Scorpion
+list4c	ui	3377	3509	3392	3505	60,121,87,12	201C38	-	narrow	E8E8E8	62,122	white	3450	ガンナービートル	Gunner Beetle
+list5c	ui	3377	3509	3395	3505	60,144,87,12	201C38	54,150,19,19	narrow	E8E8E8	75,145	white	3450	エレクトリックマウス	Electric Mouse
+mouse:1	ui	1007	1094	1011	1090	57,141,96,14	181830	-	ui	E8E8E8	60,144	white	1060	エレクトリックマウス	Electric Mouse
+mouse:2	ui	1095	1273	1099	1269	57,141,126,14	181830	76,157,22,22,7	ui	E8E8E8	98,144	white	1200	エレクトリックマウス	Electric Mouse
+plant1:1	ui	561	612	563	609	60,142,90,13	0A0A10	-	ui	484848	62,145	white	585	レーザープラント	Laser Plant
+plant1:2	ui	613	733	617	727	60,142,90,13	181828	64,159,17,17,6	ui	E8E8E8	82,145	white	650	レーザープラント	Laser Plant
+badge_l:1	ui	62	139	62	139	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:2	ui	140	190	140	190	67,51,13,13	101818	-	badge	305850	c74,52	white	760	攻	A
+badge_l:3	ui	191	508	191	508	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:4	ui	527	562	527	562	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:5	ui	722	808	722	808	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:6	ui	809	870	809	870	67,51,13,13	101818	64,76,17,17,6	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:7	ui	871	900	871	900	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:8	ui	917	949	917	949	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:9	ui	950	1002	950	1002	67,51,13,13	101818	-	badge	305850	c74,52	white	760	攻	A
+badge_l:10	ui	1003	1010	1003	1010	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:11	ui	1011	1103	1011	1103	67,51,13,13	101818	70,76,25,15,6	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:12	ui	1104	1269	1104	1269	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:13	ui	1270	1305	1270	1305	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:14	ui	1322	1354	1322	1354	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:15	ui	1355	1406	1355	1406	67,51,13,13	101818	-	badge	305850	c74,52	white	760	攻	A
+badge_l:16	ui	1407	1419	1407	1419	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:17	ui	1420	1587	1420	1587	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:18	ui	1637	1978	1637	1978	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:19	ui	2087	2232	2087	2232	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:20	ui	2233	2263	2233	2263	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:21	ui	2282	2314	2282	2314	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:22	ui	2315	2366	2315	2366	67,51,13,13	101818	-	badge	305850	c74,52	white	760	攻	A
+badge_l:23	ui	2367	2376	2367	2376	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:24	ui	2524	2714	2524	2706	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_l:25	ui	2866	2899	2866	2899	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:26	ui	2900	2952	2900	2952	67,51,13,13	101818	-	badge	305850	c74,52	white	760	攻	A
+badge_l:27	ui	2953	2966	2953	2966	67,51,13,13	101818	-	badge	3C5C58	c74,52	white	760	攻	A
+badge_l:28	ui	2967	3060	2967	3052	67,51,13,13	101818	-	badge	B8FFF0	c74,52	white	760	攻	A
+badge_r:1	ui	62	139	62	139	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:2	ui	140	190	140	190	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:3	ui	191	508	191	508	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:4	ui	527	559	527	559	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:5	ui	560	611	560	611	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:6	ui	612	900	612	900	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:7	ui	917	949	917	949	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:8	ui	950	1002	950	1002	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:9	ui	1003	1305	1003	1305	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:10	ui	1322	1354	1322	1354	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:11	ui	1355	1406	1355	1406	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:12	ui	1407	2263	1407	2263	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:13	ui	2282	2314	2282	2314	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:14	ui	2315	2366	2315	2366	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:15	ui	2367	2376	2367	2376	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:16	ui	2377	2524	2377	2524	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:17	ui	2525	2710	2525	2706	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:18	ui	2866	2899	2866	2899	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+badge_r:19	ui	2900	2952	2900	2952	242,50,14,14	101818	-	badge	305850	c249,52	cyan	700	防	D
+badge_r:20	ui	2953	3206	2953	3191	242,50,14,14	101818	-	badge	80E8E0	c249,52	cyan	700	防	D
+ticker:1	ui	62	139	62	139	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	62	使う、または調べるＧＭを選択中	Pick GM
+ticker:2	ui	140	190	140	190	213,155,50,12	040606	-	ui	303430	215,157	-	140	使う、または調べるＧＭを選択中	Pick GM
+ticker:3	ui	191	508	191	508	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	191	使う、または調べるＧＭを選択中	Pick GM
+ticker:4	ui	527	559	527	559	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	527	使う、または調べるＧＭを選択中	Pick GM
+ticker:5	ui	560	611	560	611	213,155,50,12	040606	-	ui	303430	215,157	-	650	○でメニュー表示	O: Menu
+ticker:6	ui	612	730	612	730	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	650	○でメニュー表示	O: Menu
+ticker:7	ui	731	771	731	771	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	731	このＧＭをフィールドへ出す	Play it
+ticker:8	ui	772	867	772	867	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	772	○ボタンでこのＧＭを使う、△で詳細表示	O: Use
+ticker:9	ui	868	900	868	900	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	868	使う、または調べるＧＭを選択中	Pick GM
+ticker:10	ui	917	949	917	949	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	917	使う、または調べるＧＭを選択中	Pick GM
+ticker:11	ui	950	1002	950	1002	213,155,50,12	040606	-	ui	303430	215,157	-	950	△でこのＧＭの詳細表示、○でメニュー表示	/\ Info
+ticker:12	ui	1003	1012	1003	1012	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1003	使う、または調べるＧＭを選択中	Pick GM
+ticker:13	ui	1013	1269	1013	1269	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1013	△でこのＧＭの詳細表示、○でメニュー表示	/\ Info
+ticker:14	ui	1270	1305	1270	1305	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1270	使う、または調べるＧＭを選択中	Pick GM
+ticker:15	ui	1322	1354	1322	1354	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1322	使う、または調べるＧＭを選択中	Pick GM
+ticker:16	ui	1355	1406	1355	1406	213,155,50,12	040606	-	ui	303430	215,157	-	1355	△でこのＧＭの詳細表示、○でメニュー表示	/\ Info
+ticker:17	ui	1407	1418	1407	1418	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1407	使う、または調べるＧＭを選択中	Pick GM
+ticker:18	ui	1419	1582	1419	1582	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1419	△でこのＧＭの詳細表示、○でメニュー表示	/\ Info
+ticker:19	ui	1583	1643	1583	1643	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1583	使う、または調べるＧＭを選択中	Pick GM
+ticker:20	ui	1644	1713	1644	1713	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1644	○ボタンでこのＧＭを使う、△で詳細表示	O: Use
+ticker:21	ui	1714	1829	1714	1829	213,155,50,12	080C0C	204,163,16,8	ui	A8B0A8	215,157	-	1714	この機能を使う	Use it
+ticker:22	ui	1830	1912	1830	1912	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1714	この機能を使う	Use it
+ticker:23	ui	1913	2090	1913	2090	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	1913	使う、または調べるＧＭを選択中	Pick GM
+ticker:24	ui	2091	2232	2091	2232	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2091	○ボタンでこのＧＭを使う、△で詳細表示	O: Use
+ticker:25	ui	2233	2263	2233	2263	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2233	使う、または調べるＧＭを選択中	Pick GM
+ticker:26	ui	2282	2314	2282	2314	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2282	使う、または調べるＧＭを選択中	Pick GM
+ticker:27	ui	2315	2366	2315	2366	213,155,50,12	040606	-	ui	303430	215,157	-	2315	使う、または調べるＧＭを選択中	Pick GM
+ticker:28	ui	2367	2376	2367	2376	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2367	使う、または調べるＧＭを選択中	Pick GM
+ticker:29	ui	2525	2710	2525	2710	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2525	使う、または調べるＧＭを選択中	Pick GM
+ticker:30	ui	2866	2899	2866	2899	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2866	使う、または調べるＧＭを選択中	Pick GM
+ticker:31	ui	2900	2952	2900	2952	213,155,50,12	040606	-	ui	303430	215,157	-	2900	使う、または調べるＧＭを選択中	Pick GM
+ticker:32	ui	2953	3192	2953	3191	213,155,50,12	080C0C	-	ui	A8B0A8	215,157	-	2953	使う、または調べるＧＭを選択中	Pick GM

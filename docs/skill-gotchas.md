@@ -16,3 +16,7 @@
 - `references/translation.md` §Review: reviewers' suggested English can drop a negation (`ファイター以外`). Check every suggestion against the Japanese before `batches.py fix`.
 - `assets/batches.py`: any TSV under `script/` with `id` and `jp` columns is read as a script file. Name the key column otherwise in side tables.
 - `assets/batches.py` `check`: a glossary term inside a longer listed term was flagged. The copy here lets the longer row rule (`check_glossary` block, `longer`).
+- `references/translation.md` §Voiced FMV: decode the movie and compare each label's ink pattern frame by frame. It gave the exact first and last frame of every caption, fades included; hand-read frame numbers were off by up to 50.
+- `references/graphics.md` §Edit and re-import: scanned art with handwritten notes redraws well from a table of cover, text box, Japanese and English. Refill covers from the clean pixels around them, except printed banners and plain panels, which need their own commonest colour. A second agent comparing before and after found something on 64 of 175 sheets, mostly wiped drawing lines.
+- `references/translation.md` §Review: order the story chapters by event, not by file name (W and L sorted before S, so results came before the match).
+- `assets/visual-qa-brief.md`: agents in parallel share one scratchpad. Give each its own folder: a helper called `genga.py` there shadowed the repo's module for another script.

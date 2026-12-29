@@ -31,6 +31,16 @@
   - Total choice labels across all 332 `.DPK` files: **49 choices**.
 - **Dialogue box size (`ADV.BIN@0x800cc230`, verified):** `21 cols × 4 rows` (252×52 px in VRAM). Speaker name tag: `21 cols × 1 row`.
 
+### Story order (**verified** from the trigger records in `ADV/IFS.VDF` and the record links at `+0xcc`)
+- `IFS.VDF`: one 2,048-byte sector per day, 56-byte records from byte 1, script id first (`01001h`). They start H, S, R
+  and T scripts by place. W, L and K never appear there: records link to them.
+- A record link is a script id, or a duel number whose result picks W or L. The plain pattern is
+  setup -> duel -> W or L -> K (K after either result). T is the line on a later visit, or the retry offer after a loss.
+- Exceptions: `36009S` and `36009T` -> `36009K` -> duel 220 -> `36009W`/`L`; W goes on to duel 230 -> `36109W`/`L` (the two endings).
+  `27014S` and `27014T` ask whether to watch Izuru's match and link to 410; `27014K` links to 420. That 410 leads to
+  `27014K` and 420 to `27114K` is read from the dialogue, not from a link. In `A0`/`B0`/`C0`, T is the challenge
+  and comes first. `tools/batches.py` (`ORDER`, `EVENTS`, `ARCADE`) writes the chapters for the story pass in this order.
+
 ## 2. Main Executable: `SLPS_015.75` (**verified**)
 
 | Region (RAM) | Strings | Storage Format | Contents |

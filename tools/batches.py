@@ -158,9 +158,49 @@ def width_problems(entry, en):
     return wrap.problems(entry, en) if entry else []
 
 
+# A script name is an event (day and place, 36009) plus one letter for its part. docs/re/text.md "Story order" has the
+# record links and chapter triggers these orders come from.
+PARTS = {
+    "H": "main scene", "S": "scene", "R": "bonus duel offered", "A": "before the duel", "N": "the hero backs out",
+    "W": "BRANCH: the hero wins", "L": "BRANCH: the hero loses", "K": "follow-up", "T": "revisit or retry line",
+    "X": "leftover of the demo"}
+ORDER = "HSRANWLKTX"
+ARCADE = "TANWL"  # the challenger speaks first
+EVENTS = {  # events whose parts link another way
+    "27014": "STK",  # T asks whether to watch Izuru's match, K is what he sees; 27114K follows the match
+    "36009": "STKWL",  # S and T lead to K, K to duel 220
+}
+EARLIER = {"36010": "36007"}  # a visit that is over once 36009 starts
+
+
+def story_key(path):
+    """Setup before outcome: by event, then part."""
+    event, part = path.stem[:-1], path.stem[-1]
+    if part not in PARTS or path.parent.name != "dpk":
+        return path.stem, 0
+    order = EVENTS.get(event) or (ARCADE if event[0] in "ABC" else ORDER)
+    return EARLIER.get(event, event), order.index(part)
+
+
+def scene(entry):
+    """The heading a chapter file prints above a script's first line, or None."""
+    m = re.match(r"DPK_(\w{5})([A-Z])_", entry["id"])
+    if not m:
+        return None
+    event, part = m.groups()
+    what = "the challenge" if part == "T" and event[0] in "ABC" else PARTS[part]
+    if part in "KT" and event == "36009":
+        what = {"K": "Marie joins him, then the security duel", "T": "asked again after 'Wait a second' or a loss"}[part]
+    elif part == "K" and event == "27014":
+        what = "he watches Izuru's match (optional)"
+    elif event == "36109":
+        what = {"W": "ENDING: the hero beats God", "L": "ENDING: the hero loses to God"}[part]
+    return f"## {event}{part} - {what}"
+
+
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
+    under script/, in story order). Inside a glob, story_key puts each event's setup before its branches."""
     out, heading = [], None
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
@@ -168,7 +208,7 @@ def story(synopsis):
         elif heading and line.lower().startswith("scripts:"):
             out.append((heading, []))
             for g in line.split(":", 1)[1].split():
-                for path in sorted(SCRIPT.glob(g)):
+                for path in sorted(SCRIPT.glob(g), key=story_key):
                     doc = json.loads(path.read_text(encoding="utf-8"))
                     out[-1][1].extend(e for e in doc if e["en"] or needs_english(e))
     return out
@@ -519,8 +559,15 @@ def chapters(synopsis, out):
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
+        text, last, count = [], None, 0
+        for e in entries:
+            if not e.get("jp"):
+                continue
+            if (head := scene(e)) != last and head:
+                text.append(head + "\n")
+            last, count = head, count + 1
+            text.append(f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n")
+        path.write_text("".join(text) + f"## END - {count} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
     lost = [k for k, e in index().items() if (e["en"] or needs_english(e)) and k not in placed]

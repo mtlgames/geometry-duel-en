@@ -1,32 +1,32 @@
-start	end	jp	en
-4.16	7.88	それでは、デュエルモードのポイントについて説明しましょう。	Now, let's go over the key points{br}of Duel Mode.
-12.84	17.06	デュエルでは、相手のマスターを破壊することが目的です。	In a duel, your goal is to destroy{br}your opponent's Master.
-17.90	22.26	逆に、プレイヤーのマスターが破壊されると敗北です。	If your own Master is destroyed,{br}you lose.
-24.98	29.42	それぞれのマスターは、ヒットポイントがゼロになると破壊されます。	A Master is destroyed{br}when its HP reaches 0.
-41.88	47.32	まずは自分のストックの中からプラントタイプのＧＭを転送しましょう。	First, transfer a Plant-type GM{br}from your stock.
-48.80	52.72	転送したプラントの数だけエネルギーが蓄えられます。	You store up 1 energy{br}for each Plant you transfer.
-66.78	71.84	次に蓄えられたエネルギーを使ってＧＭを転送しましょう。	Next, use the stored energy{br}to transfer other GMs.
-73.74	78.46	これがこのＧＭを転送するのに必要なエネルギーです。	This is the energy you need{br}to transfer this GM.
-79.38	83.88	この場合、赤い色のエネルギーが２個必要です。	In this case,{br}you need 2 red energy.
-93.90	96.74	次に、ＧＭに攻撃させましょう。	Next, let's have a GM attack.
-98.58	103.96	攻撃は、プレイヤーが攻撃指定フェイズの時のみ使える機能です。	Attack is an ability you can use{br}only in your Attack Phase.
-105.76	108.76	カーソルをバツボタンでフィールドに移動させ、	Move the cursor to the Field{br}with the X button...
-109.18	113.14	攻撃させるＧＭを方向キーで選びます。	...and use the D-pad to choose{br}which GM will attack.
-114.86	119.52	丸ボタンを押すと、そのＧＭが持つ機能が表示されます。	Press the O button to see{br}the abilities that GM has.
-121.80	125.30	攻撃があれば、そこで丸ボタンを押します。	If Attack is listed, highlight it{br}and press the O button.
-127.94	130.78	次に攻撃の対象を選びます。	Next, choose the target.
-131.72	137.76	攻撃の指定が終了すると、標的に対して赤い線が表示されます。	When the attack is set, a red line{br}appears, pointing at the target.
-139.96	144.68	それぞれのＧＭの持つ機能は、ステータス画面で確認できます。	You can check each GM's abilities{br}on the status screen.
-145.20	147.34	こまめにチェックして使いましょう。	Check them often{br}and put them to use.
-157.78	162.98	１ターンは攻撃指定フェイズ、防御指定フェイズ、	Each turn goes from the Attack Phase{br}to the Defense Phase...
-164.48	166.86	実行フェイズの順に繰り返されます。	...and ends with the Motion Phase.
-168.80	173.58	攻撃指定フェイズでは、主に攻撃の機能が使えます。	In the Attack Phase,{br}you mainly use attack abilities.
-174.80	179.42	防御指定フェイズでは、主に防御の機能が使えます。	In the Defense Phase,{br}you mainly use defense abilities.
-180.84	185.40	実行フェイズでは、それぞれのプレイヤーの指定した機能が実行され、	In the Motion Phase, the abilities{br}each player chose are carried out...
-185.78	187.74	アニメーションが再生されます。	...and their animations play.
-196.82	202.16	ストックにはデッキから毎ターン１体ずつＧＭが送られます。	Every turn, 1 GM is sent{br}from your deck to your stock.
-203.74	207.54	デッキの中身にどのようなＧＭを入れておくかが、	Which GMs you put in your deck...
-207.76	210.78	デュエルの勝敗に大きく影響します。	...has a big effect{br}on who wins the duel.
-213.74	219.90	デッキ編集では、デッキにどのようなタイプのＧＭを組み込むか選ぶことができます。	In the Deck Editor, you can choose{br}what types of GMs go into your deck.
-221.70	224.80	ＧＭを転送するためのエネルギープラントと、	Build it mainly around Energy Plants{br}to transfer GMs...
-225.22	231.76	相手を攻撃するためのアクティブを中心に組み込むと良いでしょう。	...and Actives{br}to attack your opponent.
+start	end	speaker	jp	en
+4.16	7.88	Narrator	それでは、デュエルモードのポイントについて説明しましょう。	Now, let's go over the key points{br}of Duel Mode.
+12.84	17.06	Narrator	デュエルでは、相手のマスターを破壊することが目的です。	In a duel, your goal is to destroy{br}your opponent's Master.
+17.90	22.26	Narrator	逆に、プレイヤーのマスターが破壊されると敗北です。	If your own Master is destroyed,{br}you lose.
+24.98	29.42	Narrator	それぞれのマスターは、ヒットポイントがゼロになると破壊されます。	A Master is destroyed{br}when its HP reaches 0.
+41.88	47.32	Narrator	まずは自分のストックの中からプラントタイプのＧＭを転送しましょう。	First, transfer a Plant-type GM{br}from your Buffer.
+48.80	52.72	Narrator	転送したプラントの数だけエネルギーが蓄えられます。	You store up 1 energy{br}for each Plant you transfer.
+66.78	71.84	Narrator	次に蓄えられたエネルギーを使ってＧＭを転送しましょう。	Next, use the stored energy{br}to transfer other GMs.
+73.74	78.46	Narrator	これがこのＧＭを転送するのに必要なエネルギーです。	This is the energy you need{br}to transfer this GM.
+79.38	83.88	Narrator	この場合、赤い色のエネルギーが２個必要です。	In this case,{br}you need 2 red energy.
+93.90	96.74	Narrator	次に、ＧＭに攻撃させましょう。	Next, let's have a GM attack.
+98.58	103.96	Narrator	攻撃は、プレイヤーが攻撃指定フェイズの時のみ使える機能です。	Attack is an ability you can use{br}only in your Attack Phase.
+105.76	108.76	Narrator	カーソルをバツボタンでフィールドに移動させ、	Move the cursor to the Field{br}with the X button...
+109.18	113.14	Narrator	攻撃させるＧＭを方向キーで選びます。	...and use the D-pad to choose{br}which GM will attack.
+114.86	119.52	Narrator	丸ボタンを押すと、そのＧＭが持つ機能が表示されます。	Press the O button to see{br}the abilities that GM has.
+121.80	125.30	Narrator	攻撃があれば、そこで丸ボタンを押します。	If Attack is listed, highlight it{br}and press the O button.
+127.94	130.78	Narrator	次に攻撃の対象を選びます。	Next, choose the target.
+131.72	137.76	Narrator	攻撃の指定が終了すると、標的に対して赤い線が表示されます。	When the attack is set, a red line{br}appears, pointing at the target.
+139.96	144.68	Narrator	それぞれのＧＭの持つ機能は、ステータス画面で確認できます。	You can check each GM's abilities{br}on the status screen.
+145.20	147.34	Narrator	こまめにチェックして使いましょう。	Check them often{br}and put them to use.
+157.78	162.98	Narrator	１ターンは攻撃指定フェイズ、防御指定フェイズ、	Each turn goes from the Attack Phase{br}to the Defense Phase...
+164.48	166.86	Narrator	実行フェイズの順に繰り返されます。	...and ends with the Motion Phase.
+168.80	173.58	Narrator	攻撃指定フェイズでは、主に攻撃の機能が使えます。	In the Attack Phase,{br}you mainly use attack abilities.
+174.80	179.42	Narrator	防御指定フェイズでは、主に防御の機能が使えます。	In the Defense Phase,{br}you mainly use defense abilities.
+180.84	185.40	Narrator	実行フェイズでは、それぞれのプレイヤーの指定した機能が実行され、	In the Motion Phase, the abilities{br}each player chose are carried out...
+185.78	187.74	Narrator	アニメーションが再生されます。	...and their animations play.
+196.82	202.16	Narrator	ストックにはデッキから毎ターン１体ずつＧＭが送られます。	Every turn, 1 GM is sent{br}from your deck to your Buffer.
+203.74	207.54	Narrator	デッキの中身にどのようなＧＭを入れておくかが、	Which GMs you put in your deck...
+207.76	210.78	Narrator	デュエルの勝敗に大きく影響します。	...has a big effect{br}on who wins the duel.
+213.74	219.90	Narrator	デッキ編集では、デッキにどのようなタイプのＧＭを組み込むか選ぶことができます。	In the Deck Editor, you can choose{br}what types of GMs go into your deck.
+221.70	224.80	Narrator	ＧＭを転送するためのエネルギープラントと、	Build it mainly around Energy Plants{br}to transfer GMs...
+225.22	231.76	Narrator	相手を攻撃するためのアクティブを中心に組み込むと良いでしょう。	...and Active GMs{br}to attack your opponent.
