@@ -41,14 +41,14 @@ def test_script_matches_dump(original):
                 assert actual.get(field) == fresh.get(field), (key, field)
             if fresh["status"] == "data":
                 assert actual["status"] == "data" and actual["notes"]
-    assert len(ids) == 2998
+    assert len(ids) == 2999
 
 
 # Counts and payload bytes, excluding NULs and padding. Count each physical
 # copy even when the game uses identical labels in multiple overlays.
 EXPECTED = {
     "EXE": (572, 37277), "ADV": (174, 3728), "ENTRY": (20, 7360),
-    "FIGHT": (32, 904), "GALLERY": (1, 54), "MEMEDIT": (51, 7972),
+    "FIGHT": (32, 904), "GALLERY": (1, 54), "MEMEDIT": (52, 7976),
     "SAVELOAD": (41, 1102), "STFROL": (0, 0), "TITLE": (13, 180),
     "TRADE": (45, 1194), "VERSUS": (37, 940), "DPK": (2012, 102258),
 }
@@ -109,7 +109,7 @@ def test_original_roundtrip_and_coverage(original, name):
         if not all(mask[m.start():m.end()]):
             assert any(a <= m.start() + base and m.end() + base <= b
                        for a, b in excluded.get(name, [])), (name, hex(m.start() + base))
-    for word in ("ライド", "ナビ", "デッキ", "マリエ", "サラ", "ミサキ", "イズル", "ゾフィ",
+    for word in ("戻る", "ライド", "ナビ", "デッキ", "マリエ", "サラ", "ミサキ", "イズル", "ゾフィ",
                  "トニー", "キーベ", "ドーナン"):
         for m in re.finditer(re.escape(word.encode("cp932")), probe):
             assert all(mask[m.start():m.end()]), (name, word, hex(m.start() + base))

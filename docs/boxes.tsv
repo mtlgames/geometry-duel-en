@@ -1,0 +1,71 @@
+#group	wrap	line_max	shot	note (rows then observations)
+dialogue	self	42	work/qa/marker/adv_ch01_opening/final.png	4 x34-285, 252 px. Right arrow above body. A full row consumes the break.
+choice	none	20	work/qa/marker/adv_choice3/final.png	1 120 px per item, three independent slots
+event_title	none	24	work/qa/marker/mail/adv_home/final.png	1 x118-261, 144 px, seeded mail record
+name_default	none	24	work/qa/marker/entry_hero/final.png	1 hero and navigator, 12 paired cells
+home	none	14	work/qa/marker/adv_home/final.png	1 84 px from x24, inside 96 px button
+shopkeeper	none	42	work/qa/marker/pay/adv_shop/f001620.png	1 252 px without pack artwork
+shop_total	none	10	work/qa/marker/adv_shop/final.png	1 60 px before price
+shop_divider	none	2	work/qa/marker/adv_shop/final.png	1 one pair inside capacity/HP digits
+shop_menu	none	16	work/qa/marker/adv_shop/final.png	1 96 px, same column as packs
+shop_upgrade	none	24	work/qa/marker/probe/adv_shop/final.png	1 checkout line before quantity
+location	none	20	work/qa/marker/adv_map/final.png	1 120 px below thumbnail, renderer takes 10 cells
+speaker	none	20	work/qa/marker/probe/adv_center/f001320.png	1 opponent x60-179 before W/L, also used above dialogue
+center	none	16	work/qa/marker/adv_center/final.png	1 x24-119 inside 108 px button
+win_loss	none	2	work/qa/marker/probe/adv_center/f001320.png	1 one pair after each two-digit score
+gamble	none	16	work/qa/marker/adv_gamble/final.png	1 x24-119
+pre_duel	none	16	work/qa/marker/adv_pre_duel/final.png	1 x24-119
+tutorial	none	14	work/qa/marker/yes/adv_tutorial_menu/f001420.png	1 x24-107
+pack_name	none	16	work/qa/marker/adv_shop/final.png	1 x12-107 before price
+pack_description	self	26	work/qa/marker/adv_shop/final.png	4 x34-189 before artwork x204. Explicit CRLF required.
+keyboard_tabs	none	36	work/qa/marker/entry_hero/final.png	1 five tabs, 216 px between L1 and R1
+entry_prompt	none	30	work/qa/marker/entry_hero/final.png	1 180 px
+navi_prompt	none	34	work/qa/marker/entry_navi/final.png	1 204 px original clips final colon
+entry_menu	none	30	work/qa/marker/entry_navi/f001000.png	1 180 px per choice
+deck_default	none	8	work/qa/marker/memedit_rename/f001380.png	1 narrow deck selector 54 px
+card_name	none	20	work/qa/marker/memedit_main/final.png	1 120 px list, also card details
+skill_name	none	20	work/qa/marker/memedit_card_info/final.png	1 120 px above effect
+skill_effect	self	20	work/qa/marker/ruler/memedit_card_info/final.png	6 120 px within black panel
+controls	none	40	work/qa/marker/look/fight_story/final.png	1 SELECT overlay, 240 px per help line
+pause	none	16	work/qa/marker/fight_pause_help/final.png	1 96 px
+toggle	none	14	work/qa/marker/fight_pause_help/final.png	1 two slices at bytes 2 and 10, 6 and 4 letters
+battle_menu	none	8	work/qa/marker/accept/fight_story/final.png	1 48 px inside metal rim, pad both sides by one byte
+battle_selection	none	28	work/qa/marker/preload/fight_story/final.png	1 preloaded selection texture, preview only, 168 px within upload
+battle_command	none	10	work/qa/marker/preload/fight_story/final.png	1 second texture bank, preview only, 60 px
+battle_help	none	40	work/qa/marker/fight_story/f001240.png	1 240 px marquee in 72 px viewport
+battle_status	none	28	work/qa/marker/probe/fight_story/final.png	1 status footer x15-182
+status_count	none	12	work/qa/marker/probe/fight_story/final.png	1 before dynamic digits, four spaces and slash follow
+gallery_exit	self	30	work/qa/marker/back/gallery_grid/final.png	2 180 px, reserve second row for choices
+deck_menu	none	20	work/qa/marker/memedit_main/final.png	1 120 px
+deck_back	none	8	work/qa/marker/memedit_rename/f001380.png	1 narrow deck selector
+deck_message	none	40	work/qa/marker/memedit_rename/f001380.png	1 240 px per line, 2 lines
+deck_format	none	40	work/qa/marker/deck/memedit_main/final.png	1 deck name replaces first 20 bytes
+deck_confirm	none	6	work/qa/marker/deck/memedit_main/final.png	1 36 px per option
+rename_prompt	none	30	work/qa/marker/memedit_rename/final.png	1 180 px, original clips punctuation
+save_menu	none	6	work/qa/marker/saveload_save/final.png	1 36 px
+saveload_message	none	40	work/qa/marker/saveload_load/final.png	1 240 px per prompt line
+save_slot	none	40	work/qa/marker/saveload_load/final.png	1 slot x40-279
+slot_count	none	40	work/qa/marker/saveload_load/final.png	1 slot, name at +0, ten digit bytes at +28
+confirm	none	6	work/qa/marker/accept/saveload_load/final.png	1 36 px per button
+title_menu	none	20	work/qa/marker/title_menu/final.png	1 120 px centred
+title_sub	none	8	work/qa/marker/title_scenario_sub/final.png	1 48 px
+title_confirm	none	6	work/qa/marker/accept/title_scenario_sub/final.png	1 36 px
+title_prompt	none	40	work/qa/marker/accept/title_scenario_sub/final.png	1 240 px per prompt line
+trade_menu	none	22	work/qa/marker/trade_main/final.png	1 132 px, side by side
+trade_message	none	40	work/qa/marker/accept/trade_main/final.png	1 240 px per prompt line
+versus_menu	none	10	work/qa/marker/versus_setup/final.png	1 60 px on each side
+versus_message	none	40	work/qa/marker/accept/versus_setup/final.png	1 240 px per prompt line
+versus_status	none	16	work/qa/marker/versus_setup/final.png	1 96 px below P1 and P2
+card_flavor	self	40	work/qa/marker/preview/fight_story/final.png	6 preview only, matches unused 20 by 6 renderer at 8002593C
+battle_type	none	10	work/qa/marker/preview/fight_story/final.png	1 preview only, dormant type labels
+battle_label	none	20	work/qa/marker/preview/fight_story/final.png	1 preview only, dormant inline battle labels
+story_speaker	none	42	work/qa/marker/adv_ch01_dialog/final.png	1 252 px above body, shared names also constrained by opponent list
+profile_body	self	42	work/qa/marker/adv_char_profiles/final.png	4 252 px, profile portrait
+portrait_body	self	42	work/qa/marker/adv_ch01_dialog/final.png	4 252 px with portrait
+fight_card	none	20	work/qa/marker/fight_card_detail/final.png	1 120 px in status panel
+fight_skill	none	20	work/qa/marker/fight_card_detail/final.png	1 120 px above effect
+fight_effect	self	20	work/qa/marker/fight_card_detail/final.png	6 120 px in status panel
+deck_card	none	20	work/qa/marker/memedit_card_info/final.png	1 120 px in status panel
+trade_slot	none	40	work/qa/marker/accept/trade_main/final.png	1 240 px below trade options
+versus_slot	none	40	work/qa/marker/accept/versus_setup/final.png	1 240 px below player options
+rename_tabs	none	36	work/qa/marker/memedit_rename/final.png	1 216 px between L1 and R1

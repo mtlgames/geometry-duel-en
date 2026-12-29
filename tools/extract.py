@@ -84,6 +84,7 @@ POOLS = {
         (0xC6700, 0xC6778, "deck_digits"),
         (0xC6778, 0xC69A0, "deck_message"),
         (0xC69B8, 0xC69F4, "deck_default"),
+        (0xC6A0C, 0xC6A14, "deck_menu"),
         (0xC6A6C, 0xC6A84, "deck_message"),
         (0xC6AA0, 0xC6AD8, "deck_message"),
         (0xC6AD8, 0xC86AB, "keyboard_grid"),

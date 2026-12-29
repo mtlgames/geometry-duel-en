@@ -79,8 +79,8 @@ local function init_player_ram(all_gms)
   poke16(ADDR_PLAYER + 2, 30)         -- Memory capacity
   poke32(ADDR_PLAYER + 4, 50000)      -- Money
   -- Default Shift-JIS names: ライド / ナビ
-  pokestr(ADDR_HERO_NAME, "\x83\x89\x83\x43\x83\x68")
-  pokestr(ADDR_NAVI_NAME, "\x83\x69\x83\x72")
+  pokestr(ADDR_HERO_NAME, HERO or "\x83\x89\x83\x43\x83\x68")
+  pokestr(ADDR_NAVI_NAME, NAVI or "\x83\x69\x83\x72")
   local gm_val = all_gms and 5 or 0
   for i = 0, 203 do
     poke16(ADDR_PLAYER + 8 + i * 2, gm_val)
@@ -228,6 +228,13 @@ if cfg then
       pressed_queued = true
       for _, step in ipairs(cfg.press) do
         L.press(step[2], step[1])
+      end
+    end
+    if EXTRA then
+      L.press("-", 420)
+      for button in EXTRA:gmatch("%S+") do
+        L.press(button, 8)
+        L.press("-", 75)
       end
     end
   end)

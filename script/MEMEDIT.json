@@ -533,6 +533,17 @@
   ]
  },
  {
+  "id": "MEMEDIT_800C6A0C",
+  "offset": 892,
+  "max": 4,
+  "box": "deck_menu",
+  "speaker": "",
+  "jp": "戻る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
   "id": "MEMEDIT_800C6A6C",
   "offset": 988,
   "max": 20,

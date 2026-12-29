@@ -1,5 +1,8 @@
 # Skill Gotchas
 
+- `references/pipeline.md` §Extract and §Marker: a three-kana scan missed a four-byte kanji/kana Back label between jump tables. Trace original draw pointers as well as scanning strings.
+- `references/platform-ps1.md`: PCSX-Redux exposes MIPS register 30 as `regs.GPR.n.s8`, even when the disassembler calls it `$fp`.
+
 - `references/platform-ps1.md`: dumpsxiso 2.30 can put an LBA-zero alias outside `<directory_tree>`. mkpsxiso then silently omits its directory record despite a correct image size. Check directory sectors (here CHIM at LBA 23) and preserve EDC/ECC.
 
 - `references/emulator-qa.md`: PCSX-Redux `L.on_exec` hooks cannot redirect execution via `regs.pc = ...`; modify RAM flags or GPR arguments read by native code instead.

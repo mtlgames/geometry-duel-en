@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started (phase 4 passed 2026-12-29).
+- **Phase:** 6. Translation, not started (phase 5 passed 2026-12-29).
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -18,7 +18,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/strview.lua` + `tools/debug/strview.py`: cold-boot in-game string viewer rendering any DPK records or resident RAM strings through `ADV.BIN@0x800CC1C8` (`0x8001C0F0`) in one run with `TEXT <id>` logs and per-string screenshots (verified 9/9 crisp shots in `work/qa/strview_verify/`).
   - Phase 3 (2026-12-29): `python -X utf8 tools/build.py` rebuilt the unchanged Japanese disc in `build/geometry_duel_en.cue` + `.bin`. All 512,891,232 bytes match the original (SHA-1 `994dde209bc2c2d533bb768ed94dbcf858b25ae7`). Cold boot reached the title menu (`work/qa/smoke/final.png`). `tests/test_identity.py` checks a fresh build and the guard on the `CHIM/LOGO.STR` directory repair (see `docs/re/containers.md`). A disposable `CHIM/CARD.DAT` marker appeared at LBA 24, confirming the packer reads the staged tree.
   - Phase 4 (2026-12-29): `tools/extract.py` and vendored `tools/tbl.py` produced 342 JSON files in `script/` (2,953 translation candidates + 45 data entries, 162,969 payload bytes). `tests/test_extract.py` passed all 16 checks on a fresh unpack. See `docs/re/text.md` for fields, offsets, pointer coverage and exclusions. Corrected DPK dialogue to 200 bytes including NUL (134 records have link IDs at +0xcc). Updated viewer cold boot passed 5/5 in `work/qa/strview_extract/`.
-- **Next:** Phase 5. Read the skill's marker and PS1 notes. Choose the font/renderer, insert IDs, test each display group by cold boot and measure boxes with proof shots for the width gate. Keep `build_identity()` separate. Verify dynamic numeric glyphs, keyboard layouts, fixed slot copies and sample buffers. Preserve save IDs and the existing English BIOS title.
+- Phase 5 (2026-12-29) passed. See `docs/re/marker.md` and `docs/boxes.tsv`. The paired 6 px font preserves SJIS and numeric display. The marker run found and added MEMEDIT Back (now 2,999 rows). The gate verified 2,944 markers in a fresh unpack, 168 glyph positions in-game and 70 groups with zero box errors. Ordinary boot smoke and 45 interpreter cases passed. Proofs in `work/qa/marker/`, separate image in `build/marker/`. Five groups have viewer-only evidence, including 206 dormant candidates and nine preloaded labels. Recheck if a live window appears.
+- **Next:** Phase 6. Read the skill's translation and graphics notes and `docs/re/marker.md` before batching. Use `tools/marker.py` group and variant rules, account for name expansion, paired padding, byte limits and the shop artwork. Plan relocation for tight names before asking translators to fit them. Use the project's translator and graphics roles and independent Codex reviews. No release or visibility changes.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,
