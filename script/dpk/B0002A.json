@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_B0002A_000",
+  "offset": 911400,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "兄貴なボブ",
+  "jp": "もう逃げられないぞ。{br}覚悟はいいな？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0002A_001",
+  "offset": 911714,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ご無沙汰。元気してた？{br}油断しちゃダメよ。あなた、すぐ調子に乗っ{br}ちゃうんだから。{br}じゃ、がんばってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

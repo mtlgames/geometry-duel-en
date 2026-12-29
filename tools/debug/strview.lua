@@ -87,7 +87,7 @@ local ADDR_CUR_OVL  = 0x8006BFC0
 local ADDR_DPK_NAME = 0x800BAF47
 local ADDR_DPK_FLAG = 0x800BAF56
 local ADDR_DPK_BUF  = 0x800E2640
--- Write injected strings directly into record 0's own 204-byte text field (0x800E2640 + 0x28)
+-- Write into record 0's 200-byte text field. The link ID immediately follows.
 local SCRATCH_BUF   = 0x800E2668
 
 local warped = false
@@ -150,7 +150,7 @@ L.on_exec(0x800CC1C8, function()
   if item.addr then
     -- Copy NUL-terminated string from RAM into record 0 text buffer
     local i = 0
-    while i < 200 do
+    while i < 198 do
       local c = peek(item.addr + i)
       poke(SCRATCH_BUF + i, c)
       if c == 0 then break end
@@ -160,6 +160,7 @@ L.on_exec(0x800CC1C8, function()
     poke(SCRATCH_BUF + i + 1, 0)
   else
     local b = item.bytes
+    assert(#b <= 198, "viewer text must leave room for two NULs")
     for i = 1, #b do poke(SCRATCH_BUF + i - 1, b:byte(i)) end
     poke(SCRATCH_BUF + #b, 0)
     poke(SCRATCH_BUF + #b + 1, 0)

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_29001S_title",
+  "offset": 598016,
+  "max": 24,
+  "box": "event_title",
+  "speaker": "",
+  "jp": "チャンピオンシップ中止",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_29001S_000",
+  "offset": 598056,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "ティンティンコーポレーションからの{br}お知らせ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_29001S_001",
+  "offset": 598370,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "ＧＭＤの王者を決定するチャンピオンシップ{br}において、回線のトラブルが発生いたしまし{br}た。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_29001S_002",
+  "offset": 598684,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "現在、回線復旧中につき、開催を見合わせて{br}おります。{br}再開の日程が決まり次第、改めてご案内差し{br}上げます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

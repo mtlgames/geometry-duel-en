@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0002L_000",
+  "offset": 974888,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0002L_001",
+  "offset": 975202,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "兄貴なボブ",
+  "jp": "なんだ、このザマは？{br}俺がヘマしろと言ったか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

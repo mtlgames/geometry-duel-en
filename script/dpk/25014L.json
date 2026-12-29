@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_25014L_000",
+  "offset": 563240,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "気にしない、気にしない。{br}運が悪かっただけだってば。自信なくした{br}りしちゃダメよ。{br}次は頑張ってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014L_001",
+  "offset": 563554,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "クソッ、こんなはずでは……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014L_002",
+  "offset": 563868,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "ワハハハッ！{br}どうだ？　思い知ったか！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014L_003",
+  "offset": 564182,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "おつかれさまでした。{br}では、次の試合までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014L_004",
+  "offset": 564496,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "そんな調子で大丈夫なのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -60,7 +60,7 @@ def get_dpk_records(dpk_name: str, rec_spec: str, index: dict[str, tuple[int, in
     for idx in indices:
         rec = raw[36 + idx * 314 : 36 + (idx + 1) * 314]
         spk = rec[0]
-        txt = rec[4:208].split(b"\x00", 1)[0]
+        txt = rec[4:204].split(b"\x00", 1)[0]
         if not txt:
             continue
         out.append((f"DPK_{base}_{idx:03d}", spk, txt.hex()))

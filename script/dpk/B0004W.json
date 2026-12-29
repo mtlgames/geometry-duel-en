@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0004W_000",
+  "offset": 940072,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ごくろうさま！{br}本当に強いのね。負ける気しないもん。{br}なんか、私まで誇らしい気分になるわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0004W_001",
+  "offset": 940386,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0004W_002",
+  "offset": 940700,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "マグレで勝ったくらいで、いい気にならな{br}いことだね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

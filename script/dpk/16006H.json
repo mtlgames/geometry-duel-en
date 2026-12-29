@@ -1,0 +1,123 @@
+[
+ {
+  "id": "DPK_16006H_000",
+  "offset": 417832,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_001",
+  "offset": 418146,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "何よ……心配して様子見に来たの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_002",
+  "offset": 418460,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "自惚れンじゃねえよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_003",
+  "offset": 418774,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "二度と逢わないって言ったでしょう！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_004",
+  "offset": 419088,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "解ってる……けど俺は、何も解らないまま、{br}引き下がりたくない！{br}お前のことも、マリエのことも、『精霊王』{br}のことも……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_005",
+  "offset": 419402,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_006",
+  "offset": 419716,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "すまない……。{br}お前のおかげで、戻して貰ったＩＤだけど、{br}この目で最後まで見極めないとスッキリしな{br}いんだ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_007",
+  "offset": 420030,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "全く……世話が焼けるなあ！{br}また共犯生活に逆戻りか！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_008",
+  "offset": 420344,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……いいのか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_009",
+  "offset": 420658,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "当たり前でしょう。{br}今回は先走った私も悪いンだし。{br}仕方がない。最後まで付き合うわよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16006H_011",
+  "offset": 421286,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "仕方ないわよ。惚れた弱み……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

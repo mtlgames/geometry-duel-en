@@ -1,0 +1,233 @@
+[
+ {
+  "id": "DPK_36008S_000",
+  "offset": 755752,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "まちなよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_001",
+  "offset": 756066,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラ！どうしてここに……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_002",
+  "offset": 756380,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "どうしてじゃないわよ！{br}アンタたち、今どうなってるの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_003",
+  "offset": 756694,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "何のことだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_004",
+  "offset": 757008,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "マリエ！{br}ずっとイッたきりなんだって？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_005",
+  "offset": 757322,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "逢ったのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_006",
+  "offset": 757636,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "電話。かかって来たの。{br}ビックリよ、マリエかと思ったら、出たの{br}{navi}なんだもの……{br}で、来て見りゃあ、何よあれ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_007",
+  "offset": 757950,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "見たのか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_008",
+  "offset": 758264,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あんなの見たことないよ！{br}どういうこと？ネットの中にイッたきりなん{br}て！殻に閉じこもっちゃって！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_009",
+  "offset": 758578,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_010",
+  "offset": 758892,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "アンタ、マリエのことどう思ってるわけ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_011",
+  "offset": 759206,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんだよ、急に！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_012",
+  "offset": 759520,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "はっきり言って！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_013",
+  "offset": 759834,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……好きだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_014",
+  "offset": 760148,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "……は{br}……なんだ。{br}言えるじゃない。{br}言えるじゃない、ハッキリと！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_015",
+  "offset": 760462,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "バカみたい。やってらんない……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_016",
+  "offset": 760776,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_017",
+  "offset": 761090,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "言ってやれよ、アンタの口から！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_018",
+  "offset": 761404,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラ……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_019",
+  "offset": 761718,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あれ、変だな……私、なんで涙なんか……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36008S_020",
+  "offset": 762032,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ごめん……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_35010L_000",
+  "offset": 735272,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "く……かなわねえ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010L_001",
+  "offset": 735586,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "おまえ、その程度の腕でティンティン社と渡{br}りあおうって言うのか？{br}お前の力はそんなものなのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010L_002",
+  "offset": 735900,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010L_003",
+  "offset": 736214,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "話にならんな……。{br}だが、貴様が望むなら、もう一度チャンスを{br}やろう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

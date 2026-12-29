@@ -1,0 +1,90 @@
+[
+ {
+  "id": "DPK_02016L_000",
+  "offset": 71720,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "マスター、なんで負けちゃったのよーッ！{br}もー、だからけちけちしないでＧＭ買い足{br}しておけば良かったのにーッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_001",
+  "offset": 72034,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ちっ、しくじった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_002",
+  "offset": 72348,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "ま、こんなもんかな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_003",
+  "offset": 72662,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "ほらな、ムカつくだろ？偉そうなこと言った{br}割りには、大したことねェな、お前も。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_004",
+  "offset": 72976,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "悲しいぜ……。{br}おれもキーベと同じレベルってことかよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_005",
+  "offset": 73290,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "なにぃっ！そーゆーこと言うか、お前！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_006",
+  "offset": 73604,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "怒った？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016L_007",
+  "offset": 73918,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "見てろ！今度、強ェエＧＭ買ってきて、叩き{br}のめしてやるからよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

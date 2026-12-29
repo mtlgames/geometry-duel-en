@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_C0001T_000",
+  "offset": 968744,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0001T_001",
+  "offset": 969058,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "あら、また？{br}私の賭けるＧＭは…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0001T_002",
+  "offset": 969372,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "えー、またなの？{br}私の賭けるＧＭは…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0001T_003",
+  "offset": 969686,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "ええ、良いけど。{br}私の賭けるＧＭは…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

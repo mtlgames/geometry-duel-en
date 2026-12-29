@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_36009L_000",
+  "offset": 770088,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "くそッ、やられた！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009L_001",
+  "offset": 770402,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "もう一度、セキュリティープログラムにアク{br}セスするわ。{br}がんばって！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

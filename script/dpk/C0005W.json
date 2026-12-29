@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0005W_000",
+  "offset": 1011752,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0005W_001",
+  "offset": 1012066,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "見事な腕前。どこで鍛えたのかしら。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

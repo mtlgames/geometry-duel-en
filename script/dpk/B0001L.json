@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0001L_000",
+  "offset": 903208,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "まさか、このままやられっぱなしって{br}わけじゃないでしょうね。{br}やられたら、やり返しなさいよ。男でしょ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0001L_001",
+  "offset": 903522,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0001L_002",
+  "offset": 903836,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "またやりましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

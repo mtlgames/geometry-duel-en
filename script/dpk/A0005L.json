@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_A0005L_000",
+  "offset": 882728,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "マスター、なんで負けちゃったのよーッ！{br}もー、だからけちけちしないでＧＭ買い足{br}しておけば良かったのにーッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0005L_001",
+  "offset": 883042,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0005L_002",
+  "offset": 883356,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "坊や、これでおしまい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

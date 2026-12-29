@@ -1,0 +1,13 @@
+[
+ {
+  "id": "DPK_TU_800_000",
+  "offset": 1024040,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "{hero}さんこんにちわ。{br}ナビゲーターの{navi}です。{br}",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

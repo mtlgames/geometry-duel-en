@@ -1,0 +1,112 @@
+[
+ {
+  "id": "DPK_02016H_000",
+  "offset": 55336,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "カーッ！！むかつく！{br}ったく、ふざけンじゃねーよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_001",
+  "offset": 55650,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "キーベ？　ずいぶん荒れてンな。{br}どうした？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_002",
+  "offset": 55964,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "おう、{hero}。{br}どうもこうもねぇよ！{br}対戦したヤローが、汚い手ェ使いやがって{br}よおッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_004",
+  "offset": 56592,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "おいおい、壊すなよ。{br}それに、ＧＭＤは紳士のゲームだぜ。勝負に{br}汚いもきれいもないだろ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_005",
+  "offset": 56906,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "そんなこと言うなら、お前やって見ろよ。{br}絶対ムカつくからよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_006",
+  "offset": 57220,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ、解ったよ。俺が仇とってやるから。{br}お前はそこで頭冷やしてなって！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_007",
+  "offset": 57534,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_008",
+  "offset": 57848,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "いいけど……　彼の友達かい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_009",
+  "offset": 58162,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}今日のデュエルはちょおっと薄暗くて{br}ホコリっぽい『シックボーイ』、{br}アーケードナンバー１１０６２８。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016H_010",
+  "offset": 58476,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "相手の顔見た？{br}あれって絶対ビビってるわよ。{br}アハハッ！{br}じゃっ、がんばってねーッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,641 @@
+[
+ {
+  "id": "TRADE_800C66A4",
+  "offset": 20,
+  "max": 6,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "しない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37312
+  ]
+ },
+ {
+  "id": "TRADE_800C66AC",
+  "offset": 28,
+  "max": 4,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "する",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37292
+  ]
+ },
+ {
+  "id": "TRADE_800C66B4",
+  "offset": 36,
+  "max": 40,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "みそでんがくともやしいため：３００００枚",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37272
+  ]
+ },
+ {
+  "id": "TRADE_800C66E0",
+  "offset": 80,
+  "max": 40,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "ながしそうめんとニシンそば：２００００枚",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37252
+  ]
+ },
+ {
+  "id": "TRADE_800C670C",
+  "offset": 124,
+  "max": 40,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "いかそうめんとハヤシライス：１００００枚",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37232
+  ]
+ },
+ {
+  "id": "TRADE_800C6738",
+  "offset": 168,
+  "max": 4,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "終了",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37192
+  ]
+ },
+ {
+  "id": "TRADE_800C6740",
+  "offset": 176,
+  "max": 16,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "←トレード実行→",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37172
+  ]
+ },
+ {
+  "id": "TRADE_800C6754",
+  "offset": 196,
+  "max": 22,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード２ロード",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37112
+  ]
+ },
+ {
+  "id": "TRADE_800C6770",
+  "offset": 224,
+  "max": 22,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレードするＧＭを選択",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37072,
+   37132
+  ]
+ },
+ {
+  "id": "TRADE_800C6788",
+  "offset": 248,
+  "max": 22,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード１ロード",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   37052
+  ]
+ },
+ {
+  "id": "TRADE_800C67A0",
+  "offset": 272,
+  "max": 24,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレードに失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   40044
+  ]
+ },
+ {
+  "id": "TRADE_800C67BC",
+  "offset": 300,
+  "max": 32,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレード出来るＧＭがありません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   40032,
+   40040
+  ]
+ },
+ {
+  "id": "TRADE_800C67E0",
+  "offset": 336,
+  "max": 30,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカードのデータの中には",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   40028,
+   40036
+  ]
+ },
+ {
+  "id": "TRADE_800C6800",
+  "offset": 368,
+  "max": 24,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレードが終了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   40020
+  ]
+ },
+ {
+  "id": "TRADE_800C681C",
+  "offset": 396,
+  "max": 20,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレードしています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   40012
+  ]
+ },
+ {
+  "id": "TRADE_800C6834",
+  "offset": 420,
+  "max": 34,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレード元のＧＭが不足しています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   40004
+  ]
+ },
+ {
+  "id": "TRADE_800C6858",
+  "offset": 456,
+  "max": 32,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口２のロードに",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39996
+  ]
+ },
+ {
+  "id": "TRADE_800C687C",
+  "offset": 492,
+  "max": 14,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39992,
+   40000
+  ]
+ },
+ {
+  "id": "TRADE_800C688C",
+  "offset": 508,
+  "max": 32,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口１のロードに",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39988
+  ]
+ },
+ {
+  "id": "TRADE_800C68B0",
+  "offset": 544,
+  "max": 34,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレードするＧＭを選択して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39972,
+   39980
+  ]
+ },
+ {
+  "id": "TRADE_800C68D4",
+  "offset": 580,
+  "max": 24,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口２に",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39964
+  ]
+ },
+ {
+  "id": "TRADE_800C68F0",
+  "offset": 608,
+  "max": 28,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカードがありません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39960,
+   39968
+  ]
+ },
+ {
+  "id": "TRADE_800C6910",
+  "offset": 640,
+  "max": 24,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口１に",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39956
+  ]
+ },
+ {
+  "id": "TRADE_800C692C",
+  "offset": 668,
+  "max": 24,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "データをロードしました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39944,
+   39952
+  ]
+ },
+ {
+  "id": "TRADE_800C6948",
+  "offset": 696,
+  "max": 14,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "壊れています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39928,
+   39936
+  ]
+ },
+ {
+  "id": "TRADE_800C6958",
+  "offset": 712,
+  "max": 24,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカードのデータが",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39924,
+   39932
+  ]
+ },
+ {
+  "id": "TRADE_800C6974",
+  "offset": 740,
+  "max": 26,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口２から",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39916,
+   39948
+  ]
+ },
+ {
+  "id": "TRADE_800C6990",
+  "offset": 768,
+  "max": 28,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "データをロードしていません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39912,
+   39920
+  ]
+ },
+ {
+  "id": "TRADE_800C69B0",
+  "offset": 800,
+  "max": 26,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口１から",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39908,
+   39940
+  ]
+ },
+ {
+  "id": "TRADE_800C69CC",
+  "offset": 828,
+  "max": 40,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口２からロード中です。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39900
+  ]
+ },
+ {
+  "id": "TRADE_800C69F8",
+  "offset": 872,
+  "max": 40,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口１からロード中です。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39892
+  ]
+ },
+ {
+  "id": "TRADE_800C6A24",
+  "offset": 916,
+  "max": 22,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "初期化されていません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39876,
+   39884
+  ]
+ },
+ {
+  "id": "TRADE_800C6A3C",
+  "offset": 940,
+  "max": 26,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "（メモリーカード差込口２）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39872,
+   39888
+  ]
+ },
+ {
+  "id": "TRADE_800C6A58",
+  "offset": 968,
+  "max": 26,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "（メモリーカード差込口１）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39864,
+   39880
+  ]
+ },
+ {
+  "id": "TRADE_800C6A74",
+  "offset": 996,
+  "max": 28,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "ゲームのデータがありません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39860,
+   39868
+  ]
+ },
+ {
+  "id": "TRADE_800C6A94",
+  "offset": 1028,
+  "max": 38,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "（メモリーカード差込口２から読み出し）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39856
+  ]
+ },
+ {
+  "id": "TRADE_800C6ABC",
+  "offset": 1068,
+  "max": 38,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "（メモリーカード差込口１から読み出し）",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39848
+  ]
+ },
+ {
+  "id": "TRADE_800C6AE4",
+  "offset": 1108,
+  "max": 36,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "トレードするデータを選択して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39844,
+   39852
+  ]
+ },
+ {
+  "id": "TRADE_800C6B0C",
+  "offset": 1148,
+  "max": 36,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口２の読込中です。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39836
+  ]
+ },
+ {
+  "id": "TRADE_800C6B34",
+  "offset": 1188,
+  "max": 34,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカードを抜かないで下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39832,
+   39840,
+   39896,
+   39904,
+   40016
+  ]
+ },
+ {
+  "id": "TRADE_800C6B58",
+  "offset": 1224,
+  "max": 36,
+  "box": "trade_menu",
+  "speaker": "",
+  "jp": "メモリーカード差込口１の読込中です。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   39828
+  ]
+ },
+ {
+  "id": "TRADE_800C6BC8",
+  "offset": 1336,
+  "max": 40,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　　　　　　　　　　　　　：煎餅が２３枚",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "TRADE_800C6BF4",
+  "offset": 1380,
+  "max": 40,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　　　　－データがありません－　　　　　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "TRADE_800C6C20",
+  "offset": 1424,
+  "max": 2,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank spacing or clear buffer"
+ },
+ {
+  "id": "TRADE_800C6C24",
+  "offset": 1428,
+  "max": 2,
+  "box": "zero",
+  "speaker": "",
+  "jp": "０",
+  "en": "",
+  "status": "data",
+  "notes": "Fullwidth numeric template"
+ }
+]

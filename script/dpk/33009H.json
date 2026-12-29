@@ -1,0 +1,222 @@
+[
+ {
+  "id": "DPK_33009H_000",
+  "offset": 704552,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "こりゃあ……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_001",
+  "offset": 704866,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "親父さん！？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_002",
+  "offset": 705180,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "なんでもない……イズルだ。{br}なに、ちょっと暴れただけだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_003",
+  "offset": 705494,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエは！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_004",
+  "offset": 705808,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "大丈夫、何もされていない。{br}『神』のことを教えたが、『精霊王』は渡せ{br}ないと言って来た。{br}フフッ、父親の威信も何もないもんだな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_005",
+  "offset": 706122,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_006",
+  "offset": 706436,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ねぇ、あなたに話したいことがあるの……。{br}『精霊王』を渡して。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_007",
+  "offset": 706750,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なにかと思えば……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_008",
+  "offset": 707064,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "見たでしょう、メチャクチャになった部屋。{br}イズルも心を閉ざしてる。{br}私、イズルを説得したいの。私となら、イズ{br}ルだって協力してくれるかも知れない…。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_009",
+  "offset": 707378,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺に口を出すなって言うのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_010",
+  "offset": 707692,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "そうじゃないけど……これってもう、私たち{br}クローンだけの問題な気がして。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_011",
+  "offset": 708006,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺は、お前を助けたいんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_012",
+  "offset": 708320,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "気持ちは嬉しいわ。でも……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_013",
+  "offset": 708634,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どうかしてるぜ、お前は。なんで自分の{br}思い込みで人を遠ざけようとするんだ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_014",
+  "offset": 708948,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "遠ざけてなんか……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_015",
+  "offset": 709262,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どんな過去が出てこようと、マリエはマリエ{br}なんだ。何も変わっちゃいない！{br}俺たち、これまで通りやっていけばいいじゃ{br}ないか！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_016",
+  "offset": 709576,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "でも……私……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_017",
+  "offset": 709890,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "だいたい、今のお前、全然説得力ないぞ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_018",
+  "offset": 710204,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_33009H_019",
+  "offset": 710518,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イズルとのケリは俺がつける。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

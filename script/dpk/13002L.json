@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_13002L_000",
+  "offset": 376872,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "マスター、ＧＭＤやりすぎなのよ！{br}もー脳ミソ、デロンデロンに溶けてる{br}でしょ？{br}いまに鼻から垂れるわよー。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002L_001",
+  "offset": 377186,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002L_002",
+  "offset": 377500,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "残念だったな。ギャラリーの目を気にしすぎ{br}てたんじゃないのかい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002L_003",
+  "offset": 377814,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "ところで、可愛いコ連れてるねえ。{br}カノジョかい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002L_004",
+  "offset": 378128,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "い、いや、そんなんじゃねえけど。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002L_005",
+  "offset": 378442,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "そうかい。またそのうちＧＭＤやろうぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

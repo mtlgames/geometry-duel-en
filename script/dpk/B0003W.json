@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0003W_000",
+  "offset": 929832,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003W_001",
+  "offset": 930146,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003W_002",
+  "offset": 930460,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "何よこれ。まさかハッキングでもしてんじゃ{br}ないでしょうね？{br}納得行かないわ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

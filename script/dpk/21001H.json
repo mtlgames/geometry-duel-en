@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_21001H_title",
+  "offset": 493568,
+  "max": 24,
+  "box": "event_title",
+  "speaker": "",
+  "jp": "ドクター・ミサキについて",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_21001H_000",
+  "offset": 493608,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "役に立つか分からんが、『精霊王』に関わっ{br}たって人間が解ったんで教えておく。{br}ドクター・ミサキ……今は行方不明だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_21001H_001",
+  "offset": 493922,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "スラムの辺りに潜伏してるって話もあるが、{br}詳しいことは分からん。ドクター・ミサキの{br}写真があるので添付しておく。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_21001H_002",
+  "offset": 494236,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "これって……マリエの親父じゃねえか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_21001H_003",
+  "offset": 494550,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "でも、名前も違うし……。{br}他人のそら似ってこともあるか……？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_21001H_004",
+  "offset": 494864,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "スラムにいるのか……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,145 @@
+[
+ {
+  "id": "DPK_35010S_000",
+  "offset": 737320,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ここがアンタのアジトってわけか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_001",
+  "offset": 737634,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_002",
+  "offset": 737948,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "チョッ、なんか言ったら？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_003",
+  "offset": 738262,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "これは俺達の問題だ。貴様の出る幕じゃな{br}いンだよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_004",
+  "offset": 738576,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "『神』はお前の兄弟みたいなモンなんだろ？{br}その『神』をなんで敵視するんだ。ヤツは{br}ティンティン社に操られてるだけなんだぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_005",
+  "offset": 738890,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "前にも言ったな。俺の邪魔をするヤツはたた{br}き潰すまでだと。{br}ヤツはティンティン社の手先だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_006",
+  "offset": 739204,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どうかな？{br}俺の目にはミサキ教授に当てつけている反抗{br}期のガキのようにしか見えないぜ、イズル。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_007",
+  "offset": 739518,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "なんだとッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_008",
+  "offset": 739832,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺がティンティン社を潰してやる。単に{br}『神』を助けるためだけじゃない。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_009",
+  "offset": 740146,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエやお前が捕らわれている、{br}つまらない思い込みごと消し去るんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_010",
+  "offset": 740460,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "……チッ、もういい。貴様と話すことはな{br}い。{br}用意はいいな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_011",
+  "offset": 740774,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "勝ったヤツが、全ての『精霊王』を手にす{br}る。{br}それでいいか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010S_012",
+  "offset": 741088,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "オッケーだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

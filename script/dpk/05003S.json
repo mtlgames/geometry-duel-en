@@ -1,0 +1,134 @@
+[
+ {
+  "id": "DPK_05003S_000",
+  "offset": 120872,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "こら貴様！そこを動くな、逮捕する！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_001",
+  "offset": 121186,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……サラ、おまえ、何してンの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_002",
+  "offset": 121500,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "大丈夫、張り込みの刑事はいないみたいよ。{br}もうそろそろ来る頃だろうと思って、待って{br}たンだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_003",
+  "offset": 121814,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラ、偽造したＩＤは大丈夫なんだろうな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_004",
+  "offset": 122128,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "そんなの使えば解るって。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_005",
+  "offset": 122442,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "おいおい……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_006",
+  "offset": 122756,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "なに？怖いの？だらしないなあ。{br}しっかりしなさいよねー、男でしょ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_007",
+  "offset": 123070,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……聞かなきゃ良かった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_008",
+  "offset": 123384,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あ、そうそう。{br}『精霊王』はアンタのカートリッジに移し{br}かえておいたから。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_009",
+  "offset": 123698,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "えっ、くれるの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_010",
+  "offset": 124012,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "まあ、なんか巻き込んじゃったみたいだし。{br}共犯者の証ってことでアゲるよ。{br}でも、『精霊王』は使わないほうがいいよ。{br}またなにかあったらヤバいからね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05003S_011",
+  "offset": 124326,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "解ったよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

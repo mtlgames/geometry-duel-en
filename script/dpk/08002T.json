@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_08002T_001",
+  "offset": 201058,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "おーい、マリエ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08002T_002",
+  "offset": 201372,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……まだ帰ってないのか？しょうがねえな。{br}先に帰ってろって言ったのに。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

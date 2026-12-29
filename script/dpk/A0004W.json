@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_A0004W_000",
+  "offset": 878632,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "アハハハハハッ！{br}まだまだマスターに挑戦するには百億光年{br}早いってのよねー。{br}……百億光年……あれっ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0004W_001",
+  "offset": 878946,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0004W_002",
+  "offset": 879260,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "マグレで勝ったくらいで、いい気にならな{br}いことだね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_A0004L_000",
+  "offset": 872488,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "もーう、悔しいったらありゃしない！{br}ねえねえ！　マスター、マスター！{br}あいつさ、勝った後に笑ったのよ、{br}『ニヤ』ってさぁ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0004L_001",
+  "offset": 872802,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0004L_002",
+  "offset": 873116,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "ま、出直して来るんだね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

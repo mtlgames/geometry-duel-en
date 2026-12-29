@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_17013H_000",
+  "offset": 436264,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ね、ね、聞いた聞いた？{br}ＧＭＤチャンピオンシップの話！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_001",
+  "offset": 436578,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ、やってるらしいな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_002",
+  "offset": 436892,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "だったら、ボーッとしてる場合じゃないで{br}しょー！{br}世界中からデュエリストが集う！{br}強いヤツもいっぱいいる！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_003",
+  "offset": 437206,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "情報がわんさか集まる！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_004",
+  "offset": 437520,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そう簡単にいかないンじゃないの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_005",
+  "offset": 437834,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あら、自信ないんだ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_006",
+  "offset": 438148,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そうじゃないけどさ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_007",
+  "offset": 438462,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "『精霊王』持ってるヤツも来るかもよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17013H_008",
+  "offset": 438776,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……！そうか、イズルも……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

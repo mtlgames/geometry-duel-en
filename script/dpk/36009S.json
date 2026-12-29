@@ -1,0 +1,123 @@
+[
+ {
+  "id": "DPK_36009S_000",
+  "offset": 772136,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "いよいよ、ティンティン社のハッキングを開{br}始する。これから言うことは覚えておいてく{br}れ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_001",
+  "offset": 772450,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "あいよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_002",
+  "offset": 772764,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "『精霊王』を四つ揃えていれば、どんなセ{br}キュリティープログラムでもＧＭ化すること{br}ができる…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_003",
+  "offset": 773078,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "君はティンティン社のセキュリティーシステ{br}ムとＧＭＤすることになる。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_004",
+  "offset": 773392,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "つまり、勝てばセキュリティーが解けてハッ{br}キングできるってわけだな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_005",
+  "offset": 773706,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "そういうことだ。頼んだぞ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_006",
+  "offset": 774020,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ミサキ",
+  "jp": "もう後戻りは許されない。準備はいいかね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_006_c1",
+  "offset": 774232,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "まかせとけって",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_006_c2",
+  "offset": 774253,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "ちょっとまって",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_007",
+  "offset": 774334,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ん……？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009S_008",
+  "offset": 774648,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "今はまだ早い。準備を整えてからだ……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

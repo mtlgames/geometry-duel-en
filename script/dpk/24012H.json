@@ -1,0 +1,112 @@
+[
+ {
+  "id": "DPK_24012H_000",
+  "offset": 542760,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イズル！？　テメェ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_001",
+  "offset": 543074,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "貴様か……何のようだ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_002",
+  "offset": 543388,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "捜したぜ。{br}あのときの決着をつけようじゃねえか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_003",
+  "offset": 543702,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "フフフ、熱くなるなよ。{br}貴様も予選は突破したんだろう？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_004",
+  "offset": 544016,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ということは、お前も？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_005",
+  "offset": 544330,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "チャンピオンシップに参加している。{br}世界中のデュエリストが集まっているんだ。{br}『精霊王』を持っているヤツが一人ぐらい{br}混ざっているんじゃないかと思ってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_006",
+  "offset": 544644,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "考えることは一緒か。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_007",
+  "offset": 544958,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "これからは決勝リーグ。そのうち戦うことも{br}あるだろう……ただし、貴様が勝ち残ってい{br}たらの話だがなあ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_008",
+  "offset": 545272,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "相変わらず凄い自信だな。{br}お前に聞きたいことがあるんだ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_24012H_009",
+  "offset": 545586,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "後で聞こう。俺は逃げも隠れもしない。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

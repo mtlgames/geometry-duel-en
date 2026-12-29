@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_06015H_000",
+  "offset": 170024,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015H_001",
+  "offset": 170338,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高慢なシリル",
+  "jp": "自信ありげじゃないか。{br}俺に勝とうって言うのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015H_002",
+  "offset": 170652,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}ところでさ、マスター。ＧＭＤを三時間{br}以上続けると、脳細胞が１００万個{br}溶けるって。　知ってた？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015H_003",
+  "offset": 170966,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "相手の脳ミソ、もーグズグズ！{br}こんなヤツ、楽勝よん。{br}じゃっ、がんばってねーッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

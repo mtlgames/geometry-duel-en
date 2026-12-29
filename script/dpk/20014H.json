@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_20014H_000",
+  "offset": 479272,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "それじゃあ、予選に参加するわね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014H_001",
+  "offset": 479586,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "頑張ってね。{br}アンタ、ゲームだけは才能あるンだから。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014H_002",
+  "offset": 479900,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "生意気なヤツ……デリートするぞ、この！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014H_003",
+  "offset": 480214,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高飛車なメイ",
+  "jp": "何をブツブツ言ってるの？{br}アブないわよ、アンタ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014H_004",
+  "offset": 480528,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

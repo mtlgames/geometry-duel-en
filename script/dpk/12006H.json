@@ -1,0 +1,222 @@
+[
+ {
+  "id": "DPK_12006H_000",
+  "offset": 327720,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（サラのヤツ、変なことに{br}巻き込まれてなければいいんだがな）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_001",
+  "offset": 328034,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あれ？こんなところでなにしてんの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_002",
+  "offset": 328348,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そりゃあ、こっちのセリフだよ。{br}捜しに来たんだ。お前が、変な男と一緒に{br}いたって、キーベが言ってたから……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_003",
+  "offset": 328662,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "えへへ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_004",
+  "offset": 328976,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんだよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_005",
+  "offset": 329290,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "気になるんだ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_006",
+  "offset": 329604,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "自惚れンじゃねえって。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_007",
+  "offset": 329918,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "つまんないの！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_008",
+  "offset": 330232,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_009",
+  "offset": 330546,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あのさぁ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_010",
+  "offset": 330860,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なに？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_011",
+  "offset": 331174,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "共犯生活って楽しいけどさ、そろそろ、潮時{br}かなあって思うんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_012",
+  "offset": 331488,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "それ、どういう意味？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_013",
+  "offset": 331802,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "{hero}だって、{br}警察の目を気にせず、堂々とシックボーイ{br}通って、仲間とワイワイやりたいでしょう？{br}私はやりたい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_014",
+  "offset": 332116,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "お前……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_015",
+  "offset": 332430,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "大丈夫。心配するなって！{br}私はもう、前の私と違うンだから！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_016",
+  "offset": 332744,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "何処が！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_017",
+  "offset": 333058,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "あ、そうだ。{br}これ、返しておいて。{br}前にマリエに借りた服の中に入ってたの。{br}大切なものなんじゃないかな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_018",
+  "offset": 333372,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（マリエの親父さんの写真か……）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_12006H_019",
+  "offset": 333686,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "じゃあ、頼んだわよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

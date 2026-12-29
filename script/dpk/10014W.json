@@ -1,0 +1,156 @@
+[
+ {
+  "id": "DPK_10014W_000",
+  "offset": 307240,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "アハハハハハッ！{br}まだまだマスターに挑戦するには百億光年{br}早いってのよねー。{br}……百億光年……あれっ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_001",
+  "offset": 307554,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_002",
+  "offset": 307868,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "強気のゾーグ",
+  "jp": "この私が負けるとは……何者だ、君は！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_003",
+  "offset": 308182,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "赤マル急上昇中のＧＭデュエリストって所か{br}な。{br}チェックしておいたほうがいいよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_004",
+  "offset": 308496,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "強気のゾーグ",
+  "jp": "くうっ、私の『精霊王』があッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_005",
+  "offset": 308810,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "やっりーッ！{br}今の対戦でゲットしたＧＭは『精霊王』！{br}捨てちゃう？それとも、残す？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_006",
+  "offset": 309124,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "残すに決まってるだろ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_007",
+  "offset": 309438,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "オッケー！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_009",
+  "offset": 310066,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "マ、マスター！強制的に割り込んでくる、{br}シッツレイなヤツがいますゥ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_010",
+  "offset": 310380,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なに？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_012",
+  "offset": 311008,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "面白いものを手に入れたようだな。ひとつ、{br}この俺とも手合わせ願おうか。貴様がいま手{br}に入れた『精霊王』を賭けて……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_013",
+  "offset": 311322,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "誰だか知らないけど、対戦希望なら、そっち{br}から名乗るのが礼儀ってモンじゃないの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_014",
+  "offset": 311636,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "貴様に名乗る名前などない。{br}『精霊王』はただのＧＭじゃない……。{br}俺が持つべきものなんだよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014W_015",
+  "offset": 311950,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "死なすぞ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

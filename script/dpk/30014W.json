@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_30014W_000",
+  "offset": 661544,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "やったー、勝ったー！{br}余裕の勝利！　やっぱり人間、何かひとつは{br}取り柄があるものね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014W_001",
+  "offset": 661858,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014W_002",
+  "offset": 662172,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "さすがは{hero}だ。{br}話に聞くよりスゴイぜ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

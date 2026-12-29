@@ -1,0 +1,566 @@
+[
+ {
+  "id": "SAVELOAD_800C66A8",
+  "offset": 24,
+  "max": 6,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19132
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C66B0",
+  "offset": 32,
+  "max": 4,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19112
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C66B8",
+  "offset": 40,
+  "max": 40,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "みそでんがくともやしいため：３００００枚",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19092
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C66E4",
+  "offset": 84,
+  "max": 40,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "ながしそうめんとニシンそば：２００００枚",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19072
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6710",
+  "offset": 128,
+  "max": 40,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "いかそうめんとハヤシライス：１００００枚",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19052
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C673C",
+  "offset": 172,
+  "max": 4,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "終了",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19032
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6744",
+  "offset": 180,
+  "max": 6,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "ロード",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19012
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C674C",
+  "offset": 188,
+  "max": 6,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "セーブ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   18992
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6754",
+  "offset": 196,
+  "max": 34,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "消えてしまいます。よろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19348
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6778",
+  "offset": 232,
+  "max": 34,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "今までのシナリオモードでのデータは",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19344
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C679C",
+  "offset": 268,
+  "max": 18,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "に挿入して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19340
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C67B0",
+  "offset": 288,
+  "max": 38,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードをメモリーカード差込口１",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19336
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C67D8",
+  "offset": 328,
+  "max": 28,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "ロードが正常に完了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19328
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C67F8",
+  "offset": 360,
+  "max": 16,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "上書きしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19320
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C680C",
+  "offset": 380,
+  "max": 36,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "このメモリーカードは使用できません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19312
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6834",
+  "offset": 420,
+  "max": 18,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "ロードしています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19304
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6848",
+  "offset": 440,
+  "max": 28,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "セーブが正常に完了しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19296
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6868",
+  "offset": 472,
+  "max": 22,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "セーブに失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19288
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6880",
+  "offset": 496,
+  "max": 18,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "セーブしています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19280
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6894",
+  "offset": 516,
+  "max": 30,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードを初期化中です。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19272
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C68B4",
+  "offset": 548,
+  "max": 28,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "どのデータをロードしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19264
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C68D4",
+  "offset": 580,
+  "max": 22,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "ロードに失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19256
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C68EC",
+  "offset": 604,
+  "max": 36,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "ありません。○ボタンを押して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19252
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6914",
+  "offset": 644,
+  "max": 38,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "このメモリーカードにはゲームのデータが",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19248
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C693C",
+  "offset": 684,
+  "max": 22,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "どこにセーブしますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19232
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6954",
+  "offset": 708,
+  "max": 38,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "セーブには４ブロックの容量が必要です。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19228
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C697C",
+  "offset": 748,
+  "max": 32,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "セーブに必要な容量が足りません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19224
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C69A0",
+  "offset": 784,
+  "max": 38,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードの初期化に失敗しました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19216
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C69C8",
+  "offset": 824,
+  "max": 16,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "初期化しますか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19212
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C69DC",
+  "offset": 844,
+  "max": 38,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードが初期化されていません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19208,
+   19240
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6A04",
+  "offset": 884,
+  "max": 24,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "○ボタンを押して下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19204,
+   19220,
+   19244,
+   19260,
+   19292,
+   19300,
+   19316,
+   19332
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6A20",
+  "offset": 912,
+  "max": 28,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードがありません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19200
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6A40",
+  "offset": 944,
+  "max": 34,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードを抜かないで下さい。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19196,
+   19276,
+   19284,
+   19308
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6A64",
+  "offset": 980,
+  "max": 36,
+  "box": "save_menu",
+  "speaker": "",
+  "jp": "メモリーカードの内容を調べています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   19192
+  ]
+ },
+ {
+  "id": "SAVELOAD_800C6AE4",
+  "offset": 1108,
+  "max": 2,
+  "box": "zero",
+  "speaker": "",
+  "jp": "０",
+  "en": "",
+  "status": "data",
+  "notes": "Fullwidth numeric template"
+ },
+ {
+  "id": "SAVELOAD_800C6B00",
+  "offset": 1136,
+  "max": 64,
+  "box": "card_header",
+  "speaker": "",
+  "jp": "ＧＥＯＭＥＴＲＹ　ＤＵＥＬ　ＧＡＭＥ　ＤＡＴＡ　　　　　　　　　",
+  "en": "",
+  "status": "data",
+  "notes": "BIOS SC title, copied as 64 bytes of padded CP932"
+ },
+ {
+  "id": "SAVELOAD_800C6B44",
+  "offset": 1204,
+  "max": 10,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　　　　　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank spacing or clear buffer"
+ },
+ {
+  "id": "SAVELOAD_800C6B50",
+  "offset": 1216,
+  "max": 40,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　　　　　　　　　　　　　：煎餅が２３枚",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SAVELOAD_800C6B7C",
+  "offset": 1260,
+  "max": 40,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　　　　－データがありません－　　　　　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "SAVELOAD_800C6BA8",
+  "offset": 1304,
+  "max": 24,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "　　　　　　　　　　　　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank spacing or clear buffer"
+ },
+ {
+  "id": "SAVELOAD_800C6BC4",
+  "offset": 1332,
+  "max": 26,
+  "box": "save_slot",
+  "speaker": "",
+  "jp": "シナリオ開始前データ　　　",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

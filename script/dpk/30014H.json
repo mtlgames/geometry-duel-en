@@ -1,0 +1,123 @@
+[
+ {
+  "id": "DPK_30014H_000",
+  "offset": 653352,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_001",
+  "offset": 653666,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "よう、あんたが噂の{hero}かい？{br}チャンピオンシップ決勝リーグ進出の腕前を{br}見せてもらおうか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_002",
+  "offset": 653980,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "……こんにちは。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_003",
+  "offset": 654294,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエか。別にもう、ゲームのナビまで付き{br}合わなくていいぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_004",
+  "offset": 654608,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "……迷惑かな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_005",
+  "offset": 654922,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "でっ！？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_006",
+  "offset": 655236,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "いつもそばに居たら、うっとうしいよね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_007",
+  "offset": 655550,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そ、そんなこと言ってないだろ！{br}好きにしろよ……シックボーイだろうと、俺{br}の部屋の端末だろうと、お前の好きな時にく{br}ればいいよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_008",
+  "offset": 655864,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ありがとう……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_009",
+  "offset": 656178,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "でも……{br}ベッドの下のエッチな本は捨ててよね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014H_010",
+  "offset": 656492,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……何故知ってるそれを。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

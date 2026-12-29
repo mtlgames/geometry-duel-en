@@ -1,0 +1,222 @@
+[
+ {
+  "id": "DPK_10013S_000",
+  "offset": 280616,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "オーッス！どう、やってる？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_001",
+  "offset": 280930,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どうもこうも……何者だ、お前？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_002",
+  "offset": 281244,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "え、なにが？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_003",
+  "offset": 281558,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "元気良すぎって言うか、ほとんど別人……。{br}熱でもあるンじゃないのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_004",
+  "offset": 281872,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ヘヘっ、風邪引いちゃって、もう大変よ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_005",
+  "offset": 282186,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラ、この間の事……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_006",
+  "offset": 282500,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ああ、こっちこそごめん……。{br}なんか、嬉しかった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_007",
+  "offset": 282814,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "気持ちいいっていうの？{br}ああいう事言われるの、初めてだったから。{br}もう、テクノドラッグとか手ェ出さないよ、{br}たぶん……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_008",
+  "offset": 283128,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そうか……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_009",
+  "offset": 283442,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ま、こっちはこっちで上手くやるから。{br}そっちもしっかり情報集めてくれたまえ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_010",
+  "offset": 283756,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "信じてるぞ、共犯者！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_011",
+  "offset": 284070,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "お、おう……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_012",
+  "offset": 284384,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "サラ、元気が戻ったみたい……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_013",
+  "offset": 284698,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "テンション高くて不気味……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_014",
+  "offset": 285012,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "誰かが元気くれたからじゃない？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_015",
+  "offset": 285326,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そんなことないって。{br}アイツ、一人で勝手に立ち直ってたぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_016",
+  "offset": 285640,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_017",
+  "offset": 285954,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なに？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_018",
+  "offset": 286268,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "解ってないのね……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10013S_019",
+  "offset": 286582,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんだ、マリエのヤツ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

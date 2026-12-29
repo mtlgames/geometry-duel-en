@@ -1,0 +1,167 @@
+[
+ {
+  "id": "DPK_01012S_000",
+  "offset": 16424,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "いらっしゃい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_001",
+  "offset": 16738,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どう、マスター。何か新しいＧＭＤの動き{br}あった？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_002",
+  "offset": 17052,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "お前、ハマッてるねー。{br}あんまりゲームばっかりやり過ぎてると、{br}ジャンキーになっちまうぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_003",
+  "offset": 17366,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ご親切にどうも。で、ＧＭＤは？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_004",
+  "offset": 17680,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "聞いているのか、人の話？{br}昨日の今日じゃ、何もないよ。相変わらずウ{br}チのランキング一位はお前だし、特にレアな{br}ＧＭ持っているヤツも見当たらないし。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_005",
+  "offset": 17994,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "『精霊王』は？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_006",
+  "offset": 18308,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "まだ諦めてないのか？{br}『精霊王』なんて幻のアイテムだぜ。{br}第一、そんな超レアなＧＭ持ってたら、{br}お前、人生変わっちまうよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_007",
+  "offset": 18622,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "変わりたいんだよ、俺は……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_008",
+  "offset": 18936,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "だからって親から貰った大切な体だ。脊髄に{br}パカパカとプラグの穴開けて、テクノドラッ{br}グキメちまうような大人にはなるなよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_009",
+  "offset": 19250,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どうしたの？今日のマスター、{br}説教モード入ってるぜ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_010",
+  "offset": 19564,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "お前見てると説教したくなるンだよ。{br}ン、待てよ…昼間来た子が『精霊王』が{br}どうとか言ってたな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_011",
+  "offset": 19878,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "本当か？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_012",
+  "offset": 20192,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "よくウチに来る娘だけど……誰だっけ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_013",
+  "offset": 20506,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "頼りないなあ……ボケるには早いぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01012S_014",
+  "offset": 20820,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "……放っとけ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

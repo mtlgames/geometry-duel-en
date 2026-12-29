@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_23014K_000",
+  "offset": 532520,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ちょっとちょっと、ヤバいよ、来てる！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014K_001",
+  "offset": 532834,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なにが？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014K_002",
+  "offset": 533148,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ほら、イズルとかいう、アンタを倒した{br}男よ！{br}シックボーイに来てるのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014K_003",
+  "offset": 533462,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "何処だ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014K_004",
+  "offset": 533776,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "今、バーの所に行った。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

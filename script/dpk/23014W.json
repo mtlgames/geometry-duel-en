@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_23014W_000",
+  "offset": 538664,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014W_001",
+  "offset": 538978,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ま、ざっとこんなもんさ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014W_002",
+  "offset": 539292,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "君の瞳に乾杯！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014W_003",
+  "offset": 539606,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "予選勝利、おめでとうございます。{br}これで予選は終了です。{br}決勝大会開始までしばらくお待ちください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

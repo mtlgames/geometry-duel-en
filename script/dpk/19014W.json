@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_19014W_000",
+  "offset": 469032,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ごくろうさま！{br}本当に強いのね。負ける気しないもん。{br}なんか、私まで誇らしい気分になるわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_19014W_001",
+  "offset": 469346,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "手堅いザック",
+  "jp": "なかなかやるね。{br}君ならいい線まで行くンじゃないかな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_19014W_002",
+  "offset": 469660,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "いい線？どうせなら優勝するって言えよ。{br}ところで、『精霊王』って知らないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_19014W_003",
+  "offset": 469974,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "手堅いザック",
+  "jp": "残念だけど、僕はよく知らない。{br}君、情報屋のＹＯＹＯは知ってる？{br}彼なら、何か教えてくれるかも知れない。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_19014W_004",
+  "offset": 470288,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ＹＯＹＯか……サンキュー。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_19014W_005",
+  "offset": 470602,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "予選勝利、おめでとうございます。{br}では、次の予選までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

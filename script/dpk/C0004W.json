@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0004W_000",
+  "offset": 1001512,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0004W_001",
+  "offset": 1001826,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "マグレで勝ったくらいで、いい気にならな{br}いことだね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

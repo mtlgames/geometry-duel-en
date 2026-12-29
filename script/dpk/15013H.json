@@ -1,0 +1,222 @@
+[
+ {
+  "id": "DPK_15013H_000",
+  "offset": 401448,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "よう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_001",
+  "offset": 401762,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんだ。俺は気が立ってるンだ。{br}近寄らない方がいいぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_002",
+  "offset": 402076,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "サラとケンカしたンだってな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_003",
+  "offset": 402390,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ケンカじゃねえ。アイツとは縁切った。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_004",
+  "offset": 402704,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "縁切っただと？ナニサマのつもりだ？{br}お前にそんなこと言う権利があるのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_005",
+  "offset": 403018,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "アイツのせいでマリエは消えたんだぞ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_006",
+  "offset": 403332,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "なるほど、マリエちゃんのほうが大切って{br}わけか……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_007",
+  "offset": 403646,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "別に、俺は……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_008",
+  "offset": 403960,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "いまさら、言い訳すンじゃねえよ……。{br}言い訳なんかしたら、お前はサラの気持ち{br}まで踏みにじることになるんだぜ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_009",
+  "offset": 404274,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なに？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_010",
+  "offset": 404588,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "サラはな……お前のためを思って警察と取り{br}引きしたンだ。お前のＩＤを最優先で戻して{br}貰うって条件でな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_011",
+  "offset": 404902,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺のＩＤ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_012",
+  "offset": 405216,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "サラ、ずっと気にしてたぜ。{br}お前を事件に巻き込んじまったこと。{br}だから、あちこち走り回って手を尽くして{br}頑張ってた。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_013",
+  "offset": 405530,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "お前だけは見逃して貰えるようにってな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_014",
+  "offset": 405844,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_015",
+  "offset": 406158,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "アイツ、生きるの不器用だけどさ、{br}誰よりもお前のことだけを思ってたんだぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_016",
+  "offset": 406472,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……サラは？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_017",
+  "offset": 406786,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "そのぐらい、自分で捜せ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_018",
+  "offset": 407100,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "行ってくる……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_15013H_019",
+  "offset": 407414,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "ああ。行かなかったらぶっ飛ばすところだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Once per clone: `git config core.hooksPath tools/hooks`
 - Setup:    `python -X utf8 tools/doctor_check.py`  (phase 0 check, boots the original disc)
 - Check:    `python -X utf8 tools/check.py`  (dump hash, tests; the pre-commit hook runs this)
+- Extract:  `python -X utf8 tools/extract.py --out work/redump` (choose an empty directory, compare with `script/`)
 - Build:    `python -X utf8 tools/build.py`  -> build/geometry_duel_en.cue + .bin  (unchanged Japanese disc until insertion)
 - Identity: `python -X utf8 -m pytest -q tests/test_identity.py`  (fresh unpack, repack and byte comparison)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/geometry_duel_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`

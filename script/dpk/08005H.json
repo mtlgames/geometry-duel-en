@@ -1,0 +1,156 @@
+[
+ {
+  "id": "DPK_08005H_000",
+  "offset": 202792,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックックッ、いらっしゃい……。{br}兄ちゃん、何かお探しかい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_001",
+  "offset": 203106,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そんなところだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_002",
+  "offset": 203420,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックックッ、まあいい。何にする？{br}ウチは上モノのＧＭが揃ってるぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_003",
+  "offset": 203734,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "『精霊王』も置いてあるのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_004",
+  "offset": 204048,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "『精霊王』だあ！？{br}クックックッ、兄ちゃん、あれはやめておい{br}たほうがいいぜえ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_005",
+  "offset": 204362,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "あるのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_006",
+  "offset": 204676,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックック、盗まれちまったよ！{br}俺が、ちょいと目を離したスキだ。{br}……あの野郎、今度見つけたら海に叩きこん{br}でやるぜ。クックックッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_007",
+  "offset": 204990,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "盗んだのはどんなヤツだ？{br}頬に傷があるヤツか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_008",
+  "offset": 205304,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "頬に傷だあ？そりゃあ誰から聞いた？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_009",
+  "offset": 205618,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "質問しているのは俺なんだけどな？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_010",
+  "offset": 205932,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックックッ、頬に傷のある男か。{br}最近、脳の調子が悪くてよ。{br}ＧＭＤでもすれば、スカッとして思い出す{br}かも知れないけどなあ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_011",
+  "offset": 206246,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "チッ、こんな所でＧＭＤするとはな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_012",
+  "offset": 206560,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}寂しくなかったあ？　なんでも言ってね。{br}私はあなたのなすがまま、思うがママ、{br}右手が恋人、左手は愛人……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005H_013",
+  "offset": 206874,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ああっ、これってもしかして{br}モニター越しの、愛？{br}なんちゃってね、もー。{br}じゃっ、がんばってねーッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_B0006T_000",
+  "offset": 958504,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0006T_001",
+  "offset": 958818,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コワれ気味のジオ",
+  "jp": "また？勝負？俺と？その顔で？{br}俺の賭けるＧＭはな…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0006T_002",
+  "offset": 959132,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コワれ気味のジオ",
+  "jp": "また負けにきたのか？この若僧が。{br}俺の賭けるＧＭはな…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0006T_003",
+  "offset": 959446,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コワれ気味のジオ",
+  "jp": "いいっつーかダメっつーか、まぁいいだろ{br}う。{br}俺の賭けるＧＭはな…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

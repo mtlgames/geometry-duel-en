@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_01001H_001",
+  "offset": 354,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……ったく、うるっさいなあ、誰だ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_002",
+  "offset": 668,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "あっ、やっぱりいた！まさか今まで寝てたん{br}じゃないでしょうね？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_003",
+  "offset": 982,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんだ、マリエか…。別にかまわないだろ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_004",
+  "offset": 1296,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "あきれた！今日、終業式だったのよ。{br}シックボーイばっかり行ってないで、こうい{br}うときぐらい学校来なさいよね！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_005",
+  "offset": 1610,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "終業式？じゃあ明日からは学校休みか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_006",
+  "offset": 1924,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "寝ぼけないで。休みなんかないわよ。{br}先生、補習受けないヤツは留年にするって{br}言ってたんだから。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_007",
+  "offset": 2238,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "留年だあ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_008",
+  "offset": 2552,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "今日という今日は言わせてもらうからね！{br}これからそっち行くわ。{br}ちゃんと待ってるのよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001H_009",
+  "offset": 2866,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（このまま『はい、そうですか』といられる{br}かよ。ここはバックレるに限るぜ）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

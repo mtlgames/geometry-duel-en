@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0001L_000",
+  "offset": 964648,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0001L_001",
+  "offset": 964962,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "またやりましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

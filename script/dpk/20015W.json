@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_20015W_000",
+  "offset": 491560,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015W_001",
+  "offset": 491874,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015W_002",
+  "offset": 492188,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "育ちの良いマルコ",
+  "jp": "いや、まいりました。あなたなかなかやる{br}じゃありませんか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015W_003",
+  "offset": 492502,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ところで、イズルってデュエリスト知らない{br}か？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015W_004",
+  "offset": 492816,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "育ちの良いマルコ",
+  "jp": "知ってる訳ないじゃありませんか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,13 @@
+[
+ {
+  "id": "DPK_TU_805_000",
+  "offset": 1026088,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "{hero}さん、メニューを選んでください。{br}",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

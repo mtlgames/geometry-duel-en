@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_30014L_000",
+  "offset": 659496,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "一生懸命やってるのは解るけど……。{br}後ちょっと足りない感じ。{br}まだまだ、修業不足って感じね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014L_001",
+  "offset": 659810,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014L_002",
+  "offset": 660124,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "ヘヘッ、大金星だ。{br}これで今日から俺も噂の男だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

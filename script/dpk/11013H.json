@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_11013H_000",
+  "offset": 319528,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "クッソー、手掛かりナシか……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_001",
+  "offset": 319842,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "よう！{br}荒れてるな、{hero}{br}さてはフラレたか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_002",
+  "offset": 320156,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "誰がフラレたって？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_003",
+  "offset": 320470,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "外でサラとあったぜ。{br}変な野郎とこそこそ話してたみたいだった{br}から無視してきたけどよお。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_004",
+  "offset": 320784,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "変な野郎？何処で？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_005",
+  "offset": 321098,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "港のほうに向かってたみたいだったけど？{br}お前、捨てられたンじゃねえか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_006",
+  "offset": 321412,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "捨てるも何も、別に付き合ってねえって！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_007",
+  "offset": 321726,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "ギャハハハ、意地張るなって！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_11013H_008",
+  "offset": 322040,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "港か……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

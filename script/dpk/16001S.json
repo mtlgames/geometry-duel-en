@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_16001S_title",
+  "offset": 411648,
+  "max": 24,
+  "box": "event_title",
+  "speaker": "",
+  "jp": "チャンピオンシップ開催",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16001S_000",
+  "offset": 411688,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "ＧＭＤチャンピオンシップのお知らせ。{br}今年のＧＭＤ王者を決定するＧＭＤチャン{br}ピオンシップ、ついに開催！{br}世界規模の通信対戦！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16001S_001",
+  "offset": 412002,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "開催期間は一週間を予定。腕に自信の{br}あるデュエリストは奮ってご参加ください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_16001S_002",
+  "offset": 412316,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "詳細はティンティンコーポレーション、も{br}しくは公認ＧＭショップ、デュエルフロア{br}まで。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

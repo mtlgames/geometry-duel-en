@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_01001S_title",
+  "offset": 4096,
+  "max": 24,
+  "box": "event_title",
+  "speaker": "",
+  "jp": "お楽しみはこれからだ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_000",
+  "offset": 4136,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "俺だ。ＹＯＹＯだ。{br}とうとうクリアしたらしいな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_001",
+  "offset": 4450,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "２周目以降は、１周目にはないお楽しみが{br}用意してある。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_002",
+  "offset": 4764,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "まず、ＧＭとデュエリストポイントは前の周{br}から引き継ぐ。引き続きＧＭ集めに精を出し{br}てくれ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_003",
+  "offset": 5078,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "２周目以降にしか出ないＧＭってのもある。{br}賭けで手に入れたり、店で買うことが出来{br}る。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_004",
+  "offset": 5392,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "１周目でほとんど出てこなかった対戦者が、{br}戦いを挑んで来ることがある。勝てばいいこ{br}とがあるかもしれん。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_005",
+  "offset": 5706,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "あーそれから、『精霊王』はエンディングの{br}時点で消されている。{br}コイツを持ったままいられると、いろいろ面{br}倒でな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_006",
+  "offset": 6020,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "そのかわり、面白えＧＭをプレゼントするぜ。{br}あとで、カートリッジを見といてくんな。{br}使い方はあんた次第だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001S_007",
+  "offset": 6334,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "じゃ、健闘を祈る。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

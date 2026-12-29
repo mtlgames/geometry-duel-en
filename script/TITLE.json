@@ -1,0 +1,184 @@
+[
+ {
+  "id": "TITLE_800C66A4",
+  "offset": 20,
+  "max": 6,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "いいえ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13688
+  ]
+ },
+ {
+  "id": "TITLE_800C66AC",
+  "offset": 28,
+  "max": 4,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "はい",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13668
+  ]
+ },
+ {
+  "id": "TITLE_800C66B8",
+  "offset": 40,
+  "max": 8,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "続きから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13548
+  ]
+ },
+ {
+  "id": "TITLE_800C66C4",
+  "offset": 52,
+  "max": 8,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "初めから",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13528
+  ]
+ },
+ {
+  "id": "TITLE_800C66D0",
+  "offset": 64,
+  "max": 18,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "キャラプロフィール",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13508
+  ]
+ },
+ {
+  "id": "TITLE_800C66E4",
+  "offset": 84,
+  "max": 14,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "ＧＭギャラリー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13488
+  ]
+ },
+ {
+  "id": "TITLE_800C66F4",
+  "offset": 100,
+  "max": 14,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "チュートリアル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13468
+  ]
+ },
+ {
+  "id": "TITLE_800C6704",
+  "offset": 116,
+  "max": 14,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "トレーディング",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13448
+  ]
+ },
+ {
+  "id": "TITLE_800C6714",
+  "offset": 132,
+  "max": 14,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "セーブ・ロード",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13428
+  ]
+ },
+ {
+  "id": "TITLE_800C6724",
+  "offset": 148,
+  "max": 10,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "対戦モード",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13408
+  ]
+ },
+ {
+  "id": "TITLE_800C6730",
+  "offset": 160,
+  "max": 14,
+  "box": "title_menu",
+  "speaker": "",
+  "jp": "シナリオモード",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13388
+  ]
+ },
+ {
+  "id": "TITLE_800C6750",
+  "offset": 192,
+  "max": 16,
+  "box": "title_prompt",
+  "speaker": "",
+  "jp": "よろしいですか？",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13948
+  ]
+ },
+ {
+  "id": "TITLE_800C6764",
+  "offset": 212,
+  "max": 40,
+  "box": "title_prompt",
+  "speaker": "",
+  "jp": "今までのシナリオデータはクリアされます。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   13944
+  ]
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_04001T_000",
+  "offset": 98344,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "こんなところにいて、張り込みでも{br}されたら…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_04001T_001",
+  "offset": 98658,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "どうすんのよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_04001T_002",
+  "offset": 98972,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "とりあえず、ここは戦略的撤退だ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

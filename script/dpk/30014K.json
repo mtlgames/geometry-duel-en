@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_30014K_000",
+  "offset": 657448,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "マリエ、見つかったの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014K_001",
+  "offset": 657762,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ……どうして？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014K_002",
+  "offset": 658076,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "マリエの家に明かりがついてたから……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014K_003",
+  "offset": 658390,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "えっ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014K_004",
+  "offset": 658704,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "でも、何か変だったよ。バッタンバッタン{br}何か引っ繰り返してるみたいな音がして。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_30014K_005",
+  "offset": 659018,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

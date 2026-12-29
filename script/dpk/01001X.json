@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_01001X_000",
+  "offset": 10280,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "　",
+  "jp": "この「ジオメトリー　デュエル」はテスト版{br}です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01001X_001",
+  "offset": 10594,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "jp": "シナリオモードでは前半のごく一部だけが{br}プレイ可能です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

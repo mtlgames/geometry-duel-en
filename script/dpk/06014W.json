@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_06014W_000",
+  "offset": 167976,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "さっすが、マスター！{br}このタコッ、おととい来やがれっ！{br}て感じよねえー。{br}やる！　やるー！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06014W_001",
+  "offset": 168290,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06014W_002",
+  "offset": 168604,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "さすがは常連ナンバーワン。……強すぎる。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06014W_003",
+  "offset": 168918,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ひとつ聞きたいんだが、『精霊王』って知っ{br}てるか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06014W_004",
+  "offset": 169232,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "名前だけは知ってるよ。この世でたった四枚{br}しかなくて、コレクターが目の色変えて探し{br}てるっていうＧＭだろ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06014W_005",
+  "offset": 169546,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "見つけたら僕に教えてくれよ。{br}高く買ってくれるヤツを知ってるんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

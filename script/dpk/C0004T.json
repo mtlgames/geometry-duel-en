@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_C0004T_000",
+  "offset": 999464,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0004T_001",
+  "offset": 999778,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "またアンタか。{br}僕の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0004T_002",
+  "offset": 1000092,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "また僕に負けに来たのかい？{br}まぁいいだろう。相手してやるよ。{br}僕の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0004T_003",
+  "offset": 1000406,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "あぁ良いだろう。{br}僕の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

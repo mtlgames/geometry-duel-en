@@ -1,0 +1,123 @@
+[
+ {
+  "id": "DPK_27014K_000",
+  "offset": 573480,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（相変わらず、圧倒的な強さだな……）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_001",
+  "offset": 573794,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "決勝リーグ勝利、おめでとうございます。{br}では、次の試合までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_002",
+  "offset": 574108,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "フン……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_003",
+  "offset": 574422,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（やっぱり、次の対戦相手はイズルか……）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_005",
+  "offset": 575050,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "な、なんだ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_007",
+  "offset": 575678,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "神",
+  "jp": "やあ、イズル。はじめまして。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_008",
+  "offset": 575992,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "バカな……ＧＭＤチャンピオンシップは、{br}ティンティン社の特別回線が使われている。{br}俺でさえ割り込み出来ないのに……！{br}お前は誰だ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_009",
+  "offset": 576306,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "神",
+  "jp": "僕は……『神』。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_010",
+  "offset": 576620,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "『神』！？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_011",
+  "offset": 576934,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "『神』……あれが！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014K_012",
+  "offset": 577248,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "神",
+  "jp": "僕と勝負しようよ。{br}もちろん、君の持つ『精霊王』を賭けて！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

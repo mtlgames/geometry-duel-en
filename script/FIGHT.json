@@ -1,0 +1,450 @@
+[
+ {
+  "id": "FIGHT_800C69E8",
+  "offset": 856,
+  "max": 16,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "ヘルプメッセージ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167460
+  ]
+ },
+ {
+  "id": "FIGHT_800C69FC",
+  "offset": 876,
+  "max": 28,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "攻撃指定フェイズでは使えない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167452
+  ]
+ },
+ {
+  "id": "FIGHT_800C6A1C",
+  "offset": 908,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "この機能に必要な追加エネルギーが足りない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167444
+  ]
+ },
+ {
+  "id": "FIGHT_800C6A48",
+  "offset": 952,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "この機能を使うと追加エネルギーを消費する",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167436
+  ]
+ },
+ {
+  "id": "FIGHT_800C6A74",
+  "offset": 996,
+  "max": 28,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "防御指定フェイズでは使えない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167428
+  ]
+ },
+ {
+  "id": "FIGHT_800C6A94",
+  "offset": 1028,
+  "max": 14,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "　　　特殊機能",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167420
+  ]
+ },
+ {
+  "id": "FIGHT_800C6AA4",
+  "offset": 1044,
+  "max": 34,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "出された直後は、この機能は使えない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167412
+  ]
+ },
+ {
+  "id": "FIGHT_800C6AC8",
+  "offset": 1080,
+  "max": 14,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "この機能を使う",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167404
+  ]
+ },
+ {
+  "id": "FIGHT_800C6AD8",
+  "offset": 1096,
+  "max": 32,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "選んだ機能をこのＧＭに対して使う",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167396
+  ]
+ },
+ {
+  "id": "FIGHT_800C6AFC",
+  "offset": 1132,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "選んだ機能をどのＧＭに対して使うか選択中",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167388
+  ]
+ },
+ {
+  "id": "FIGHT_800C6B28",
+  "offset": 1176,
+  "max": 32,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "すでにＧＭがある場所には出せない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167380
+  ]
+ },
+ {
+  "id": "FIGHT_800C6B4C",
+  "offset": 1212,
+  "max": 14,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "この場所に出す",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167372
+  ]
+ },
+ {
+  "id": "FIGHT_800C6B5C",
+  "offset": 1228,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭには、これ以上ＧＭを付けられない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167364
+  ]
+ },
+ {
+  "id": "FIGHT_800C6B88",
+  "offset": 1272,
+  "max": 20,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭに対して使う",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167356
+  ]
+ },
+ {
+  "id": "FIGHT_800C6BA0",
+  "offset": 1296,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭを出すには、目標となるＧＭが必要",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167348
+  ]
+ },
+ {
+  "id": "FIGHT_800C6BCC",
+  "offset": 1340,
+  "max": 38,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "○ボタンでこのＧＭを使う、△で詳細表示",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167340
+  ]
+ },
+ {
+  "id": "FIGHT_800C6BF4",
+  "offset": 1380,
+  "max": 30,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "使う、または調べるＧＭを選択中",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167332
+  ]
+ },
+ {
+  "id": "FIGHT_800C6C14",
+  "offset": 1412,
+  "max": 24,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "相手に反撃の準備をさせる",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167324
+  ]
+ },
+ {
+  "id": "FIGHT_800C6C30",
+  "offset": 1440,
+  "max": 28,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "作戦を終了し、戦闘を開始する",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167316
+  ]
+ },
+ {
+  "id": "FIGHT_800C6C50",
+  "offset": 1472,
+  "max": 30,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "デッキに戻すＧＭを選んでいない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167308
+  ]
+ },
+ {
+  "id": "FIGHT_800C6C70",
+  "offset": 1504,
+  "max": 22,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭをデッキに戻す",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167300
+  ]
+ },
+ {
+  "id": "FIGHT_800C6C88",
+  "offset": 1528,
+  "max": 34,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "デュエルから外すＧＭを選んでいない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167292
+  ]
+ },
+ {
+  "id": "FIGHT_800C6CAC",
+  "offset": 1564,
+  "max": 26,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭをデュエルから外す",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167284
+  ]
+ },
+ {
+  "id": "FIGHT_800C6CC8",
+  "offset": 1592,
+  "max": 32,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "詳細を表示するＧＭを選んでいない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167276
+  ]
+ },
+ {
+  "id": "FIGHT_800C6CEC",
+  "offset": 1628,
+  "max": 20,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭの詳細を表示",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167268
+  ]
+ },
+ {
+  "id": "FIGHT_800C6D04",
+  "offset": 1652,
+  "max": 22,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "出すＧＭを選んでいない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167260
+  ]
+ },
+ {
+  "id": "FIGHT_800C6D1C",
+  "offset": 1676,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "エネルギー不足のため、このＧＭは出せない",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167252
+  ]
+ },
+ {
+  "id": "FIGHT_800C6D48",
+  "offset": 1720,
+  "max": 26,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "このＧＭをフィールドへ出す",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167244
+  ]
+ },
+ {
+  "id": "FIGHT_800C6D64",
+  "offset": 1748,
+  "max": 16,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "○でメニュー表示",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167236
+  ]
+ },
+ {
+  "id": "FIGHT_800C6D78",
+  "offset": 1768,
+  "max": 40,
+  "box": "battle_help",
+  "speaker": "",
+  "jp": "△でこのＧＭの詳細表示、○でメニュー表示",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167228
+  ]
+ },
+ {
+  "id": "FIGHT_800C6DA4",
+  "offset": 1812,
+  "max": 26,
+  "box": "battle_status",
+  "speaker": "",
+  "jp": "発動中の機能はありません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167532
+  ]
+ },
+ {
+  "id": "FIGHT_800C6DC0",
+  "offset": 1840,
+  "max": 18,
+  "box": "battle_status",
+  "speaker": "",
+  "jp": "発動中の機能　　／",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   167528
+  ]
+ }
+]

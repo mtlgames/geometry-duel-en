@@ -1,0 +1,90 @@
+[
+ {
+  "id": "DPK_18014H_000",
+  "offset": 448552,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "まずは肩慣らしだ。{br}いきなり負けちゃ話にもならねぇぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_001",
+  "offset": 448866,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "エントリーナンバーを確認いたしますので、{br}しばらくお待ちください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_002",
+  "offset": 449180,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ハーイ！マスター。ご・無・沙……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_004",
+  "offset": 449808,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんだ、どうした？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_005",
+  "offset": 450122,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "だ、大丈夫。なんでもないわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_006",
+  "offset": 450436,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ならいいけど……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_007",
+  "offset": 450750,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "じゃ、がんばってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18014H_008",
+  "offset": 451064,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

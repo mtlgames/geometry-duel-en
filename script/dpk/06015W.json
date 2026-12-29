@@ -1,0 +1,79 @@
+[
+ {
+  "id": "DPK_06015W_000",
+  "offset": 178216,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "弱すぎてつまんなーい！{br}もっと歯応えのあるヤツいないのー！？{br}うらうらッ、誰でもいいからかかって{br}こォーいッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015W_001",
+  "offset": 178530,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015W_002",
+  "offset": 178844,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高慢なシリル",
+  "jp": "……これは運だ。俺に運がなかっただけさ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015W_003",
+  "offset": 179158,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ひとつ聞きたいんだが、『精霊王』って知っ{br}てるか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015W_004",
+  "offset": 179472,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高慢なシリル",
+  "jp": "『精霊王』か……もしかしたら、それ、{br}『神』ってデュエリストかも知れないな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015W_005",
+  "offset": 179786,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "『神』？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_06015W_006",
+  "offset": 180100,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高慢なシリル",
+  "jp": "ハンドルネームなのか、あだ名なのかは{br}知らないけど。そいつはＧＭを自在に操る、{br}凶悪な強さのデュエリストらしいぜ。{br}どんなヤツか、一度対戦してみたいけどな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

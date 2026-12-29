@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_05015L_000",
+  "offset": 147496,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ぐやじぃー！　ねえ、マスターあんなヤツに{br}のさばらせておいていいの？{br}もう一回やってボッコボコにしちゃおうよ。{br}ねっ、ねっ、ねーッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05015L_001",
+  "offset": 147810,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05015L_002",
+  "offset": 148124,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高飛車なメイ",
+  "jp": "退屈しのぎにもならなかったわねえ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05015L_003",
+  "offset": 148438,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ところで『精霊王』って知らないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05015L_004",
+  "offset": 148752,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高飛車なメイ",
+  "jp": "それなら、聞いたことがあるわ……。{br}何でも、『精霊王』を手に入れたヤツは、{br}片っ端から、事故に遭ったり、行方不明に{br}なったりしてるって話よ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05015L_005",
+  "offset": 149066,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高飛車なメイ",
+  "jp": "まさか、あなたも『精霊王』持ってるの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

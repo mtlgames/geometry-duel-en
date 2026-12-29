@@ -1,0 +1,233 @@
+[
+ {
+  "id": "DPK_10014K_000",
+  "offset": 290856,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "まさか……{br}おまえも『精霊王』を持っていたなんて！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_001",
+  "offset": 291170,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "勝ったのは実力の差だ。{br}『精霊王』の力ではない……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_002",
+  "offset": 291484,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "こんなの認めねえッ！もう一度勝負だ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_003",
+  "offset": 291798,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "生憎だがそれは出来ない。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_004",
+  "offset": 292112,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なにっ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_005",
+  "offset": 292426,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "気付かないのか？{br}『精霊王』を堂々と賭けているのに、何故{br}ネット警察が動かないのか……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_006",
+  "offset": 292740,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そ、そういえば……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_007",
+  "offset": 293054,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "俺が監視プログラムを遮断するスクリーンを{br}張っているんだ。{br}だが、そろそろタイムリミットだ。{br}それに、何度戦っても、結果は同じ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_008",
+  "offset": 293368,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "貴様は、俺には勝てん。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_009",
+  "offset": 293682,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そうか……前に一度聞いたことがあるぞ。{br}凶悪な強さのＧＭデュエリストがいるってな。{br}お前は、『神』か？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_010",
+  "offset": 293996,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "『神』？知らんな。俺の名はイズル。{br}縁があったら、また会おう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_011",
+  "offset": 294310,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "待て！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_012",
+  "offset": 294624,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "なんなの、アイツ……『精霊王』持ってた{br}みたいだけど。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_013",
+  "offset": 294938,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "人がせっかく苦労して捜し当てた『精霊王』{br}横取りしやがって……許せねえッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_014",
+  "offset": 295252,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "でも、負けちゃったじゃない。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_015",
+  "offset": 295566,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "まだだ！{br}まだ、俺の『精霊王』は１つ残っている…！{br}サラ、イズルってハンドルネームを{br}そっちで洗い出してくれないか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_016",
+  "offset": 295880,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "オッケー。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_017",
+  "offset": 296194,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエ、お前のＩＤを使って、マジでネット{br}に障害が出来ていたかどうか確認してくれ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_018",
+  "offset": 296508,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_019",
+  "offset": 296822,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どうした、マリエ……マリエ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014K_020",
+  "offset": 297136,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マリエ",
+  "jp": "ううん、なんでもないの、なんでも……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0004L_000",
+  "offset": 995368,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0004L_001",
+  "offset": 995682,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "ま、出直して来るんだね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

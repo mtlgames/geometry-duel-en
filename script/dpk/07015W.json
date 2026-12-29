@@ -1,0 +1,79 @@
+[
+ {
+  "id": "DPK_07015W_000",
+  "offset": 194600,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "弱すぎてつまんなーい！{br}もっと歯応えのあるヤツいないのー！？{br}うらうらッ、誰でもいいからかかって{br}こォーいッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015W_001",
+  "offset": 194914,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015W_002",
+  "offset": 195228,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "フフフッ、やはりな……。{br}……思った通り手も足もでなかった……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015W_003",
+  "offset": 195542,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ところで『精霊王』って知らないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015W_004",
+  "offset": 195856,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "ＧＭか？そういうアングラな情報は、ジャン{br}ク屋のトニーが詳しいぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015W_005",
+  "offset": 196170,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "でも、ヤツら不許可でプラグ穴開けたり、ウ{br}ラでテクノドラッグ売ってたり、危ないこと{br}してるらしいから、気をつけた方がいいかも{br}な。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015W_006",
+  "offset": 196484,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ジャンク屋か……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

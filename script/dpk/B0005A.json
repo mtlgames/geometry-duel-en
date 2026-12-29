@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_B0005A_000",
+  "offset": 942120,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "お手並み拝見ときましょうか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0005A_001",
+  "offset": 942434,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ご無沙汰。元気してた？{br}油断しちゃダメよ。あなた、すぐ調子に乗っ{br}ちゃうんだから。{br}じゃ、がんばってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

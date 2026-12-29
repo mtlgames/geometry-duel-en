@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_08012T_000",
+  "offset": 225320,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "妙な男が来てたぜ……{br}カンベンしてくれよ。ウチも手入ればっかり{br}受けてられないんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012T_001",
+  "offset": 225634,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "チョッ……俺のせいなのかよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

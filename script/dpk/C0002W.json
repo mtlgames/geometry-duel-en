@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0002W_000",
+  "offset": 981032,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0002W_001",
+  "offset": 981346,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "兄貴なボブ",
+  "jp": "いいだろう。負けは負けだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

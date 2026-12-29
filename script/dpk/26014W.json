@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_26014W_000",
+  "offset": 571432,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "わー、強ーい！{br}なんかさ、ＧＭＤやってるときだけは{br}頼り甲斐ありそうって感じ。{br}カッコ良かったよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_26014W_001",
+  "offset": 571746,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ま、ざっとこんなもんさ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_26014W_002",
+  "offset": 572060,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "初心者のジョウ",
+  "jp": "初心者相手に本気出すなんてナシだぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_26014W_003",
+  "offset": 572374,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "決勝リーグ勝利、おめでとうございます。{br}では、次の試合までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

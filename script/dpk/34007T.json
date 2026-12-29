@@ -1,0 +1,79 @@
+[
+ {
+  "id": "DPK_34007T_000",
+  "offset": 718888,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "ハッハー！{br}どうした、シケた面して？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34007T_001",
+  "offset": 719202,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イズルって男を探している。{br}手がかりがないんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34007T_002",
+  "offset": 719516,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "イズル……イズル……{br}すまんが、解らん。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34007T_003",
+  "offset": 719830,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "この仕事の経験から言って、探し人は人混み{br}にいることが多い。{br}スラムでもウロついてみな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34007T_004",
+  "offset": 720144,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "わかった。{br}サンキュー。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34007T_005",
+  "offset": 720458,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "ハッハー！{br}この程度ならおやすいご用だ。{br}代金は安くしとくぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34007T_006",
+  "offset": 720772,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "　",
+  "jp": "（……金取んのかよ）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

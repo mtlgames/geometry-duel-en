@@ -1,0 +1,123 @@
+[
+ {
+  "id": "DPK_08005K_000",
+  "offset": 208936,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "ん、このＩＤ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_001",
+  "offset": 209250,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（マズい……偽造だってバレたか？）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_002",
+  "offset": 209564,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックックッ、いいナンバーだ。{br}ＳＲ３１１……往年の名車だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_003",
+  "offset": 209878,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（……驚かすなよ！）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_004",
+  "offset": 210192,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "で……何か思い出したか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_005",
+  "offset": 210506,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "確かに頬に傷がある男だ。名前はホセ。{br}頭にプラグ穴開けて、ドラッグ直接流し込ん{br}でるイカレた野郎さ。{br}クックックッ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_006",
+  "offset": 210820,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "そうか、サラはそいつから『精霊王』を貰っ{br}たんだ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_007",
+  "offset": 211134,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_008",
+  "offset": 211448,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "ホセは港のほうに出入りしてるって話だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_009",
+  "offset": 211762,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "港？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08005K_010",
+  "offset": 212076,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "本当さ、クックックッ……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0004L_000",
+  "offset": 933928,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "まさか、このままやられっぱなしって{br}わけじゃないでしょうね。{br}やられたら、やり返しなさいよ。男でしょ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0004L_001",
+  "offset": 934242,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0004L_002",
+  "offset": 934556,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "プロ気取りのアル",
+  "jp": "ま、出直して来るんだね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

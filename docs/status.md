@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started (phase 3 passed 2026-12-29).
+- **Phase:** 5. Engine spike and marker build, not started (phase 4 passed 2026-12-29).
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -17,7 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tests/test_save_editor.py`: full 3-slot `.mcd` save editor (`BISLPS-01575GMD-DATA`, 16 RAM chunks, big-endian total-GM header, `sum_u8`/`xor_u8` checksums). Game-written base save in `work/saves/base.mcd`; edited saves `work/saves/test_ch1_rich.mcd` and `work/saves/test_late_full.mcd` boot-verified through Title → Scenario → Continue → Slot 0 → `ADV.BIN` (`0x8006BFC0=02`).
     - `tools/debug/strview.lua` + `tools/debug/strview.py`: cold-boot in-game string viewer rendering any DPK records or resident RAM strings through `ADV.BIN@0x800CC1C8` (`0x8001C0F0`) in one run with `TEXT <id>` logs and per-string screenshots (verified 9/9 crisp shots in `work/qa/strview_verify/`).
   - Phase 3 (2026-12-29): `python -X utf8 tools/build.py` rebuilt the unchanged Japanese disc in `build/geometry_duel_en.cue` + `.bin`. All 512,891,232 bytes match the original (SHA-1 `994dde209bc2c2d533bb768ed94dbcf858b25ae7`). Cold boot reached the title menu (`work/qa/smoke/final.png`). `tests/test_identity.py` checks a fresh build and the guard on the `CHIM/LOGO.STR` directory repair (see `docs/re/containers.md`). A disposable `CHIM/CARD.DAT` marker appeared at LBA 24, confirming the packer reads the staged tree.
-- **Next:** Phase 4 (Extract). Use `docs/re/text.md` and the skill's `tbl.py` to extract the DPK, resident EXE and overlay text. Test byte-exact encode/decode and complete text range coverage. Keep `build_identity()` free of insertion steps.
+  - Phase 4 (2026-12-29): `tools/extract.py` and vendored `tools/tbl.py` produced 342 JSON files in `script/` (2,953 translation candidates + 45 data entries, 162,969 payload bytes). `tests/test_extract.py` passed all 16 checks on a fresh unpack. See `docs/re/text.md` for fields, offsets, pointer coverage and exclusions. Corrected DPK dialogue to 200 bytes including NUL (134 records have link IDs at +0xcc). Updated viewer cold boot passed 5/5 in `work/qa/strview_extract/`.
+- **Next:** Phase 5. Read the skill's marker and PS1 notes. Choose the font/renderer, insert IDs, test each display group by cold boot and measure boxes with proof shots for the width gate. Keep `build_identity()` separate. Verify dynamic numeric glyphs, keyboard layouts, fixed slot copies and sample buffers. Preserve save IDs and the existing English BIOS title.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the emulator's own window was not tried: it needs a person,
   since the window ignores keys posted while unfocused. Scripted input works. To check: open `tools/pcsx/pcsx-redux.exe`,

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "DPK_10014S_000",
+  "offset": 301096,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_001",
+  "offset": 301410,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "強気のゾーグ",
+  "jp": "君かい？{br}『精霊王』使いを捜しているって言うのは？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_002",
+  "offset": 301724,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "まさか、『精霊王』を持っているのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_003",
+  "offset": 302038,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "強気のゾーグ",
+  "jp": "ハハハ、まさかもなにも……。{br}まあ、私の『精霊王』をぜひ見たいと言うの{br}なら、見せてあげないこともないがね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_004",
+  "offset": 302352,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺と勝負してみないか。{br}アンタの『精霊王』を賭けて。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_005",
+  "offset": 302666,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "強気のゾーグ",
+  "jp": "ハハハ、君は何を賭けると言うんだい。{br}私の『精霊王』と張り合おうというんだ。{br}クズなＧＭだったら願い下げだよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_006",
+  "offset": 302980,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺が賭けるのは『精霊王』だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_007",
+  "offset": 303294,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "強気のゾーグ",
+  "jp": "なにいっ！{br}ホントに本物の『精霊王』なんだろうな！？{br}バッタモンだったりしたら承知しない{br}からな！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_008",
+  "offset": 303608,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}寂しくなかったあ？　なんでも言ってね。{br}私はあなたのなすがまま、思うがママ、{br}右手が恋人、左手は愛人……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10014S_009",
+  "offset": 303922,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ああっ、これってもしかして{br}モニター越しの、愛？{br}なんちゃってね、もー。{br}じゃっ、がんばってねーッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

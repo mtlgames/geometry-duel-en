@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_20015L_000",
+  "offset": 487464,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ほら、ほら。{br}一回負けたくらいでくよくよしない。{br}次は絶対勝てるわ。元気だしてね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015L_001",
+  "offset": 487778,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015L_002",
+  "offset": 488092,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "育ちの良いマルコ",
+  "jp": "なんだ、あなた。たいしたことないじゃあり{br}ませんか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015L_003",
+  "offset": 488406,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ところで、イズルってデュエリスト知らない{br}か？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015L_004",
+  "offset": 488720,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "育ちの良いマルコ",
+  "jp": "知ってる訳ないじゃありませんか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

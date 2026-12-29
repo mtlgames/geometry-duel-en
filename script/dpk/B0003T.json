@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_B0003T_000",
+  "offset": 927784,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003T_001",
+  "offset": 928098,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "いいわ。私の最新ＧＭセットで返り討ちよ！{br}私の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003T_002",
+  "offset": 928412,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "フフン。私の最強デッキの試験に、ちょうど{br}いいカモが来たわ。{br}私の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003T_003",
+  "offset": 928726,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "いいわ。{br}私がわざわざ相手にするにはチト不満がある{br}けど。{br}私の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

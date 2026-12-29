@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_32005L_000",
+  "offset": 675880,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックックッ、口ほどにもないな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005L_001",
+  "offset": 676194,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……クソッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005L_002",
+  "offset": 676508,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "ンー、何か負けたのが信じらンねえってツラ{br}だなあ。{br}何ならもう一回、試してみるかい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

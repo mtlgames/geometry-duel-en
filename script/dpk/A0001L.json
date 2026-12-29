@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_A0001L_000",
+  "offset": 841768,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "もーう、悔しいったらありゃしない！{br}ねえねえ！　マスター、マスター！{br}あいつさ、勝った後に笑ったのよ、{br}『ニヤ』ってさぁ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0001L_001",
+  "offset": 842082,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0001L_002",
+  "offset": 842396,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "またやりましょう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "id": "DPK_36009K_000",
+  "offset": 763944,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_001",
+  "offset": 764258,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "私も行く。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_002",
+  "offset": 764572,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "いいよ、俺一人で……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_003",
+  "offset": 764886,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "一人じゃ危険よ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_004",
+  "offset": 765200,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "俺を信用できないって言うのか！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_005",
+  "offset": 765514,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ティンティン社のトップシークレットのあり{br}か、あなたにわかる？{br}一度入ったら、データの海で遭難必至よ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_006",
+  "offset": 765828,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "お前なあ！{br}……いけねえ、ついケンカになっちまう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_007",
+  "offset": 766142,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "……ごめんなさい。{br}私、サラに言われちゃった。{br}『臆病者！』って。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_008",
+  "offset": 766456,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "臆病？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_009",
+  "offset": 766770,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "一人で意地張ってたら何も解決しない。{br}アンタは、もう一人じゃないんだからって。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_010",
+  "offset": 767084,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラのヤツ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_011",
+  "offset": 767398,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "私、あの子を……『神』を助けたいの！{br}私たち、同じ『神童』計画から生まれた姉弟{br}だから……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_012",
+  "offset": 767712,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "お願い……私も連れてって！{br}一人じゃ無理だけど、あなたが一緒なら…。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_013",
+  "offset": 768026,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "解った。アクセスしてくれ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_36009K_015",
+  "offset": 768654,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "あったわ……。{br}ティンティン社の、データバンク！{br}セキュリティープログラムにアクセス……{br}ＧＭＤに入るわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

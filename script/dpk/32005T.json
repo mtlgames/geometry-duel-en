@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_32005T_000",
+  "offset": 686120,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "クックックッ……。{br}何度やったところで結果は同じだがな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005T_000_c1",
+  "offset": 686332,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "もう一度挑戦する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005T_000_c2",
+  "offset": 686353,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "今は挑戦しない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005T_001",
+  "offset": 686434,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "返り討ちにしてやるぜ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005T_002",
+  "offset": 686748,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "今はまだ早い。準備を整えよう……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

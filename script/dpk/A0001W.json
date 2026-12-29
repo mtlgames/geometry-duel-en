@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_A0001W_000",
+  "offset": 847912,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "アハハハハハッ！{br}まだまだマスターに挑戦するには百億光年{br}早いってのよねー。{br}……百億光年……あれっ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0001W_001",
+  "offset": 848226,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0001W_002",
+  "offset": 848540,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "あら、負けちゃった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,2174 @@
+[
+ {
+  "id": "ADV_800C692C",
+  "offset": 668,
+  "max": 6,
+  "box": "name_default",
+  "speaker": "",
+  "jp": "ライド",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6934",
+  "offset": 676,
+  "max": 4,
+  "box": "name_default",
+  "speaker": "",
+  "jp": "ナビ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6BF4",
+  "offset": 1380,
+  "max": 14,
+  "box": "home",
+  "speaker": "",
+  "jp": "ダミーテキスト",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6C04",
+  "offset": 1396,
+  "max": 10,
+  "box": "home",
+  "speaker": "",
+  "jp": "その他　　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83544
+  ]
+ },
+ {
+  "id": "ADV_800C6C10",
+  "offset": 1408,
+  "max": 14,
+  "box": "home",
+  "speaker": "",
+  "jp": "チュートリアル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83540
+  ]
+ },
+ {
+  "id": "ADV_800C6C20",
+  "offset": 1424,
+  "max": 12,
+  "box": "home",
+  "speaker": "",
+  "jp": "デッキ編集　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83536
+  ]
+ },
+ {
+  "id": "ADV_800C6C30",
+  "offset": 1440,
+  "max": 10,
+  "box": "home",
+  "speaker": "",
+  "jp": "メール　　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83532
+  ]
+ },
+ {
+  "id": "ADV_800C6C3C",
+  "offset": 1452,
+  "max": 10,
+  "box": "home",
+  "speaker": "",
+  "jp": "移　動　　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83528
+  ]
+ },
+ {
+  "id": "ADV_800C6C48",
+  "offset": 1464,
+  "max": 14,
+  "box": "home",
+  "speaker": "",
+  "jp": "セーブ／ロード",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6C58",
+  "offset": 1480,
+  "max": 4,
+  "box": "home",
+  "speaker": "",
+  "jp": "終了",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6CA8",
+  "offset": 1560,
+  "max": 34,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "またのお越しをお待ちしております。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83616
+  ]
+ },
+ {
+  "id": "ADV_800C6CCC",
+  "offset": 1596,
+  "max": 32,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "お買いあげ有り難うございました。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83612
+  ]
+ },
+ {
+  "id": "ADV_800C6CF0",
+  "offset": 1632,
+  "max": 30,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "ＨＰ拡張の限界を超えています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83608
+  ]
+ },
+ {
+  "id": "ADV_800C6D10",
+  "offset": 1664,
+  "max": 32,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "デッキ容量の限界を超えています。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83604
+  ]
+ },
+ {
+  "id": "ADV_800C6D34",
+  "offset": 1700,
+  "max": 18,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "お金が足りません。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83600
+  ]
+ },
+ {
+  "id": "ADV_800C6D48",
+  "offset": 1720,
+  "max": 26,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "いらっしゃいませ。　　　　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83596
+  ]
+ },
+ {
+  "id": "ADV_800C6D64",
+  "offset": 1748,
+  "max": 22,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "何でぇ、冷やかしかよ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83592
+  ]
+ },
+ {
+  "id": "ADV_800C6D7C",
+  "offset": 1772,
+  "max": 20,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "中身を確認してくれ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83588
+  ]
+ },
+ {
+  "id": "ADV_800C6D94",
+  "offset": 1796,
+  "max": 28,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "そんなにＨＰ拡張できないぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83584
+  ]
+ },
+ {
+  "id": "ADV_800C6DB4",
+  "offset": 1828,
+  "max": 28,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "そんなにデッキ増やせないぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83580
+  ]
+ },
+ {
+  "id": "ADV_800C6DD4",
+  "offset": 1860,
+  "max": 30,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "金が足りないんじゃ売れないな。",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83576
+  ]
+ },
+ {
+  "id": "ADV_800C6DF4",
+  "offset": 1892,
+  "max": 18,
+  "box": "shopkeeper",
+  "speaker": "",
+  "jp": "何にする？　　　　",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   83572
+  ]
+ },
+ {
+  "id": "ADV_800C6E08",
+  "offset": 1912,
+  "max": 8,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "所持金額",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E14",
+  "offset": 1924,
+  "max": 10,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "容量／ＨＰ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E20",
+  "offset": 1936,
+  "max": 8,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "合計金額",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E2C",
+  "offset": 1948,
+  "max": 2,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "／",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E30",
+  "offset": 1952,
+  "max": 12,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "００００００",
+  "en": "",
+  "status": "data",
+  "notes": "Fullwidth digits for numeric display"
+ },
+ {
+  "id": "ADV_800C6E40",
+  "offset": 1968,
+  "max": 8,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "清算する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E4C",
+  "offset": 1980,
+  "max": 8,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "店を出る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E58",
+  "offset": 1992,
+  "max": 2,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank spacing or clear buffer"
+ },
+ {
+  "id": "ADV_800C6E7C",
+  "offset": 2028,
+  "max": 24,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "デッキ容量　　　　　　＋",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C6E98",
+  "offset": 2056,
+  "max": 24,
+  "box": "shop_menu",
+  "speaker": "",
+  "jp": "ＨＰ増強　　　　　　　＋",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C73DC",
+  "offset": 3404,
+  "max": 22,
+  "box": "location",
+  "speaker": "",
+  "jp": "ネット警察　取り調べ室",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86852
+  ]
+ },
+ {
+  "id": "ADV_800C73F4",
+  "offset": 3428,
+  "max": 6,
+  "box": "location",
+  "speaker": "",
+  "jp": "路地裏",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86832
+  ]
+ },
+ {
+  "id": "ADV_800C73FC",
+  "offset": 3436,
+  "max": 10,
+  "box": "location",
+  "speaker": "",
+  "jp": "遊園地の中",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86812
+  ]
+ },
+ {
+  "id": "ADV_800C7408",
+  "offset": 3448,
+  "max": 32,
+  "box": "location",
+  "speaker": "",
+  "jp": "ミサキの隠れ家の中のマリエの部屋",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86792
+  ]
+ },
+ {
+  "id": "ADV_800C742C",
+  "offset": 3484,
+  "max": 14,
+  "box": "location",
+  "speaker": "",
+  "jp": "チュートリアル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86772
+  ]
+ },
+ {
+  "id": "ADV_800C743C",
+  "offset": 3500,
+  "max": 20,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナーの席 6",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86752
+  ]
+ },
+ {
+  "id": "ADV_800C7454",
+  "offset": 3524,
+  "max": 20,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナーの席 5",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86732
+  ]
+ },
+ {
+  "id": "ADV_800C746C",
+  "offset": 3548,
+  "max": 20,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナーの席 4",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86712
+  ]
+ },
+ {
+  "id": "ADV_800C7484",
+  "offset": 3572,
+  "max": 20,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナーの席 3",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86692
+  ]
+ },
+ {
+  "id": "ADV_800C749C",
+  "offset": 3596,
+  "max": 20,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナーの席 2",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86672
+  ]
+ },
+ {
+  "id": "ADV_800C74B4",
+  "offset": 3620,
+  "max": 20,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナーの席 1",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86652
+  ]
+ },
+ {
+  "id": "ADV_800C74CC",
+  "offset": 3644,
+  "max": 14,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゲームコーナー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86632
+  ]
+ },
+ {
+  "id": "ADV_800C74DC",
+  "offset": 3660,
+  "max": 4,
+  "box": "location",
+  "speaker": "",
+  "jp": "バー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86612
+  ]
+ },
+ {
+  "id": "ADV_800C74E4",
+  "offset": 3668,
+  "max": 12,
+  "box": "location",
+  "speaker": "",
+  "jp": "GM自動販売機",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86592
+  ]
+ },
+ {
+  "id": "ADV_800C74F4",
+  "offset": 3684,
+  "max": 14,
+  "box": "location",
+  "speaker": "",
+  "jp": "イズルの隠れ家",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86572
+  ]
+ },
+ {
+  "id": "ADV_800C7504",
+  "offset": 3700,
+  "max": 18,
+  "box": "location",
+  "speaker": "",
+  "jp": "ミサキ教授の隠れ家",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86552
+  ]
+ },
+ {
+  "id": "ADV_800C7518",
+  "offset": 3720,
+  "max": 8,
+  "box": "location",
+  "speaker": "",
+  "jp": "スラム街",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86532
+  ]
+ },
+ {
+  "id": "ADV_800C7524",
+  "offset": 3732,
+  "max": 16,
+  "box": "location",
+  "speaker": "",
+  "jp": "ＹＯＹＯの情報屋",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86512
+  ]
+ },
+ {
+  "id": "ADV_800C7538",
+  "offset": 3752,
+  "max": 2,
+  "box": "location",
+  "speaker": "",
+  "jp": "港",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86492
+  ]
+ },
+ {
+  "id": "ADV_800C753C",
+  "offset": 3756,
+  "max": 10,
+  "box": "location",
+  "speaker": "",
+  "jp": "トニーの店",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86472
+  ]
+ },
+ {
+  "id": "ADV_800C7548",
+  "offset": 3768,
+  "max": 12,
+  "box": "location",
+  "speaker": "",
+  "jp": "ゾフィの部屋",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86452
+  ]
+ },
+ {
+  "id": "ADV_800C7558",
+  "offset": 3784,
+  "max": 16,
+  "box": "location",
+  "speaker": "",
+  "jp": "シックボーイ受付",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86432
+  ]
+ },
+ {
+  "id": "ADV_800C756C",
+  "offset": 3804,
+  "max": 12,
+  "box": "location",
+  "speaker": "",
+  "jp": "マリエの部屋",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86412
+  ]
+ },
+ {
+  "id": "ADV_800C757C",
+  "offset": 3820,
+  "max": 10,
+  "box": "location",
+  "speaker": "",
+  "jp": "自分の部屋",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86392
+  ]
+ },
+ {
+  "id": "ADV_800C7588",
+  "offset": 3832,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "Ｔｉｎｇ　Ｔｉｎｇ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87576
+  ]
+ },
+ {
+  "id": "ADV_800C759C",
+  "offset": 3852,
+  "max": 14,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ＢＯＮＵＳ！！",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87560
+  ]
+ },
+ {
+  "id": "ADV_800C75AC",
+  "offset": 3868,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "決勝２回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87544
+  ]
+ },
+ {
+  "id": "ADV_800C75C0",
+  "offset": 3888,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "決勝１回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87528
+  ]
+ },
+ {
+  "id": "ADV_800C75D4",
+  "offset": 3908,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "予選６回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87512
+  ]
+ },
+ {
+  "id": "ADV_800C75E8",
+  "offset": 3928,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "予選５回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87496
+  ]
+ },
+ {
+  "id": "ADV_800C75FC",
+  "offset": 3948,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "予選４回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87480
+  ]
+ },
+ {
+  "id": "ADV_800C7610",
+  "offset": 3968,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "予選３回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87464
+  ]
+ },
+ {
+  "id": "ADV_800C7624",
+  "offset": 3988,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "予選２回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87448
+  ]
+ },
+ {
+  "id": "ADV_800C7638",
+  "offset": 4008,
+  "max": 18,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "予選１回戦め　参加",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87432
+  ]
+ },
+ {
+  "id": "ADV_800C764C",
+  "offset": 4028,
+  "max": 10,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "自動販売機",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87416
+  ]
+ },
+ {
+  "id": "ADV_800C7658",
+  "offset": 4040,
+  "max": 4,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "刑事",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87400
+  ]
+ },
+ {
+  "id": "ADV_800C7660",
+  "offset": 4048,
+  "max": 10,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "コートの男",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87384
+  ]
+ },
+ {
+  "id": "ADV_800C766C",
+  "offset": 4060,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "主人公",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87368
+  ]
+ },
+ {
+  "id": "ADV_800C7674",
+  "offset": 4068,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "強気のゾーグ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87352
+  ]
+ },
+ {
+  "id": "ADV_800C7684",
+  "offset": 4084,
+  "max": 16,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "コワれ気味のジオ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87336
+  ]
+ },
+ {
+  "id": "ADV_800C7698",
+  "offset": 4104,
+  "max": 14,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "セクシーなミカ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87320
+  ]
+ },
+ {
+  "id": "ADV_800C76A8",
+  "offset": 4120,
+  "max": 16,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "プロ気取りのアル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87304
+  ]
+ },
+ {
+  "id": "ADV_800C76BC",
+  "offset": 4140,
+  "max": 20,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ＧＭマニアのコーキー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87288
+  ]
+ },
+ {
+  "id": "ADV_800C76D4",
+  "offset": 4164,
+  "max": 10,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "兄貴なボブ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87272
+  ]
+ },
+ {
+  "id": "ADV_800C76E0",
+  "offset": 4176,
+  "max": 16,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "やる気のないエミ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87256
+  ]
+ },
+ {
+  "id": "ADV_800C76F4",
+  "offset": 4196,
+  "max": 16,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "育ちの良いマルコ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87240
+  ]
+ },
+ {
+  "id": "ADV_800C7708",
+  "offset": 4216,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "手堅いザック",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87224
+  ]
+ },
+ {
+  "id": "ADV_800C7718",
+  "offset": 4232,
+  "max": 16,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "マルチ戦術のワン",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87208
+  ]
+ },
+ {
+  "id": "ADV_800C772C",
+  "offset": 4252,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "クールなバズ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87192
+  ]
+ },
+ {
+  "id": "ADV_800C773C",
+  "offset": 4268,
+  "max": 16,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "キメてるウォレス",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87176
+  ]
+ },
+ {
+  "id": "ADV_800C7750",
+  "offset": 4288,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "高慢なシリル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87160
+  ]
+ },
+ {
+  "id": "ADV_800C7760",
+  "offset": 4304,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "常連のブッチ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87144
+  ]
+ },
+ {
+  "id": "ADV_800C7770",
+  "offset": 4320,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "高飛車なメイ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87128
+  ]
+ },
+ {
+  "id": "ADV_800C7780",
+  "offset": 4336,
+  "max": 14,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "初心者のジョウ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87112
+  ]
+ },
+ {
+  "id": "ADV_800C7790",
+  "offset": 4352,
+  "max": 8,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ＹＯＹＯ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87096
+  ]
+ },
+ {
+  "id": "ADV_800C779C",
+  "offset": 4364,
+  "max": 8,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "チンピラ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87080
+  ]
+ },
+ {
+  "id": "ADV_800C77A8",
+  "offset": 4376,
+  "max": 8,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "マスター",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87064
+  ]
+ },
+ {
+  "id": "ADV_800C77B4",
+  "offset": 4388,
+  "max": 12,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "コンパニオン",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87048
+  ]
+ },
+ {
+  "id": "ADV_800C77C4",
+  "offset": 4404,
+  "max": 8,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ドーナン",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87032
+  ]
+ },
+ {
+  "id": "ADV_800C77D0",
+  "offset": 4416,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "トニー",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87016
+  ]
+ },
+ {
+  "id": "ADV_800C77D8",
+  "offset": 4424,
+  "max": 2,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "神",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   87000
+  ]
+ },
+ {
+  "id": "ADV_800C77DC",
+  "offset": 4428,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "キーベ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86984
+  ]
+ },
+ {
+  "id": "ADV_800C77E4",
+  "offset": 4436,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ゾフィ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86968
+  ]
+ },
+ {
+  "id": "ADV_800C77EC",
+  "offset": 4444,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ミサキ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86952
+  ]
+ },
+ {
+  "id": "ADV_800C77F4",
+  "offset": 4452,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "イズル",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86936
+  ]
+ },
+ {
+  "id": "ADV_800C77FC",
+  "offset": 4460,
+  "max": 6,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "マリエ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86920
+  ]
+ },
+ {
+  "id": "ADV_800C7804",
+  "offset": 4468,
+  "max": 4,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "サラ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86904
+  ]
+ },
+ {
+  "id": "ADV_800C780C",
+  "offset": 4476,
+  "max": 4,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "ナビ",
+  "en": "",
+  "status": "todo",
+  "notes": "",
+  "ptr": [
+   86888
+  ]
+ },
+ {
+  "id": "ADV_800C7814",
+  "offset": 4484,
+  "max": 2,
+  "box": "speaker",
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank spacing or clear buffer",
+  "ptr": [
+   86872
+  ]
+ },
+ {
+  "id": "ADV_800C7898",
+  "offset": 4616,
+  "max": 10,
+  "box": "center",
+  "speaker": "",
+  "jp": "話しかける",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C78A4",
+  "offset": 4628,
+  "max": 10,
+  "box": "center",
+  "speaker": "",
+  "jp": "バーへ行く",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C78B0",
+  "offset": 4640,
+  "max": 16,
+  "box": "center",
+  "speaker": "",
+  "jp": "デュエルフロアへ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C78C4",
+  "offset": 4660,
+  "max": 14,
+  "box": "center",
+  "speaker": "",
+  "jp": "ＧＭ自動販売機",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C78D4",
+  "offset": 4676,
+  "max": 4,
+  "box": "center",
+  "speaker": "",
+  "jp": "出る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C798C",
+  "offset": 4860,
+  "max": 2,
+  "box": "win_loss",
+  "speaker": "",
+  "jp": "勝",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7990",
+  "offset": 4864,
+  "max": 2,
+  "box": "win_loss",
+  "speaker": "",
+  "jp": "敗",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7A00",
+  "offset": 4976,
+  "max": 16,
+  "box": "gamble",
+  "speaker": "",
+  "jp": "賭けるＧＭの選択",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7A14",
+  "offset": 4996,
+  "max": 16,
+  "box": "gamble",
+  "speaker": "",
+  "jp": "自分のＧＭを見る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7A28",
+  "offset": 5016,
+  "max": 16,
+  "box": "gamble",
+  "speaker": "",
+  "jp": "相手のＧＭを見る",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7A3C",
+  "offset": 5036,
+  "max": 12,
+  "box": "gamble",
+  "speaker": "",
+  "jp": "　　選択終了",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7A4C",
+  "offset": 5052,
+  "max": 12,
+  "box": "gamble",
+  "speaker": "",
+  "jp": "何も賭けない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7A5C",
+  "offset": 5068,
+  "max": 2,
+  "box": "gamble",
+  "speaker": "",
+  "jp": "　",
+  "en": "",
+  "status": "data",
+  "notes": "Blank spacing or clear buffer"
+ },
+ {
+  "id": "ADV_800C7AE8",
+  "offset": 5208,
+  "max": 16,
+  "box": "pre_duel",
+  "speaker": "",
+  "jp": "デッキ編集と選択",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7AFC",
+  "offset": 5228,
+  "max": 12,
+  "box": "pre_duel",
+  "speaker": "",
+  "jp": "デュエル開始",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7B0C",
+  "offset": 5244,
+  "max": 12,
+  "box": "pre_duel",
+  "speaker": "",
+  "jp": "ファイト中止",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7B1C",
+  "offset": 5260,
+  "max": 12,
+  "box": "tutorial",
+  "speaker": "",
+  "jp": "　基本ルール",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7B2C",
+  "offset": 5276,
+  "max": 14,
+  "box": "tutorial",
+  "speaker": "",
+  "jp": "テストファイト",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800C7B3C",
+  "offset": 5292,
+  "max": 8,
+  "box": "tutorial",
+  "speaker": "",
+  "jp": "　　終了",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DC597",
+  "offset": 89863,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "Ｍ５",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DC674",
+  "offset": 90084,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "初心者向けにチョイスされた{br}セットです。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DC725",
+  "offset": 90261,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ＧＭＤ－１ＳＴ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DC802",
+  "offset": 90482,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "公式な第１版のＧＭパック{br}です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DC8B3",
+  "offset": 90659,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "Ｍ５",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DC990",
+  "offset": 90880,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "初心者向けにチョイスされた{br}セットです。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCA41",
+  "offset": 91057,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ＧＭＤ－１ＳＴ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCB1E",
+  "offset": 91278,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "公式な第１版のＧＭパック{br}です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCBCF",
+  "offset": 91455,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ＧＭＤ－２ＮＤ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCCAC",
+  "offset": 91676,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "公式な第２版のＧＭパック{br}です。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCD5D",
+  "offset": 91853,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "Ｍ５（セール品）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCE3A",
+  "offset": 92074,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "初心者用だよ。{br}特価品だけどこんなので{br}いいのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCEEB",
+  "offset": 92251,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ダイノバイズ９",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DCFC8",
+  "offset": 92472,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "レアもんの品揃えは初心者用{br}と変えてある。{br}まあまあかな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD079",
+  "offset": 92649,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ミクロマニア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD156",
+  "offset": 92870,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "ここにしか入ってないＧＭも{br}ある、限定版パックさ。{br}買うなら今のうちってこと。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD207",
+  "offset": 93047,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "デッキ容量拡張",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD2E4",
+  "offset": 93268,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "１単位につきデッキ容量が　　　　　　　　　一つ増えるぜ　　　　　　　　　　　　　　　最大は９９だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD395",
+  "offset": 93445,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ライフ増設",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD472",
+  "offset": 93666,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "デュエルん時のＨＰが１０増　　　　　　　　える。コイツはキクぜぇ…　　　　　　　　　最大は２００までだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD523",
+  "offset": 93843,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ファンタズムＡ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD600",
+  "offset": 94064,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "こいつが噂の新製品だ。{br}もっとも、全部が新しいＧＭ{br}って訳じゃないけどな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD6B1",
+  "offset": 94241,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ファンタズムＢ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD78E",
+  "offset": 94462,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "新製品は、なんかＡとＢに別{br}れてるんだと。{br}ようやく後半の登場だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD83F",
+  "offset": 94639,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ガオガマイトＪ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD91C",
+  "offset": 94860,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "新しい奴だけを抜き出して{br}集めたパックだ。{br}出所は秘密にしろよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DD9CD",
+  "offset": 95037,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "イリュージョン",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDAAA",
+  "offset": 95258,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "３版となる新ＧＭセットだ。{br}限定版の強力なＧＭが{br}復活してるってよ。マジかよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDB5B",
+  "offset": 95435,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "イーフリート",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDC38",
+  "offset": 95656,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "このセットには『細胞分解砲』が{br}入ってるよ。{br}運がよければ引けるかもな",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDCE9",
+  "offset": 95833,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "Ｍ５（セール品）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDDC6",
+  "offset": 96054,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "初心者用だよ。{br}特価品だけどこんなので{br}いいのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDE77",
+  "offset": 96231,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ダイノバイズ９",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DDF54",
+  "offset": 96452,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "レアもんの品揃えは初心者用{br}と変えてある。{br}まあまあかな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE005",
+  "offset": 96629,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ミクロマニア",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE0E2",
+  "offset": 96850,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "ここにしか入ってないＧＭも{br}ある、限定版パックさ。{br}買うなら今のうちってこと。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE193",
+  "offset": 97027,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "デッキ容量拡張",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE270",
+  "offset": 97248,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "１単位につきデッキ容量が　　　　　　　　　一つ増えるぜ　　　　　　　　　　　　　　　最大は９９だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE321",
+  "offset": 97425,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ライフ増設",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE3FE",
+  "offset": 97646,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "デュエルん時のＨＰが１０増　　　　　　　　える。コイツはキクぜぇ…　　　　　　　　　最大は２００までだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE4AF",
+  "offset": 97823,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ファンタズムＡ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE58C",
+  "offset": 98044,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "こいつが噂の新製品だ。{br}もっとも、全部が新しいＧＭ{br}って訳じゃないけどな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE63D",
+  "offset": 98221,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ファンタズムＢ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE71A",
+  "offset": 98442,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "新製品は、なんかＡとＢに別{br}れてるんだと。{br}ようやく後半の登場だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE7CB",
+  "offset": 98619,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "ガオガマイトＪ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE8A8",
+  "offset": 98840,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "新しい奴だけを抜き出して{br}集めたパックだ。{br}出所は秘密にしろよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DE959",
+  "offset": 99017,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "イリュージョン",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DEA36",
+  "offset": 99238,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "３版となる新ＧＭセットだ。{br}限定版の強力なＧＭが{br}復活してるってよ。マジかよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DEAE7",
+  "offset": 99415,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "イーフリート",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DEBC4",
+  "offset": 99636,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "このセットには『細胞分解砲』が{br}入ってるよ。{br}運がよければ引けるかもな",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DEC75",
+  "offset": 99813,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "アイナム００２",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DED52",
+  "offset": 100034,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "ん？これか。コイツは{br}コレクターさん向けの特製さ。{br}あんたもどうだい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DEE03",
+  "offset": 100211,
+  "max": 18,
+  "box": "pack_name",
+  "speaker": "",
+  "jp": "マキシマム",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "ADV_800DEEE0",
+  "offset": 100432,
+  "max": 169,
+  "box": "pack_description",
+  "speaker": "",
+  "jp": "損はさせないよ。{br}あんたなら買ってくれると{br}シンジテルぜ",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

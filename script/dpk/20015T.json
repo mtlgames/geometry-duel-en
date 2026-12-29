@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_20015T_000",
+  "offset": 489512,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015T_001",
+  "offset": 489826,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "育ちの良いマルコ",
+  "jp": "おもしろい。{br}受けて立とうじゃありませんか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015T_002",
+  "offset": 490140,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "えっと、こんにちは。元気？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015T_003",
+  "offset": 490454,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "いつもと調子が違うぞ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20015T_004",
+  "offset": 490768,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "そんなこと……ないよ。{br}つまらないこと気にしてるとデュエル負け{br}ちゃうよ。{br}じゃ、がんばってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

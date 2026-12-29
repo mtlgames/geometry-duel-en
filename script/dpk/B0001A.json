@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_B0001A_000",
+  "offset": 901160,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "さて！{br}行くわよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0001A_001",
+  "offset": 901474,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ご無沙汰。元気してた？{br}絶対負けちゃダメよ。やるからには１００回{br}やって、１００回勝たなきゃ。{br}じゃ、がんばってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

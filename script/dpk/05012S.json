@@ -1,0 +1,79 @@
+[
+ {
+  "id": "DPK_05012S_000",
+  "offset": 127016,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "おほっ、生きてたか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05012S_001",
+  "offset": 127330,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんとかね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05012S_002",
+  "offset": 127644,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "昨日は大変だったぜ。{br}あの後、警察の野郎がお前のこと根掘り葉{br}掘り聞きやがってさ。{br}まあ、適当にあしらっておいたけどな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05012S_003",
+  "offset": 127958,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "悪い……借りは必ず返すから。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05012S_004",
+  "offset": 128272,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "そうそう、マリエちゃんが来てたぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05012S_005",
+  "offset": 128586,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエが？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05012S_006",
+  "offset": 128900,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "あんまり心配かけるンじゃないよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

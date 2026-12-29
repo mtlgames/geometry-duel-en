@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_23014T_000",
+  "offset": 536616,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "ああ、また逢いに来てくれたのかい！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014T_001",
+  "offset": 536930,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ダメだこいつ……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

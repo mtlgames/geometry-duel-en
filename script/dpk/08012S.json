@@ -1,0 +1,222 @@
+[
+ {
+  "id": "DPK_08012S_000",
+  "offset": 217128,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "わたっ、たっ、大変大変！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_001",
+  "offset": 217442,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "サラ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_002",
+  "offset": 217756,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "かくまって！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_003",
+  "offset": 218070,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なんで？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_004",
+  "offset": 218384,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "いいから！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_006",
+  "offset": 219012,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ちょっ……おい！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_007",
+  "offset": 219326,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "チンピラ",
+  "jp": "……サラって女、知らねぇか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_008",
+  "offset": 219640,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "アンタ、誰？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_009",
+  "offset": 219954,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "チンピラ",
+  "jp": "……知らねぇか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_010",
+  "offset": 220268,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ちっとも知らん。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_011",
+  "offset": 220582,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "チンピラ",
+  "jp": "邪魔したな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_012",
+  "offset": 220896,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ふう、助かった……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_013",
+  "offset": 221210,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……今の誰？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_014",
+  "offset": 221524,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "えっ、ああああ……あれ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_015",
+  "offset": 221838,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "前に付き合ってた彼氏とか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_016",
+  "offset": 222152,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "そそ、そうなのよ！ヨリ戻してくれって、{br}しつこいのなんのって……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_017",
+  "offset": 222466,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……お前って、結構ワルだよな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_018",
+  "offset": 222780,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "だから！{br}もう付き合ってないって言ってるでしょう！{br}関係ないよ、あんなヤツら……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_019",
+  "offset": 223094,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "どうでもいいけど、{br}次は、もう少し男選んだほうがいいぞ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_08012S_020",
+  "offset": 223408,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "……サンキュー！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

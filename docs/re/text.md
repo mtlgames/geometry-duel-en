@@ -8,7 +8,7 @@
 - **Dynamic placeholders (`ADV.BIN` `0x800c9128`..`0x800c9150`, verified):**
   - **`※` (`0x81 0xa6`)** — substituted with the **hero's name** from RAM `0x800bf24c` (26-byte buffer, default `ライド`). Appears 17 times in `DPK.VDF`.
   - **`＃` (`0x81 0x94`)** — substituted with the **navigator's name** from RAM `0x800bf266` (26-byte buffer, default `ナビ`). Appears 5 times in `DPK.VDF`.
-- **Printf/format strings:** Only in debug `printf`/`FntPrint` strings (`%s`, `%d`, `%2d`) and system messages; verify any player-facing `%` during Phase 4 extraction.
+- **Printf/format strings:** Only in debug `printf`/`FntPrint` strings (`%s`, `%d`, `%2d`) and system messages. No ASCII percent in extracted text.
 - **Fullwidth digits (`0x824f`..`0x8258`):** `SLPS_015.75@0x8006c7bd` holds `'０１２３４５６７８９'` for runtime number rendering — keep compatible with the font renderer!
 
 ## 1. Story Script: `ADV/DPK.VDF` (**verified** across all 332 `.DPK` files)
@@ -17,12 +17,13 @@
 - **Unindexed tail:** Sectors `524..546` (47,104 B) past `XLS2DPK.TXT` are stale unreferenced copies of old tutorial DPKs — do not extract or translate.
 - **Exact binary layout of every `.DPK` file (`332/332` match `(size - 36) % 314 == 0`):**
   - **Header (36 bytes, `0x00..0x23`):**
-    - `+0x00..0x17` (24 bytes): Optional NUL-terminated Shift-JIS event/news title (non-empty in 5 files: `01001S`, `16001H`, `16001S`, `21001H`, `29001S`).
-    - `+0x18..0x23` (12 bytes): Scene metadata / flags.
+    - `+0x00..0x18` (25 bytes): Optional NUL-terminated Shift-JIS event/news title (non-empty in 5 files: `01001S`, `16001H`, `16001S`, `21001H`, `29001S`). `21001H` uses all 24 payload bytes. Byte 24 is zero in all 332 headers.
+    - `+0x19..0x23` (11 bytes): Scene metadata / flags.
   - **Records (`N × 314` bytes = `0x13a` bytes each; **2,017 records total**, ~52k JP chars):**
     - `+0x00..0x03`: Speaker/voice/display metadata.
-    - `+0x04..0xcf` (**204 bytes** max; JP max = 166 bytes): NUL-terminated Shift-JIS dialogue text (uses `\r\n`, `※`, `＃`).
-    - `+0xd0..0xd7`: Choice count / control flags.
+    - `+0x04..0xcb` (**200 bytes** including NUL, JP max = 166 bytes): Shift-JIS dialogue text (uses `\r\n`, `※`, `＃`). 1,958 nonempty, 59 empty.
+    - `+0xcc..0xd4`: Link field. 134 records have nonzero IDs here, including tutorial IDs like `tu_8...`. Preserve even on empty records.
+    - `+0xd5..0xd7`: Next record / control flags.
     - `+0xd8..0xec` (**21 bytes**): Choice 1 label (NUL-terminated Shift-JIS; JP max = 16 B).
     - `+0xed..0x101` (**21 bytes**): Choice 2 label (NUL-terminated Shift-JIS; JP max = 14 B).
     - `+0x102..0x116` (**21 bytes**): Choice 3 label (NUL-terminated Shift-JIS; JP max = 10 B; used in 5 records).
@@ -40,7 +41,7 @@
 
 ### Verified 32-bit Pointer Tables in `SLPS_015.75` `.data`
 - **`0x8006c004`..`0x8006c328`** (201/204 pointers, stride 4): GM/card flavor descriptions.
-- **`0x8006cb04`..`0x8006db60`** (766 pointers, stride 4/8): GM/card names, skill names, skill effect descriptions.
+- **`0x8006cb04`..`0x8006db60`** (766 pointers): 204 GM/card name pointers, then 281 12-byte structures from `0x8006ce34` with skill name at +4 and effect at +8.
 - **`0x80074b9c`..`0x80074c30`** (37 pointers, stride 4): Help / controls screen strings.
 - *(Non-text pointer tables to keep untouched: `0x80059070` overlay table, `0x8006bcd0` BGM names, `0x8006c398` TIM/SEQ paths, `0x8007aa6c` extensions, `0x8007b7b4`..`0x80086abc` VDF FATs.)*
 
@@ -60,8 +61,18 @@
 | `TRADE.BIN` | `0x800c66a4`..`0x800c6db1` (`.rodata`) | 45 | 601 | 32-bit ptrs + `lui`/`addiu` | 2-card trading prompts & memory-card errors (duplicates several `SAVELOAD.BIN` strings) |
 | `VERSUS.BIN` | `0x800c66a4`..`0x800c6c81` (`.rodata`) | 37 | 474 | 32-bit ptrs + `lui`/`addiu` | 2P Versus mode setup & memory-card prompts |
 
-### Important Extraction Notes for Phase 4
+### Phase 4 extraction
+
+`python -X utf8 tools/extract.py --out work/redump` checks the original hash, unpacks to a temporary directory and writes only new files. Default output is `script/`, target field `--lang en`. The checked-in JSON is authoritative once editing begins. The phase test re-extracts independently of `work/disc` and compares the original fields while allowing translation edits.
+
+- 342 UTF-8 JSON arrays hold 2,998 entries (162,969 payload bytes). 2,953 are translation candidates and 45 are marked `data`. They include both keyboards' glyph lists, numeric templates, blank buffers and the BIOS save title. Keep data entries out of generic marker substitution. Adapt the input grids with the name-entry code.
+- Each binary has its own file, `EXE.json` for `SLPS_015.75` and `<stem>.json` for `BIN/<stem>.BIN`. IDs include the virtual address. `offset` and optional `ptr` values are **byte offsets from file start**, including the EXE's 2048-byte header. `ptr` lists direct same-file 32-bit references. For relocation also check MIPS loads and index arithmetic. A pool scan found no interior targets from pointer tables or nearby LUI/address pairs. Apparent unaligned hits in instructions and the font, and the EXE load address in the header, are excluded.
+- `dpk/<scene>.json` uses absolute `ADV/DPK.VDF` offsets. IDs match the viewer's zero-based record numbers, with `_c1` through `_c3` for choices and `_title` for news headers. Speaker labels come from `ADV` table +12, indexed by record byte 0. Each physical copy has a distinct ID.
+- `max` is the in-place payload budget in bytes, excluding one NUL. For ordinary C strings use only the original payload. Treat alignment bytes as reserved (some are separately referenced empty strings). For fixed fields zero-pad the remainder. The original renderer needs complete pairs. `box` is a provisional display group pending phase 5 measurements.
+- `tools/extract.py` constructs the `tbl.py` codec from CP932. Keep `{br}` for CRLF, `{hero}` and `{navi}` for the two dialogue substitutions. All characters decode without hex escapes. Preserve single-byte spaces (including four before line breaks in `TU_820`), fullwidth spaces and the five ASCII spaces at `0x80019bf4`, the 37th help pointer target.
+- The precise pool whitelist is `POOLS` in the extractor. The original recon counts above were scan estimates. The EXE has 572 rows including 38 inline fields, ADV 174 including 27 shop records at `0x800dc590` (398-byte stride, +7 name, +228 description). The ADV diagnostic at `0x800c7a60` goes to printf at `0x8005326c`. The digit formatter at `0x800d300c` builds fullwidth zero and overflow Ｅ with instruction immediates. Keep those glyphs working after the engine change.
+- Whole-binary kana and known-name sweeps cover the executable, every overlay and live DPK sectors. Uncovered kana runs were diagnostics and two glyph index tables. The archive sweep found pixel patterns in image assets. Graphics and FMVs have their own survey in `graphics.md`. Marker testing still needs to check dynamically assembled messages and whether sample slot labels are visible.
 - **Search all copies:** Default names (`ライド`, `ナビ`) appear in both `ENTRY.BIN` and `ADV.BIN`; memory-card prompts appear in `SAVELOAD.BIN`, `TRADE.BIN`, and `VERSUS.BIN`; name-entry keyboards appear in both `ENTRY.BIN` and `MEMEDIT.BIN`.
-- **Save-file Shift-JIS headers:** Verify exact save-card title string(s) and PS1 BIOS memory-card header (`SC` block title) in `SAVELOAD.BIN` before translating so memory-card managers display clean titles and existing saves don't break.
+- **Save-file headers:** `SAVELOAD.BIN@0x800c9010` takes the title from `0x800c6b00` and copies 64 bytes to `SC+4`. Confirmed against `work/saves/base.mcd@0x2004`. It already says GEOMETRY DUEL GAME DATA in fullwidth Latin, padded with nine fullwidth spaces. The ASCII save ID `BISLPS-01575GMD-DATA` stays outside the script. The food-themed labels are menu buffers. Check those plus the fixed 40-byte slot copies (`SAVELOAD@0x800c9510`, `TRADE@0x800c9ec4`, `VERSUS@0x800c8d70`) in the marker build.
 - **No text in `ADV/IFS.VDF`:** `IFS.VDF` holds binary event-trigger records referencing `.DPK` IDs (`01001h`, etc.); stray ASCII (`COMPUTERNAME`, `NUMBER_OF_PROCESSORS`) is uninitialized Windows NT padding from the dev tool.
 - **No text in `DATA/*.VDF`, `CHIM/*.DAT`, `ADV/PERSON.VDF`, `ADV/BACK2.VDF`:** Binary 3D/audio/image data only (any Shift-JIS scan hits are image pixel noise).

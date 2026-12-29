@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_23014L_000",
+  "offset": 534568,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ほら、ほら。{br}一回負けたくらいでくよくよしない。{br}次は絶対勝てるわ。元気だしてね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014L_001",
+  "offset": 534882,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "クソッ、こんなはずでは……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014L_002",
+  "offset": 535196,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "あぁ、次の対戦者が呼んでいる！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_23014L_003",
+  "offset": 535510,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "これで予選は終了です。{br}決勝大会開始までしばらくお待ちください。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

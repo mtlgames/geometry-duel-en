@@ -1,0 +1,90 @@
+[
+ {
+  "id": "DPK_02016W_000",
+  "offset": 77864,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "さっすが、マスター！{br}このタコッ、おととい来やがれっ！{br}て感じよねえー。{br}やる！　やるー！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_001",
+  "offset": 78178,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "楽勝楽勝！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_002",
+  "offset": 78492,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "彼の知り合いにしてはヤルね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_003",
+  "offset": 78806,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "おほーっ、相変わらずやるじゃねえか！{br}みててスーッとしたぜ……。{br}やっぱよう、お前強ェエよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_004",
+  "offset": 79120,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "キーベが弱いだけだろ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_005",
+  "offset": 79434,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "なにぃっ！そーゆーこと言うか、お前！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_006",
+  "offset": 79748,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "怒った？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_02016W_007",
+  "offset": 80062,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キーベ",
+  "jp": "見てろ！今度、強ェエＧＭ買ってきて、叩き{br}のめしてやるからよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

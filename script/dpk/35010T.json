@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_35010T_000",
+  "offset": 743464,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "今度は少しマシな戦いをしてくれるんだ{br}ろうな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010T_000_c1",
+  "offset": 743676,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "挑戦する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010T_000_c2",
+  "offset": 743697,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "今は挑戦しない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010T_001",
+  "offset": 743778,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "もう俺に勝てると思うなよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010T_002",
+  "offset": 744092,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "フッ、そうでなくてはな……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010T_003",
+  "offset": 744406,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "今はまだ早い。準備を整えてからだ……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

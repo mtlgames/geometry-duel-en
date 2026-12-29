@@ -1,0 +1,167 @@
+[
+ {
+  "id": "DPK_32005W_000",
+  "offset": 688168,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエス！{br}約束だからな……『精霊王』いただくぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_001",
+  "offset": 688482,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "トニー",
+  "jp": "……！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_002",
+  "offset": 688796,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "これに懲りたら、二度とサラにはちょっかい{br}出すなよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_003",
+  "offset": 689110,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "アハハハハ、カッコいい！{br}なんつーかこー、ナイスガイって感じ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_004",
+  "offset": 689424,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "二度とごめんだぜ。あんな戦い……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_005",
+  "offset": 689738,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "私は何度でもオッケー！{br}ちょっと惚れなおしちゃったかな……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_006",
+  "offset": 690052,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "なにいってんだかな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_007",
+  "offset": 690366,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "アハハッ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_008",
+  "offset": 690680,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "さて、と。『精霊王』二枚目ゲットしたし。{br}マリエの親父の所でも行ってくるかなー。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_009",
+  "offset": 690994,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "……マリエ、見つかったんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_010",
+  "offset": 691308,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ……悪い。言ってなかったっけ！？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_011",
+  "offset": 691622,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ううん……良かったじゃない。早く行けば？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_012",
+  "offset": 691936,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_013",
+  "offset": 692250,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "私、待ってるからさ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_32005W_014",
+  "offset": 692564,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……じゃあ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

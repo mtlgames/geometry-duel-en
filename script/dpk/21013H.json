@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_21013H_000",
+  "offset": 495656,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "誰だ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_21013H_001",
+  "offset": 495970,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＹＯＹＯ",
+  "jp": "ハッハーッ！　やっぱりそこにいたか。{br}『精霊王』への手がかりが見つかった。{br}今からメールを送るからチェックしてくれ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

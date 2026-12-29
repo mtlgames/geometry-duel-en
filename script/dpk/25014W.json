@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_25014W_000",
+  "offset": 565288,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "やったね！　でも、勝ったからって舞い{br}上がっちゃダメよ。{br}『勝って兜の緒を締めよ』って言うでしょ。{br}次もこの調子で行こうね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014W_001",
+  "offset": 565602,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス！　思い知らせてくれるんじゃ{br}なかったの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014W_002",
+  "offset": 565916,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "ぬうっ！　無念だ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014W_003",
+  "offset": 566230,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "決勝リーグ勝利、おめでとうございます。{br}では、次の試合までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_25014W_004",
+  "offset": 566544,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "見事な戦いぶりだったな……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

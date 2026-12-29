@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0003L_000",
+  "offset": 985128,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0003L_001",
+  "offset": 985442,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "その程度のショボいデッキじゃ、話にならな{br}いわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

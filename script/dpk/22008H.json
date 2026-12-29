@@ -1,0 +1,145 @@
+[
+ {
+  "id": "DPK_22008H_000",
+  "offset": 507944,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "あっちゃー、こんな所でどうやってミサキ教{br}授を捜せばいいんだ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_002",
+  "offset": 508572,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "あれは、マリエ！？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_003",
+  "offset": 508886,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マリエ、マリエ！{br}チイッ、聞こえないのか！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_004",
+  "offset": 509200,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "おまえ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_005",
+  "offset": 509514,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ドーナン",
+  "jp": "ガキはこんな所うろつかないもんだぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_006",
+  "offset": 509828,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "邪魔だ、どけよ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_007",
+  "offset": 510142,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ドーナン",
+  "jp": "急ぐことはないだろ。{br}ちょっと話をしようじゃねぇか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_008",
+  "offset": 510456,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ドーナン",
+  "jp": "それともまさか、俺との約束を破って、また{br}危ない道に片足突っ込んでる訳じゃないだろ{br}うな？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_009",
+  "offset": 510770,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（待てよ、いま俺が追いかけたら、マリエが{br}捕まっちまう！）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_010",
+  "offset": 511084,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "解ったよ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_011",
+  "offset": 511398,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ドーナン",
+  "jp": "あまり危ないことばっかりやってると、あと{br}で痛い目みるぜ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_012",
+  "offset": 511712,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "（マリエは……！）",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22008H_013",
+  "offset": 512026,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "見失ったか……でも、あれはたぶん、マリエ{br}だった……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

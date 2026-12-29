@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_07015H_000",
+  "offset": 188456,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015H_001",
+  "offset": 188770,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "貴様、できるな……。俺にはわかる。{br}眼を見ればそれぐらいわかる。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015H_002",
+  "offset": 189084,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "何かヘンなのに声かけちまったな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015H_003",
+  "offset": 189398,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "キメてるウォレス",
+  "jp": "さあ、始めよう！{br}俺の熱いハートが冷めないうちに！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015H_004",
+  "offset": 189712,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ハーイ、マスター！　ご・無・沙・汰。{br}ところでさ、マスター。ＧＭＤを三時間{br}以上続けると、脳細胞が１００万個{br}溶けるって。　知ってた？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_07015H_005",
+  "offset": 190026,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "相手の脳ミソ、もーグズグズ！{br}こんなヤツ、楽勝よん。{br}じゃっ、がんばってねーッ！！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

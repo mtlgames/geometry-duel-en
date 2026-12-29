@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_C0005T_000",
+  "offset": 1009704,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0005T_001",
+  "offset": 1010018,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "またあなたなのね。{br}少しは手加減して下さる？{br}私の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0005T_002",
+  "offset": 1010332,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "あら、またあなたね？{br}おあいにくさま、勝てる見込みはそんなにな{br}いわ。{br}私の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0005T_003",
+  "offset": 1010646,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "いいわ。{br}少しは楽しませてくれるのかしら。{br}私の賭けるＧＭはね…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

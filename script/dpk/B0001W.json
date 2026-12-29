@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0001W_000",
+  "offset": 909352,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ごくろうさま！{br}本当に強いのね。負ける気しないもん。{br}なんか、私まで誇らしい気分になるわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0001W_001",
+  "offset": 909666,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0001W_002",
+  "offset": 909980,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "やる気のないエミ",
+  "jp": "あら、負けちゃった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

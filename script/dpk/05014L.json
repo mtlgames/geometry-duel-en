@@ -1,0 +1,57 @@
+[
+ {
+  "id": "DPK_05014L_000",
+  "offset": 139304,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "マスター、なんで負けちゃったのよーッ！{br}もー、だからけちけちしないでＧＭ買い足{br}しておけば良かったのにーッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014L_001",
+  "offset": 139618,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014L_002",
+  "offset": 139932,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "初心者のジョウ",
+  "jp": "ちょろいぜ。初心者でも勝てるもんだな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014L_003",
+  "offset": 140246,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ひとつ聞きたいんだが、{br}『精霊王』って知ってるか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014L_004",
+  "offset": 140560,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "初心者のジョウ",
+  "jp": "『精霊王』？なにそれ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

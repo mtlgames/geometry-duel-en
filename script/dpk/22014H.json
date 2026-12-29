@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_22014H_000",
+  "offset": 518184,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "こんにちは。{br}元気？ちゃんとご飯食べてる？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_001",
+  "offset": 518498,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "？？？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_002",
+  "offset": 518812,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "あんまり顔色よくないみたいだから……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_003",
+  "offset": 519126,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ……最近はジャンクフードばっかりだ。{br}マリエがいた時は、作って貰ってたけどさ…{br}アイツ、何だかんだいって、料理はうまかっ{br}たもんな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_004",
+  "offset": 519440,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_005",
+  "offset": 519754,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……バカみたいだな。{br}お前にそんなこと言っても始まらないのに。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_006",
+  "offset": 520068,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "そ、そうだよね。{br}予選の真っ最中なんだから、しっかりね！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_007",
+  "offset": 520382,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高慢なシリル",
+  "jp": "あんたが俺の相手かい？　お手柔らかにな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014H_008",
+  "offset": 520696,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "これより、世界ＧＭＤチャンピオンシップの{br}予選を行ないます。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

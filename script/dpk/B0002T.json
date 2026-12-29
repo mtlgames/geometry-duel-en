@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_B0002T_000",
+  "offset": 917544,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう、俺と一戦やらないか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0002T_001",
+  "offset": 917858,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "兄貴なボブ",
+  "jp": "またお前か。全くイヤミな野郎だ。{br}俺の賭けるＧＭはな…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0002T_002",
+  "offset": 918172,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "兄貴なボブ",
+  "jp": "また俺に負けに来たのか？{br}全く懲りねぇ野郎だ。{br}俺の賭けるＧＭはな…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0002T_003",
+  "offset": 918486,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "兄貴なボブ",
+  "jp": "良いだろう。ちったぁ楽しませてくれよ。{br}俺の賭けるＧＭはな…",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_01003S_000",
+  "offset": 12328,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "いらっしゃいませ。世界中と対戦可能！{br}アミューズメントクラブ・シックボーイへ{br}ようこそ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01003S_001",
+  "offset": 12642,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "よう。来てる？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01003S_002",
+  "offset": 12956,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "はい。お友達でしたら、先程からフロアで{br}お待ちになっております。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01003S_003",
+  "offset": 13270,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "今度、遊びにいこうよ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01003S_004",
+  "offset": 13584,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "お断りします。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_01003S_005",
+  "offset": 13898,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……はっきり言うね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

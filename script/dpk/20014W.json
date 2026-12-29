@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_20014W_000",
+  "offset": 485416,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "やったー、勝ったー！{br}余裕の勝利！　やっぱり人間、何かひとつは{br}取り柄があるものね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014W_001",
+  "offset": 485730,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "予選程度で手こずるわけにはいかないんだ{br}よ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014W_002",
+  "offset": 486044,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高飛車なメイ",
+  "jp": "こんな変なヤツに負けるなんて……。{br}もう、くやしい！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_20014W_003",
+  "offset": 486358,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "予選勝利、おめでとうございます。{br}では、次の予選までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

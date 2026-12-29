@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_13002W_000",
+  "offset": 378920,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ヤッターッ！！{br}無敵、最強、カッコイイ、ステキッ！{br}あたし、マスターに一生ついていくわ。{br}ラブラブ☆",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002W_001",
+  "offset": 379234,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002W_002",
+  "offset": 379548,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "やるねえ、アンタ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002W_003",
+  "offset": 379862,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "ところで、可愛いコ連れてるねえ。{br}カノジョかい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002W_004",
+  "offset": 380176,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "い、いや、そんなんじゃねえけど。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_13002W_005",
+  "offset": 380490,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "クールなバズ",
+  "jp": "そうかい。またそのうちＧＭＤやろうぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

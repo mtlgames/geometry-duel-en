@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_27014S_000",
+  "offset": 579624,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "やったね、次はあの、イズルとの対決よ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_001",
+  "offset": 579938,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "楽勝楽勝！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_002",
+  "offset": 580252,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "ホントか？イズルに勝てるの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_003",
+  "offset": 580566,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "……さあな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_004",
+  "offset": 580880,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "イズルの戦い方見て、傾向と対策を考えとい{br}た方がいいんじゃない？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_004_c1",
+  "offset": 581092,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "そうだな……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_004_c2",
+  "offset": 581113,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "今は必要ない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_005",
+  "offset": 581194,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "じゃあ、来て！{br}もう始まってるみたいよ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_27014S_006",
+  "offset": 581508,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "他の奴らを探ってみるか……",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_10004S_000",
+  "offset": 272424,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "最近サラ、来てないけど、どうしたんだ？{br}あいつも追われてるんじゃないのか。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10004S_001",
+  "offset": 272738,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "知らねえ。アイツのことだから、どっかで{br}うまくやってンじゃねえの？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10004S_002",
+  "offset": 273052,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ゾフィ",
+  "jp": "ずいぶんつきはなしてンな。何か{br}あったのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_10004S_003",
+  "offset": 273366,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "別にそんなんじゃねえよ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

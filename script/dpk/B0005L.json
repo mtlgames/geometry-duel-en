@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0005L_000",
+  "offset": 944168,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "気にしない、気にしない。{br}運が悪かっただけだってば。自信なくした{br}りしちゃダメよ。{br}次は頑張ってね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0005L_001",
+  "offset": 944482,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0005L_002",
+  "offset": 944796,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "坊や、これでおしまい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

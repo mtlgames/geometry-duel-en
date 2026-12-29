@@ -1,0 +1,46 @@
+[
+ {
+  "id": "DPK_22014W_000",
+  "offset": 526376,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "やったね！　でも、勝ったからって舞い{br}上がっちゃダメよ。{br}『勝って兜の緒を締めよ』って言うでしょ。{br}次もこの調子で行こうね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014W_001",
+  "offset": 526690,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ま、ざっとこんなもんさ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014W_002",
+  "offset": 527004,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "高慢なシリル",
+  "jp": "何でこうなるの？{br}俺って、強いはずなのに……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_22014W_003",
+  "offset": 527318,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "コンパニオン",
+  "jp": "予選勝利、おめでとうございます。{br}では、次の予選までしばらくお待ちくださ{br}い。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

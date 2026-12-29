@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_05014K_000",
+  "offset": 137256,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "どう？すんなりネットに入れたでしょ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014K_001",
+  "offset": 137570,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ、上出来。警察も来ないみたいだしな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014K_002",
+  "offset": 137884,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "これで事実上の共犯者ってわけね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014K_003",
+  "offset": 138198,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "言うな、共犯者って！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014K_004",
+  "offset": 138512,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "サラ",
+  "jp": "この調子で、どんどん情報を集めてよ。{br}私は私で探りいれてみるから。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_05014K_005",
+  "offset": 138826,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ、頼むぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

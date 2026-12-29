@@ -1,0 +1,68 @@
+[
+ {
+  "id": "DPK_18015R_000",
+  "offset": 458792,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "ＢＯＮＵＳ！　１クリアにつき１度の大{br}チャンス。{br}勝てばレアなＧＭをプレゼント。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18015R_001",
+  "offset": 459106,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "挑戦するかい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18015R_001_c1",
+  "offset": 459318,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "挑戦する",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18015R_001_c2",
+  "offset": 459339,
+  "max": 20,
+  "box": "choice",
+  "speaker": "",
+  "jp": "挑戦しない",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18015R_002",
+  "offset": 459420,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "よし、勝負だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_18015R_003",
+  "offset": 459734,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "常連のブッチ",
+  "jp": "さぁ、次はいつ会えるかな？{br}クリアすれば必ず会える訳じゃないんだ{br}ぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_B0003L_000",
+  "offset": 923688,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "ほら、ほら。{br}一回負けたくらいでくよくよしない。{br}次は絶対勝てるわ。元気だしてね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003L_001",
+  "offset": 924002,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_B0003L_002",
+  "offset": 924316,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "その程度のショボいデッキじゃ、話にならな{br}いわ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "DPK_A0003W_000",
+  "offset": 868392,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ナビ",
+  "jp": "弱すぎてつまんなーい！{br}もっと歯応えのあるヤツいないのー！？{br}うらうらッ、誰でもいいからかかって{br}こォーいッ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0003W_001",
+  "offset": 868706,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "イエッス、楽勝だぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_A0003W_002",
+  "offset": 869020,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "ＧＭマニアのコーキー",
+  "jp": "何よこれ。まさかハッキングでもしてんじゃ{br}ないでしょうね？{br}納得行かないわ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "id": "DPK_C0005L_000",
+  "offset": 1005608,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "うーん……。まだまだ、だな。俺も……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_C0005L_001",
+  "offset": 1005922,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "セクシーなミカ",
+  "jp": "坊や、これでおしまい？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

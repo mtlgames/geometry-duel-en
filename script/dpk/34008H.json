@@ -1,0 +1,156 @@
+[
+ {
+  "id": "DPK_34008H_001",
+  "offset": 723298,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "いいタイミングだな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_002",
+  "offset": 723612,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "最後の『精霊王』を手に入れたらしいな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_003",
+  "offset": 723926,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "お前も『後は任せろ、俺に渡せ』か？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_004",
+  "offset": 724240,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "察しがいいな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_005",
+  "offset": 724554,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "渡せないよ。復讐のためじゃあね。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_006",
+  "offset": 724868,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "貴様に捨てられた者の悲しみは解るまい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_007",
+  "offset": 725182,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ああ、さっぱりわからん。{br}マリエは『神』を助けたいって言ってたぜ。{br}兄妹なのに大違いだ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_008",
+  "offset": 725496,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "言うな！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_009",
+  "offset": 725810,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "確かにウダウダ言っててもしょうがないし。{br}決着つけるか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_010",
+  "offset": 726124,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "……勝負の方法は？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_011",
+  "offset": 726438,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "ＧＭＤ！",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_012",
+  "offset": 726752,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "覚えてるのか？貴様は以前、俺に負けてい{br}るんだぜ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_013",
+  "offset": 727066,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "昔の話だ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_34008H_014",
+  "offset": 727380,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "そこから南に行った所に、さびれたホールが{br}ある。そこで逢おう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

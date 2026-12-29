@@ -1,0 +1,101 @@
+[
+ {
+  "id": "DPK_17012S_000",
+  "offset": 430120,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "いらっしゃい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_001",
+  "offset": 430434,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "マスター、ＧＭＤチャンピオンシップって{br}受付けやってる？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_002",
+  "offset": 430748,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "ああ。お前の分はエントリーしておいた。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_003",
+  "offset": 431062,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "おいおい、まだ頼んでねえぞ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_004",
+  "offset": 431376,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "どうせするんだろ？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_005",
+  "offset": 431690,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "相変わらず、いいかげんな店だな、ここは。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_006",
+  "offset": 432004,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "手際がいい、とか、気が利いてるね、ぐらい{br}言えないのか？お世辞のひとつも言えないよ{br}うじゃ、苦労するよ。{br}世間に出てからさ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_007",
+  "offset": 432318,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "マスター",
+  "jp": "ところで、出るからには絶対勝てよ。{br}お前にはシックボーイのカンバンが{br}かかっているンだからな。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_17012S_008",
+  "offset": 432632,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "へいへい。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]

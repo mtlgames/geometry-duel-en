@@ -1,0 +1,90 @@
+[
+ {
+  "id": "DPK_35010W_000",
+  "offset": 745512,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "クッ、俺の負けだ……。{br}悔しいが勝負は勝負だ。{br}貴様に『精霊王』を託そう。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_001",
+  "offset": 745826,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "復讐はいいのか？",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_002",
+  "offset": 746140,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "ああ。{br}貴様と戦いながら、思い出していたよ。{br}教授を父と慕っていた頃を……{br}あの頃の俺は、心に血の通った人間だった。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_003",
+  "offset": 746454,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "お前は人間だ、いまでも……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_004",
+  "offset": 746768,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "ティンティン社を脱走するとき、俺はよほど{br}『精霊王』を消去しようと思った。{br}しかしできなかったんだ。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_005",
+  "offset": 747082,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "変わり果てた姿になったとはいえ、俺たちは{br}兄弟のようなものだ……震える手で、ネット{br}ワークに放った……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_006",
+  "offset": 747396,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "jp": "…………。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "DPK_35010W_007",
+  "offset": 747710,
+  "max": 199,
+  "box": "dialogue",
+  "speaker": "イズル",
+  "jp": "後は、任せたぜ……。",
+  "en": "",
+  "status": "todo",
+  "notes": ""
+ }
+]
