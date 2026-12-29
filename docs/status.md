@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release passed (2026-12-30): `release/Geometry_Duel_EN_v1.0.zip` built and verified.
+- **Phase:** 9. v1.0 is published (2026-12-30, D21): https://github.com/mtlgames/geometry-duel-en/releases/tag/v1.0.
+  The repo is public. The zip downloaded from the release page has the SHA-1 recorded below.
 - **Done:**
   - Phase 0 (2026-12-29): repo set up, tools fetched into `tools/`, emulator self-check passed on original disc, disc unpacked to `work/disc/tree`.
   - Phase 1 (2026-12-29): full recon recorded in `docs/re/` (`memory-map.md`, `containers.md`, `font-and-rendering.md`, `text.md`, `graphics.md`, `debug-leads.md`). Key verified facts:
@@ -51,7 +52,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `6eb332825916a0b77a63ae4cf7daa394fbd50ea1`), `release/Geometry_Duel_EN_v1.0.xdelta` (3,307,494 bytes, SHA-1
       `d7622b9b1f71715d1a194d93e2d57cd991856b29`, re-applied and verified byte-for-byte, `patchaudit.py` clean), and
       `release/Geometry_Duel_EN_v1.0.zip` (3,310,036 bytes, SHA-1 `0b45e530fad0d7fe6726ee5f3d3f2d01312605d9`).
-- **Next:** Ready for user playtest and publishing (`gh release create`) when the user chooses.
+- **Next:** player reports (GitHub issues). After the release, `clean.py` frees `build/`, most of `work/` and the
+  downloaded tools. To work on the game again: `fetch_emu.py` for `pcsx --version qa-3`, `armips --version v0.11.0` and
+  `xdelta3 --version v3.1.0`, unpack the disc (AGENTS.md, Paths), then `tools/build.py`. Until then `tools/check.py`,
+  and so the pre-commit hook, may fail. Kept: `work/saves`, `work/states`, the QA verdicts and their sheets.
 - **Open bugs:** none (both Phase 7 review Minor findings were fixed in `58409fd`).
 - **Waiting on the user:** (not blocking) a few staff names have no published English spelling and use the most common reading (D14).
   Also not blocking: keyboard input in the emulator's own window was not tried: it needs a person,
